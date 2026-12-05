@@ -1162,6 +1162,19 @@
     ]
   },
   {
+    "title": "阿里把AI单列财报分部：转型真假看核算口径",
+    "url": "alibaba-ai-financial-segment-2026",
+    "category": "大厂实践",
+    "date": "2026-11-20",
+    "tags": [
+      "大厂实践",
+      "AI转型",
+      "组织变革",
+      "财报分部",
+      "考核口径"
+    ]
+  },
+  {
     "title": "从中台废墟到 AI 能力中台：阿里的组织能力重建逻辑",
     "url": "alibaba-ai-midplatform-org-case-2026",
     "category": "大厂实践",
@@ -1182,6 +1195,19 @@
       "大厂实践",
       "组织变革",
       "领导力"
+    ]
+  },
+  {
+    "title": "阿里招AI研究员先取消层级：转型改的是编制不是薪资",
+    "url": "alibaba-qwen-hiring-hierarchy-2026",
+    "category": "大厂实践",
+    "date": "2026-11-28",
+    "tags": [
+      "大厂实践",
+      "AI转型",
+      "组织变革",
+      "组织层级",
+      "AI人才"
     ]
   },
   {
@@ -1259,6 +1285,19 @@
     ]
   },
   {
+    "title": "Anthropic给AI训练设闸门：转型先看叫停权",
+    "url": "anthropic-safety-headcount-gate-2026",
+    "category": "大厂实践",
+    "date": "2026-12-01",
+    "tags": [
+      "大厂实践",
+      "AI转型",
+      "安全治理",
+      "编制重排",
+      "审批链"
+    ]
+  },
+  {
     "title": "百度把AI云拆成两层：决策权交给97年原生代",
     "url": "baidu-acg-two-layer-2026",
     "category": "大厂实践",
@@ -1268,6 +1307,19 @@
       "组织变革",
       "AI转型",
       "智能组织"
+    ]
+  },
+  {
+    "title": "百度拆掉传话层级：AI时代组织围绕任务而非岗位",
+    "url": "baidu-smart-org-2026",
+    "category": "大厂实践",
+    "date": "2026-11-13",
+    "tags": [
+      "大厂实践",
+      "AI转型",
+      "组织变革",
+      "治理与伦理",
+      "人才战略"
     ]
   },
   {
@@ -1310,6 +1362,32 @@
     "tags": [
       "大厂实践",
       "组织变革"
+    ]
+  },
+  {
+    "title": "四家大厂AI办公并线：模型成零件后拼的是组织",
+    "url": "bigtech-ai-office-consolidation-2026",
+    "category": "大厂实践",
+    "date": "2026-11-23",
+    "tags": [
+      "大厂实践",
+      "AI转型",
+      "组织变革",
+      "AI办公",
+      "组织能力"
+    ]
+  },
+  {
+    "title": "携程腾讯京东同日收紧AI权限：转型先改审批链",
+    "url": "bigtech-ai-permission-gates-2026",
+    "category": "大厂实践",
+    "date": "2026-11-27",
+    "tags": [
+      "大厂实践",
+      "AI转型",
+      "组织变革",
+      "审批链",
+      "权限治理"
     ]
   },
   {
@@ -1433,6 +1511,32 @@
     ]
   },
   {
+    "title": "字节把剪映业务和模型分置两线：AI转型先改汇报关系",
+    "url": "bytedance-jianying-model-reporting-2026",
+    "category": "大厂实践",
+    "date": "2026-12-03",
+    "tags": [
+      "大厂实践",
+      "AI转型",
+      "组织变革",
+      "汇报线",
+      "授权边界"
+    ]
+  },
+  {
+    "title": "字节重画三条组织边界：AI转型看编制不看平台名",
+    "url": "bytedance-maas-sales-org-reorg-2026",
+    "category": "大厂实践",
+    "date": "2026-11-21",
+    "tags": [
+      "大厂实践",
+      "AI转型",
+      "组织变革",
+      "编制口径",
+      "考核指标"
+    ]
+  },
+  {
     "title": "字节跳动绩效评估变革2026：从现金到股权的深度转型",
     "url": "bytedance-performance-reform-2026",
     "category": "绩效变革 / 大厂实践",
@@ -1467,6 +1571,31 @@
       "组织变革",
       "字节跳动",
       "AI安全"
+    ]
+  },
+  {
+    "title": "字节把方舟并入Seed：AI竞争拼的是客户反馈回路",
+    "url": "bytedance-seed-maas-feedback-loop-2026",
+    "category": "大厂实践",
+    "date": "2026-11-22",
+    "tags": [
+      "大厂实践",
+      "AI转型",
+      "组织变革",
+      "反馈回路",
+      "MaaS"
+    ]
+  },
+  {
+    "title": "字节单列安全对齐一级部门：AI原生组织分水岭",
+    "url": "bytedance-seed-safety-alignment-dept-2026",
+    "category": "大厂实践",
+    "date": "2026-11-12",
+    "tags": [
+      "大厂实践",
+      "AI原生组织",
+      "组织变革",
+      "治理与伦理"
     ]
   },
   {
@@ -1978,6 +2107,19 @@
     ]
   },
   {
+    "title": "华为把盘古退回实验室：AI转型改的是考核口径",
+    "url": "huawei-pangu-back-to-lab-2026",
+    "category": "大厂实践",
+    "date": "2026-12-04",
+    "tags": [
+      "大厂实践",
+      "AI转型",
+      "组织变革",
+      "考核口径",
+      "生态配套"
+    ]
+  },
+  {
     "title": "效率、判断力与组织记忆：配平你的人机协作方程式",
     "url": "human-ai-equation",
     "category": "组织变革",
@@ -2056,6 +2198,19 @@
     ]
   },
   {
+    "title": "京东把AI研究院并入云科技：研发要为经营结果负责",
+    "url": "jd-tech-cloud-ai-restructure-2026",
+    "category": "大厂实践",
+    "date": "2026-11-16",
+    "tags": [
+      "大厂实践",
+      "AI转型",
+      "组织变革",
+      "AI原生组织",
+      "研发管理"
+    ]
+  },
+  {
     "title": "拆解即梦Seedance：AI时代组织重构逻辑",
     "url": "jimeng-organization-logic",
     "category": "大厂实践",
@@ -2092,6 +2247,19 @@
       "AI原生组织",
       "大厂实践",
       "绩效变革"
+    ]
+  },
+  {
+    "title": "程一笑收回AI直管权：可灵分拆先重构账本和授权",
+    "url": "kuaishou-kling-ai-spinoff-governance-2026",
+    "category": "大厂实践",
+    "date": "2026-11-24",
+    "tags": [
+      "大厂实践",
+      "AI转型",
+      "组织变革",
+      "授权边界",
+      "分拆治理"
     ]
   },
   {
@@ -2309,6 +2477,19 @@
     ]
   },
   {
+    "title": "微软放缓招应届生：AI预算用满才谈加人",
+    "url": "microsoft-graduate-ai-budget-2026",
+    "category": "大厂实践",
+    "date": "2026-12-02",
+    "tags": [
+      "大厂实践",
+      "AI转型",
+      "组织变革",
+      "AI预算",
+      "招聘口径"
+    ]
+  },
+  {
     "title": "重磅｜微软打响第一枪：爆改HR体系，让组织像AI一样思考",
     "url": "microsoft-hr-system-overhaul",
     "category": "大厂实践",
@@ -2363,6 +2544,19 @@
       "大厂实践",
       "组织变革",
       "AI转型"
+    ]
+  },
+  {
+    "title": "蔚来把组织拆成经营单元：AI转型先定责任再谈智能体",
+    "url": "nio-ai-native-cbu-2026",
+    "category": "组织变革",
+    "date": "2026-11-29",
+    "tags": [
+      "大厂实践",
+      "AI转型",
+      "组织变革",
+      "经营单元",
+      "责任认领"
     ]
   },
   {
@@ -2605,6 +2799,19 @@
     ]
   },
   {
+    "title": "SK电讯撤销AI独立CIC：转型先改决策链",
+    "url": "skt-ai-cic-abolish-decision-chain-2026",
+    "category": "AI转型",
+    "date": "2026-12-05",
+    "tags": [
+      "大厂实践",
+      "AI转型",
+      "组织变革",
+      "决策链",
+      "组织合并"
+    ]
+  },
+  {
     "title": "中小企业AI+HR：从试用到真用",
     "url": "sme-ai-hr-2026",
     "category": "中小企业",
@@ -2712,6 +2919,19 @@
     ]
   },
   {
+    "title": "腾讯给AI组织重构标价：少人守盘换小团队增量",
+    "url": "tencent-ai-reorg-q3-cost-2026",
+    "category": "大厂实践",
+    "date": "2026-11-19",
+    "tags": [
+      "大厂实践",
+      "AI转型",
+      "组织变革",
+      "AI原生组织",
+      "财务口径"
+    ]
+  },
+  {
     "title": "腾讯AI减法：关掉元器QClaw把算力压向核心赛道",
     "url": "tencent-ai-subtraction-2026",
     "category": "大厂实践",
@@ -2722,6 +2942,19 @@
       "AI转型",
       "智能体",
       "组织扁平化"
+    ]
+  },
+  {
+    "title": "腾讯把一半人调去打AI：裁员五成是误读",
+    "url": "tencent-army-navy-ai-redeploy-2026",
+    "category": "大厂实践",
+    "date": "2026-11-17",
+    "tags": [
+      "大厂实践",
+      "AI转型",
+      "组织变革",
+      "AI原生组织",
+      "编制管理"
     ]
   },
   {
@@ -2742,6 +2975,19 @@
     "tags": [
       "大厂实践",
       "人才战略"
+    ]
+  },
+  {
+    "title": "腾讯给管理岗设前提：AI转型先让小团队跑通再授权",
+    "url": "tencent-management-role-gating-2026",
+    "category": "大厂实践",
+    "date": "2026-11-30",
+    "tags": [
+      "大厂实践",
+      "AI转型",
+      "组织变革",
+      "管理岗",
+      "授权机制"
     ]
   },
   {

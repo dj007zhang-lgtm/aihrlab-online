@@ -1216,5 +1216,137 @@
     "组织变革",
     "AI转型",
     "智能组织"
+  ],
+  "bytedance-seed-safety-alignment-dept-2026": [
+    "大厂实践",
+    "AI原生组织",
+    "组织变革",
+    "治理与伦理"
+  ],
+  "baidu-smart-org-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "治理与伦理",
+    "人才战略"
+  ],
+  "jd-tech-cloud-ai-restructure-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "AI原生组织",
+    "研发管理"
+  ],
+  "tencent-army-navy-ai-redeploy-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "AI原生组织",
+    "编制管理"
+  ],
+  "tencent-ai-reorg-q3-cost-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "AI原生组织",
+    "财务口径"
+  ],
+  "alibaba-ai-financial-segment-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "财报分部",
+    "考核口径"
+  ],
+  "bytedance-maas-sales-org-reorg-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "编制口径",
+    "考核指标"
+  ],
+  "bytedance-seed-maas-feedback-loop-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "反馈回路",
+    "MaaS"
+  ],
+  "bigtech-ai-office-consolidation-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "AI办公",
+    "组织能力"
+  ],
+  "kuaishou-kling-ai-spinoff-governance-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "授权边界",
+    "分拆治理"
+  ],
+  "bigtech-ai-permission-gates-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "审批链",
+    "权限治理"
+  ],
+  "alibaba-qwen-hiring-hierarchy-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "组织层级",
+    "AI人才"
+  ],
+  "nio-ai-native-cbu-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "经营单元",
+    "责任认领"
+  ],
+  "tencent-management-role-gating-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "管理岗",
+    "授权机制"
+  ],
+  "anthropic-safety-headcount-gate-2026": [
+    "大厂实践",
+    "AI转型",
+    "安全治理",
+    "编制重排",
+    "审批链"
+  ],
+  "microsoft-graduate-ai-budget-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "AI预算",
+    "招聘口径"
+  ],
+  "bytedance-jianying-model-reporting-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "汇报线",
+    "授权边界"
+  ],
+  "huawei-pangu-back-to-lab-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "考核口径",
+    "生态配套"
+  ],
+  "skt-ai-cic-abolish-decision-chain-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "决策链",
+    "组织合并"
   ]
 }

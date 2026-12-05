@@ -13,7 +13,7 @@
   var footerEl = null;
   var sendBtn = null;
   var isOpen = false;
-  var mode = 'ai';
+  var mode = 'article';
   var currentIndex = -1;
   var aiAnswerEl = null;
   var aiSourcesEl = null;
@@ -128,8 +128,7 @@
     dialog = document.createElement('div');
     dialog.className = 'search-dialog';
     dialog.innerHTML = '<div class="search-tabs">' +
-      '<button type="button" class="search-tab active" data-mode="ai">问 AI</button>' +
-      '<button type="button" class="search-tab" data-mode="article">搜文章</button>' +
+      '<button type="button" class="search-tab active" data-mode="article">站内检索</button>' +
       '</div>' +
       '<div class="search-input-wrap">' +
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>' +
@@ -620,15 +619,14 @@
     aiConversation = [];
     aiConvEl = null;
     if (input) input.value = '';
-    mode = 'ai';
+    mode = 'article';
     var tabs = dialog.querySelectorAll('.search-tab');
     for (var i = 0; i < tabs.length; i++) {
-      tabs[i].classList.toggle('active', tabs[i].getAttribute('data-mode') === 'ai');
+      tabs[i].classList.toggle('active', tabs[i].getAttribute('data-mode') === 'article');
     }
-    input.placeholder = '问 AI 任何关于组织、AI、人才战略的问题…';
-    if (sendBtn) sendBtn.style.display = '';
-    footerEl.innerHTML = '<kbd>Enter</kbd> 发送 · <kbd>Esc</kbd> 关闭';
-    renderAIHint();
+    input.placeholder = '搜索文章、术语或判断…';
+    if (sendBtn) sendBtn.style.display = 'none';
+    footerEl.innerHTML = '按 <kbd>↑</kbd><kbd>↓</kbd> 导航 · <kbd>Enter</kbd> 打开 · <kbd>Esc</kbd> 关闭';
     document.body.style.overflow = '';
   }
 
