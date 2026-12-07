@@ -6737,5 +6737,17 @@
     ],
     "sitemap_urls_before": 390,
     "sitemap_urls_after": 390
+  },
+  {
+    "date": "2026-12-07 13:21",
+    "commit": "0d5f084395c341f1f53adbd97a987096fb2110b5",
+    "message": "fix: 文章列表页补新文卡片以修复 article-index 一致性",
+    "files_count": 2,
+    "files": [
+      "articles/index.html",
+      "sitemap.xml"
+    ],
+    "sitemap_urls_before": 390,
+    "sitemap_urls_after": 390
   }
 ]
