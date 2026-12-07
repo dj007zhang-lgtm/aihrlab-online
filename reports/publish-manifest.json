@@ -6720,5 +6720,22 @@
     ],
     "sitemap_urls_before": 388,
     "sitemap_urls_after": 388
+  },
+  {
+    "date": "2026-12-07 13:15",
+    "commit": "70fed0c56276dc2263203a25238e60252bd61a38",
+    "message": "feat: 腾讯撤回AI额度试点深度文（转型管预算不管岗位身份）",
+    "files_count": 7,
+    "files": [
+      "articles/tencent-ai-quota-rollback-2026.html",
+      "assets/images/banners/tencent-ai-quota-rollback-2026.webp",
+      "tags/token.html",
+      "assets/js/article-index.json",
+      "assets/js/tags.json",
+      "sitemap.xml",
+      "llms-full.txt"
+    ],
+    "sitemap_urls_before": 390,
+    "sitemap_urls_after": 390
   }
 ]
