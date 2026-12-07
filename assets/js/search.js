@@ -144,7 +144,7 @@
     dialog = document.createElement('div');
     dialog.className = 'search-dialog';
     dialog.innerHTML = '<div class="search-tabs">' +
-      '<button type="button" class="search-tab active" data-mode="ai">问一句，找原文</button>' +
+      '<button type="button" class="search-tab active" data-mode="ai">问 AI</button>' +
       '<button type="button" class="search-tab" data-mode="article">搜文章</button>' +
       '</div>' +
       '<div class="search-input-wrap">' +
@@ -429,7 +429,7 @@
       aiAnswerEl.innerHTML = '<div class="qa-error">没有在站内找到与「' + escapeHtml(query) + '」相关的原文。可以换个说法，或到「文章」里浏览分类。</div>';
       finishAI([]); return;
     }
-    var html = '<div class="qa-lead">以下是站内最相关的原文段落（未做改写汇总）：</div>';
+    var html = '<div class="qa-lead">以下是站内最相关的原文段落：</div>';
     var sources = [];
     for (var j = 0; j < picked.length; j++) {
       var it2 = picked[j];
