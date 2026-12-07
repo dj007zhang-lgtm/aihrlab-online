@@ -1158,3 +1158,10 @@ URL: https://www.aihrlab.online/articles/anthropic-safety-headcount-gate-2026.ht
 据雅虎财经二〇二六年十二月一日转载路透社报道，亚马逊在图书、Kindle、Amazon Business与人力资源等部门裁减岗位，受影响人数不足一千人。据朝鲜日报二〇二六年十二月二日报道，亚马逊云科技首席执行官Matt Garman在同一周re:Invent期间表示，停止招新人会缩窄新想法进入的通道，也会减少承载组织文化的员工。核心判断是，AI转型砍的是层级与流程承载的岗位，不是新人带来的判断与文化入口。HR应把岗位拆成产能与判断样本两层，先削层级成本，再保住新人入口。
 
 来源：https://www.aihrlab.online/articles/amazon-hiring-gate-ai-transition-2026.html
+
+
+### 232. 腾讯撤回AI额度试点：转型管预算不管岗位身份
+
+据财联社二〇二六年十二月二日报道，腾讯非技术岗十二月起外部模型额度降至一成。据第一财经二〇二六年十二月六日报道，腾讯十二月四日向员工致歉，暂停按岗位限制模型类别的额度试点，十二月七日起取消对外部模型额度比例的限制。核心判断是，被撤回的是按岗位身份划分模型类别的做法，留下的是预算总量管理。模型选型权该按业务场景分配，HR该管预算总量与分配机制，不替员工指定模型。
+
+来源：https://www.aihrlab.online/articles/tencent-ai-quota-rollback-2026.html
