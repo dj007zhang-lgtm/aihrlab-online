@@ -189,9 +189,9 @@ def build_block(slug: str, meta: dict, body: str, index: list,
         % (tool, html.escape(tool_h1))
     )
     items.append(
-        '    <li class="next-path__item"><a class="next-path__link" href="%s" data-track="next_path_click" '
-        'data-target-type="copilot">%s</a><span class="next-path__note">站内 AI 问答 · 基于本站文章作答并附来源</span></li>'
-        % (COPILOT, html.escape(ask_h1))
+        '    <li class="next-path__item"><a class="next-path__link" href="#" data-open-search data-track="next_path_click" '
+        'data-target-type="search">%s</a><span class="next-path__note">输入一句问题，直接定位到站内相关原文与出处</span></li>'
+        % html.escape('在站内检索相关原文')
     )
 
     return (

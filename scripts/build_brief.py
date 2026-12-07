@@ -159,6 +159,7 @@ __HDR__
 <a class="brief-back" href="__BACK__">__BACKTEXT__</a>
 __BODY__
 </main>
+<script src="/assets/js/analytics-loader.js" defer></script>
 <script src="/assets/js/main.js" defer></script>
 </body>
 </html>
@@ -343,9 +344,24 @@ def render_index(lines, spine=None):
 </ul>""".format(n=len(lines), dist=escape(dist_html), legend=legend,
                cards=cards_html, spine=spine_html)
 
+    idx_jsonld = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "信号线",
+        "description": "AIHR 信号线：每条线都是一条公开押上的可证伪判断，随时间往上一手证据与修订记录；判断被推翻时，我们在原句旁写明失效条件，不改口。看组织设计与人才趋势的长期判断，在这里追踪。",
+        "url": HOST + "/brief/index.html",
+        "isPartOf": {"@type": "WebSite", "name": "AIHR数智引擎", "url": HOST + "/"},
+        "breadcrumb": {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "首页", "item": HOST + "/"},
+                {"@type": "ListItem", "position": 2, "name": "信号线", "item": HOST + "/brief/index.html"},
+            ],
+        },
+    }
     return page("信号线 | AIHR数智引擎",
-                "AIHR 信号线：每条线是一条公开押上的判断，挂一手证据与修订记录；被推翻会写明失效条件，不改原文。",
-                body, url="/brief/index.html", jsonld=None,
+                "AIHR 信号线：每条线都是一条公开押上的可证伪判断，随时间往上一手证据与修订记录；判断被推翻时，我们在原句旁写明失效条件，不改口。看组织设计与人才趋势的长期判断，在这里追踪。",
+                body, url="/brief/index.html", jsonld=idx_jsonld,
                 og_title="信号线", og_type="website",
                 back="/index.html", back_text="← 返回首页")
 

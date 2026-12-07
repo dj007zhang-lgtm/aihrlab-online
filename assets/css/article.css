@@ -13,16 +13,16 @@
 
 /* ---- 变量 ---- */
     /* ---- 文章头部 ---- */
-    .article-header {text-align:center;padding:3rem 0 1.5rem}
+    .article-header {text-align:left;padding:clamp(3rem,7vw,5.5rem) var(--space-lg) clamp(1.5rem,3vw,2rem)}
     /* 分类标签 pill */
-    .article-header .cat {display:inline-block;font-size:var(--fs-1);font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);background:var(--accent-pale);padding:.3em .9em;border-radius:50px;margin-bottom:.8rem}
+    .article-header .cat {display:inline-block;font-family:var(--font-mono);font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:transparent;padding:0;border-radius:0;margin-bottom:clamp(1.4rem,3vw,2rem)}
     /* H1 主标题 */
-    .article-header h1 {margin:.8rem 0}
+    .article-header h1 {margin:0 0 clamp(1.4rem,3vw,2rem);font-family:var(--font-heading-cjk);font-size:clamp(2.1rem,4.4vw,3.4rem);font-weight:600;letter-spacing:0;line-height:1.16;text-wrap:balance}
     /* Meta 行（日期 · 来源 · 分类 · 阅读时长）*/
-    .article-meta {color:var(--text-muted);font-size:var(--fs-3);line-height:1.6}
+    .article-meta {color:var(--text-muted);font-size:.82rem;line-height:1.6;font-family:var(--font-mono);letter-spacing:.02em}
     .article-meta span {margin:0 .35em}
     /* Lead 衬线导语，在 header 里、banner 前 */
-    .article-header .lead {font-family:var(--font-serif);font-size:var(--fs-5);line-height:1.78;color:var(--text-secondary);max-width:680px;margin:1.2rem auto 0;text-align:left}
+    .article-header .lead {font-family:var(--font-serif);font-size:clamp(1.15rem,2vw,1.42rem);line-height:1.75;color:var(--text-secondary);max-width:720px;margin:clamp(1.6rem,3vw,2.2rem) 0 0;text-align:left}
     /* ---- 正文容器 ---- */
     /* ---- h2 节标题 + 分隔线节奏 ---- */
     /* ---- blockquote 暖色卡片 ---- */
@@ -86,7 +86,7 @@
 .geo-answer-capsule {max-width:720px;margin:1.5rem auto 0;padding:1.1rem 1.4rem;background:var(--accent-pale);border:1px solid rgba(63,98,18,.25);border-radius:0 12px 12px 0}
 .geo-answer-capsule__label {font-size:var(--fs-1);font-weight:700;letter-spacing:.05em;color:var(--accent);margin:0 0 .4rem}
 .geo-answer-capsule__text {margin:0;font-size:var(--fs-4);line-height:1.75;color:var(--text)}
-.article-banner img {max-width:100%;height:clamp(200px,30vw,320px);object-fit:cover;object-position:center;display:block}
+.article-banner {display:none}
 .topic-cluster {margin:1.5rem 0;text-align:center;font-size:var(--fs-3);color:var(--text-muted)}
 .cluster-label {font-size:var(--fs-1);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);margin-right:.5em}
 .references {margin:2rem 0 0;padding:1.25rem 1.5rem;background:var(--bg-subtle);border:1px solid rgba(0,0,0,0.06);border-radius:10px}

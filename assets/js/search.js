@@ -13,7 +13,7 @@
   var footerEl = null;
   var sendBtn = null;
   var isOpen = false;
-  var mode = 'article';
+  var mode = 'ai';
   var currentIndex = -1;
   var aiAnswerEl = null;
   var aiSourcesEl = null;
@@ -112,8 +112,24 @@
       ':root[data-theme="dark"] .search-dialog .qa-thinking{color:#9aa0a6;}' +
       '.search-dialog .qa-error{color:#C44536;padding:8px 2px;}' +
       ':root[data-theme="dark"] .search-dialog .qa-error{color:#e8826f;}' +
+      '.search-dialog .qa-lead{font-size:12.5px;color:#6b7280;margin:0 0 10px;}' +
+      ':root[data-theme="dark"] .search-dialog .qa-lead{color:#9aa0a6;}' +
+      '.search-dialog .qa-hit{padding:12px 0;border-top:1px solid rgba(0,0,0,.08);}' +
+      ':root[data-theme="dark"] .search-dialog .qa-hit{border-top-color:rgba(255,255,255,.1);}' +
+      '.search-dialog .qa-hit:first-of-type{border-top:none;padding-top:2px;}' +
+      '.search-dialog .qa-hit-meta{font-size:12px;color:#3F6212;font-weight:600;margin-bottom:5px;line-height:1.5;}' +
+      ':root[data-theme="dark"] .search-dialog .qa-hit-meta{color:#9CC06A;}' +
+      '.search-dialog .qa-hit-text{font-size:14px;line-height:1.8;color:#1A1A17;margin-bottom:6px;}' +
+      ':root[data-theme="dark"] .search-dialog .qa-hit-text{color:#ECEAE4;}' +
+      '.search-dialog .qa-hit-link{font-size:12.5px;color:#3F6212;text-decoration:none;font-weight:600;}' +
+      ':root[data-theme="dark"] .search-dialog .qa-hit-link{color:#9CC06A;}' +
+      '.search-dialog .qa-hit-link:hover{text-decoration:underline;}' +
       '.search-dialog .qa-hint{font-size:13.5px;color:#6b7280;background:rgba(0,0,0,.03);padding:18px 20px;border-radius:14px;border:1px dashed rgba(0,0,0,.1);}' +
-      ':root[data-theme="dark"] .search-dialog .qa-hint{color:#9aa0a6;background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.1);}';
+      ':root[data-theme="dark"] .search-dialog .qa-hint{color:#9aa0a6;background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.1);}' +
+      '.search-dialog .qa-examples{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}' +
+      '.search-dialog .qa-example{font-family:inherit;font-size:13px;color:#3F6212;background:rgba(63,98,18,.06);border:1px solid rgba(63,98,18,.18);border-radius:980px;padding:6px 13px;cursor:pointer;transition:all .15s;}' +
+      '.search-dialog .qa-example:hover{background:rgba(63,98,18,.12);border-color:rgba(63,98,18,.35);}' +
+      ':root[data-theme="dark"] .search-dialog .qa-example{color:#9CC06A;background:rgba(111,154,60,.1);border-color:rgba(111,154,60,.22);}';
     var s = document.createElement('style');
     s.id = 'aihr-qa-style';
     s.textContent = css;
@@ -128,7 +144,8 @@
     dialog = document.createElement('div');
     dialog.className = 'search-dialog';
     dialog.innerHTML = '<div class="search-tabs">' +
-      '<button type="button" class="search-tab active" data-mode="article">站内检索</button>' +
+      '<button type="button" class="search-tab active" data-mode="ai">问一句，找原文</button>' +
+      '<button type="button" class="search-tab" data-mode="article">搜文章</button>' +
       '</div>' +
       '<div class="search-input-wrap">' +
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>' +
@@ -234,7 +251,20 @@
         addHistoryTurn(u.text, a ? a.text : '');
       }
     } else {
-      resultsContainer.innerHTML = '<div class="qa-hint">输入你的问题，回车发送。答案只引用站内已发文章并标注出处；未覆盖的问题会明说未收录。</div>';
+            var examples = ['腾讯活水是怎么运作的？', '字节为什么撤编商业化 AI 团队？', 'AI 面试官能替代 HR 吗？', '大厂的中层为什么在变少？'];
+      var hint = '<div class="qa-hint">输入你的问题，回车发送。答案只引用站内已发文章并标注出处；未覆盖的问题会明说未收录。' +
+        '<div class="qa-examples">' + examples.map(function (q) {
+          return '<button type="button" class="qa-example" data-q="' + q + '">' + q + '</button>';
+        }).join('') + '</div></div>';
+      resultsContainer.innerHTML = hint;
+      var exBtns = resultsContainer.querySelectorAll('.qa-example');
+      for (var ei = 0; ei < exBtns.length; ei++) {
+        exBtns[ei].addEventListener('click', function () {
+          var q = this.getAttribute('data-q');
+          if (input) input.value = q;
+          if (q) askAI(q);
+        });
+      }
     }
   }
 
@@ -282,6 +312,11 @@
 
   function askAI(query) {
     if (!query) return;
+    answerLocal(query);
+  }
+
+  function askAI_legacy_remote(query) {
+    if (!query) return;
     var endpoint = getQAEndpoint();
     if (!endpoint) {
       renderAIUnavailable();
@@ -297,6 +332,170 @@
     if (input) input.value = '';
     startTurn(query);
     attemptAI(query);
+  }
+
+  // ===== 站内检索式问答（本地，无外部依赖） =====
+  var _searchIndexPromise = null;
+  function loadSearchIndex() {
+    if (_searchIndexPromise) return _searchIndexPromise;
+    _searchIndexPromise = fetch('./assets/js/search-index.json')
+      .then(function (r) { if (!r.ok) throw new Error('index ' + r.status); return r.json(); })
+      .catch(function (e) { _searchIndexPromise = null; throw e; });
+    return _searchIndexPromise;
+  }
+  // ===== 检索：实体加权 + 泛词降权 + IDF，提升精确度 =====
+  var STOP = { '组织':1,'变化':1,'怎么':1,'什么':1,'如何':1,'为什么':1,'的是':1,'一个':1,'这个':1,'那个':1,'现在':1,'这些':1,'哪些':1,'是否':1,'可以':1,'需要':1,'已经':1,'还是':1,'就是':1,'不是':1,'时候':1,'方面':1,'问题':1 };
+  var ENTITY = { '腾讯':1,'字节':1,'阿里':1,'阿里巴巴':1,'meta':1,'微软':1,'谷歌':1,'google':1,'华为':1,'京东':1,'拼多多':1,'百度':1,'美团':1,'小米':1,'openai':1,'苹果':1,'amazon':1,'亚马逊':1,'nvidia':1,'英伟达':1,'anthropic':1,'deepseek':1 };
+
+  function tokenize(q) {
+    q = (q || '').toLowerCase();
+    var toks = {};
+    // 英文/数字词
+    var lats = q.match(/[a-z0-9]+/g) || [];
+    lats.forEach(function (w) { if (w.length >= 2) toks[w] = 3; });
+    // 中文 2-gram
+    var cjk = q.match(/[\u4e00-\u9fa5]+/g) || [];
+    cjk.forEach(function (seg) {
+      for (var i = 0; i < seg.length - 1; i++) {
+        var bg = seg.substr(i, 2);
+        var w = STOP[bg] ? 0.3 : 1.5;
+        toks[bg] = (toks[bg] || 0) + w;
+      }
+      if (seg.length === 1) toks[seg] = (toks[seg] || 0) + 1;
+    });
+    // 实体加权：查询里出现已知实体，大幅提权
+    for (var e in ENTITY) { if (q.indexOf(e) >= 0) toks[e] = (toks[e] || 0) + 6; }
+    return toks;
+  }
+
+  // IDF：预扫描所有段落算每个 token 的文档频率（粗略：多少文章含该词）
+  function buildIDF(arts) {
+    var df = {};
+    for (var i = 0; i < arts.length; i++) {
+      var txt = (arts[i].t || '') + ' ' + (arts[i].p || []).map(function (p) { return p.x; }).join(' ');
+      txt = txt.toLowerCase();
+      for (var k in tokCache) { if (txt.indexOf(k) >= 0) df[k] = (df[k] || 0) + 1; }
+    }
+    return df;
+  }
+  var tokCache = {};
+
+  function scoreText(text, toks, idf, N) {
+    var t = (text || '').toLowerCase();
+    var score = 0;
+    for (var k in toks) {
+      var idx = t.indexOf(k);
+      if (idx >= 0) {
+        var c = 0, p = 0;
+        while ((p = t.indexOf(k, p)) >= 0) { c++; p += k.length; }
+        var idfw = 1;
+        if (idf) { var d = idf[k] || 1; idfw = Math.log((N + 1) / (d + 0.5)); if (idfw < 0.2) idfw = 0.2; }
+        score += toks[k] * (1 + Math.log(c)) * idfw;
+      }
+    }
+    return score;
+  }
+
+  function retrieveHits(data, query) {
+    var toks = tokenize(query);
+    tokCache = toks;
+    var arts = (data && data.arts) || [];
+    var N = arts.length;
+    var idf = buildIDF(arts);
+    var scored = [];
+    for (var ai = 0; ai < N; ai++) {
+      var a = arts[ai];
+      for (var pi = 0; pi < a.p.length; pi++) {
+        var para = a.p[pi];
+        var sc = scoreText(para.x, toks, idf, N) + scoreText(a.t || '', toks, idf, N) * 1.6;
+        if (sc > 0) scored.push({ a: a, para: para, sc: sc });
+      }
+    }
+    scored.sort(function (x, y) { return y.sc - x.sc; });
+    var picked = [], perArt = {}, seenText = {};
+    for (var i = 0; i < scored.length && picked.length < 4; i++) {
+      var it = scored[i]; var u = it.a.u;
+      if ((perArt[u] || 0) >= 2) continue;
+      var tk = it.para.x.slice(0, 40);
+      if (seenText[tk]) continue;
+      seenText[tk] = 1; perArt[u] = (perArt[u] || 0) + 1; picked.push(it);
+    }
+    return picked;
+  }
+
+  function renderRawHits(query, picked) {
+    if (aiThinkingEl && aiThinkingEl.parentNode) { aiAnswerEl.removeChild(aiThinkingEl); aiThinkingEl = null; }
+    if (picked.length === 0) {
+      aiAnswerEl.innerHTML = '<div class="qa-error">没有在站内找到与「' + escapeHtml(query) + '」相关的原文。可以换个说法，或到「文章」里浏览分类。</div>';
+      finishAI([]); return;
+    }
+    var html = '<div class="qa-lead">以下是站内最相关的原文段落（未做改写汇总）：</div>';
+    var sources = [];
+    for (var j = 0; j < picked.length; j++) {
+      var it2 = picked[j];
+      sources.push({ url: it2.a.u, title: it2.a.t, heading: it2.para.s || '' });
+      html += '<div class="qa-hit"><div class="qa-hit-meta">[' + (j + 1) + '] ' + escapeHtml(it2.a.t) + (it2.para.s ? ' · ' + escapeHtml(it2.para.s) : '') + (it2.a.d ? ' · ' + escapeHtml(it2.a.d) : '') + '</div><div class="qa-hit-text">' + escapeHtml(it2.para.x) + '</div><a class="qa-hit-link" href="' + safeHref(it2.a.u) + '" target="_blank" rel="noopener">阅读全文 →</a></div>';
+    }
+    aiAnswerRaw = '[local]';
+    aiAnswerEl.innerHTML = html;
+    renderSources(sources);
+    finishAI(sources);
+  }
+
+  // 主流程：检索 → 有后端则 RAG 生成，否则/失败退回原文
+  function answerLocal(query) {
+    if (!aiBusy) { aiBusy = true; updateSendState(); }
+    if (aiConversation.length === 0 && !aiConvEl) renderAIContainer();
+    if (input) input.value = '';
+    startTurn(query);
+    if (aiThinkingEl) aiThinkingEl.textContent = '正在检索并生成…';
+    loadSearchIndex().then(function (data) {
+      var picked = retrieveHits(data, query);
+      var endpoint = getQAEndpoint();
+      var sources = picked.map(function (it) {
+        var frag = '#:~:text=' + encodeURIComponent((it.para.x || '').slice(0, 24));
+        return { url: it.a.u, href: it.a.u + frag, title: it.a.t, heading: it.para.s || '' };
+      });
+      if (!endpoint || picked.length === 0) {
+        // 无后端 或 无资料：退回原文（无资料时给出提示）
+        renderRawHits(query, picked);
+        aiBusy = false; updateSendState(); return;
+      }
+      // 有后端：把检索到的原文段落作为 contexts 发给 RAG 服务，流式生成
+      var contexts = picked.map(function (it) { return { title: it.a.t, section: it.para.s || '', text: it.para.x }; });
+      if (aiAnswerEl) aiAnswerEl.innerHTML = '';
+      if (aiThinkingEl) { aiThinkingEl.textContent = '正在生成…'; aiAnswerEl.appendChild(aiThinkingEl); }
+      fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'text/event-stream' },
+        body: JSON.stringify({ question: query, contexts: contexts, history: aiConversation.slice(-6).map(function(h){return {role:h.role,text:h.text};}) })
+      }).then(function (res) {
+        if (!res.ok || !res.body) throw new Error('HTTP ' + res.status);
+        var gotAny = false;
+        return readSSE(res.body.getReader(), function (evt) {
+          if (evt.type === 'delta') {
+            if (aiThinkingEl && aiThinkingEl.parentNode) { aiAnswerEl.removeChild(aiThinkingEl); aiThinkingEl = null; }
+            gotAny = true; appendDelta(evt.text || '');
+          } else if (evt.type === 'error') {
+            throw new Error(evt.message || '生成出错');
+          }
+        }).then(function () {
+          if (!gotAny) throw new Error('empty');
+          renderSources(sources);
+          finishAI(sources);
+          aiBusy = false; updateSendState();
+        });
+      }).catch(function (e) {
+        // 生成失败 → 兜底检索原文
+        if (aiAnswerEl) aiAnswerEl.innerHTML = '<div class="qa-lead">AI 生成暂不可用，先为你列出站内最相关原文：</div>';
+        renderRawHits(query, picked);
+        aiBusy = false; updateSendState();
+      });
+    }).catch(function (e) {
+      if (aiThinkingEl && aiThinkingEl.parentNode) { aiAnswerEl.removeChild(aiThinkingEl); aiThinkingEl = null; }
+      renderAIError('检索索引加载失败：' + (e && e.message ? e.message : e));
+      aiBusy = false; updateSendState();
+    });
   }
 
   function renderAIContainer() {
@@ -536,7 +735,7 @@
       a.target = '_blank';
       a.rel = 'noopener noreferrer';
       a.id = 'aih-search-ref-' + (i + 1);
-      var href = safeHref(s.url);
+      var href = safeHref(s.href || s.url);
       if (href) {
         a.href = href;
         a.title = href;
@@ -607,6 +806,7 @@
     dialog.classList.add('active');
     setTimeout(function () { if (input) input.focus(); }, 100);
     document.body.style.overflow = 'hidden';
+    if (mode === 'ai') renderAIHint();
   }
 
   function close() {
@@ -619,14 +819,15 @@
     aiConversation = [];
     aiConvEl = null;
     if (input) input.value = '';
-    mode = 'article';
+    mode = 'ai';
     var tabs = dialog.querySelectorAll('.search-tab');
     for (var i = 0; i < tabs.length; i++) {
-      tabs[i].classList.toggle('active', tabs[i].getAttribute('data-mode') === 'article');
+      tabs[i].classList.toggle('active', tabs[i].getAttribute('data-mode') === 'ai');
     }
-    input.placeholder = '搜索文章、术语或判断…';
-    if (sendBtn) sendBtn.style.display = 'none';
-    footerEl.innerHTML = '按 <kbd>↑</kbd><kbd>↓</kbd> 导航 · <kbd>Enter</kbd> 打开 · <kbd>Esc</kbd> 关闭';
+    input.placeholder = '问 AI 任何关于组织、AI、人才战略的问题…';
+    if (sendBtn) sendBtn.style.display = '';
+    footerEl.innerHTML = '<kbd>Enter</kbd> 发送 · <kbd>Esc</kbd> 关闭';
+    renderAIHint();
     document.body.style.overflow = '';
   }
 

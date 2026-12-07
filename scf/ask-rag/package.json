@@ -1,0 +1,7 @@
+{
+  "name": "aihr-ask-rag",
+  "version": "1.0.0",
+  "description": "AIHR 站内 RAG 问答云函数（Agnes 大模型）",
+  "main": "index.js",
+  "engines": { "node": ">=18" }
+}

@@ -1,0 +1,95 @@
+/* ===== 首页极简 + 活网络（Apple-minimal × AI 组织引擎）— 2026-12-05 =====
+   单一真相，无重复定义。黑白灰为主，橄榄绿只做信号/焦点。 */
+
+.mx-wrap{max-width:1080px;margin:0 auto;padding:0 var(--space-lg);}
+
+/* —— 立论 —— */
+.mx-lead{display:grid;grid-template-columns:minmax(0,1fr) clamp(200px,24vw,320px);gap:clamp(1.5rem,4vw,3rem);align-items:start;padding:clamp(4rem,9vw,7.5rem) 0 clamp(3.5rem,7vw,5.5rem);}
+.mx-lead-copy{max-width:680px;position:relative;z-index:2;}
+.mx-eyebrow{display:inline-flex;align-items:center;gap:.55rem;font-family:var(--font-mono);font-size:.76rem;font-weight:600;
+  letter-spacing:.18em;text-transform:uppercase;color:var(--text-muted);margin:0 0 clamp(1.8rem,3.5vw,2.6rem);}
+.mx-eyebrow::before{content:"";width:24px;height:1.5px;background:var(--accent);display:inline-block;}
+.mx-title{font-family:var(--font-heading-cjk);font-size:clamp(2.6rem,5.4vw,4.6rem);font-weight:600;letter-spacing:0;
+  line-height:1.12;color:var(--text);margin:0;text-wrap:balance;}
+.mx-em{color:var(--accent);position:relative;white-space:nowrap;}
+.mx-em::after{content:"";position:absolute;left:-.04em;right:-.04em;bottom:-.02em;height:.3em;background:var(--accent-pale);z-index:-1;border-radius:2px;transform:rotate(-.5deg);}
+.mx-sub{font-size:clamp(1.05rem,1.8vw,1.3rem);line-height:1.75;color:var(--text-secondary);margin:clamp(1.8rem,3.5vw,2.6rem) 0 0;max-width:600px;text-wrap:pretty;}
+
+/* —— AI 搜索 = 首屏主 CTA —— */
+.mx-search{display:flex;align-items:center;gap:.85rem;width:100%;max-width:560px;margin:clamp(2.4rem,4vw,3.2rem) 0 0;
+  padding:1.15rem 1.35rem;border:1.5px solid var(--line-strong);border-radius:16px;background:var(--surface);color:var(--text);
+  font:inherit;font-size:1.08rem;cursor:pointer;text-align:left;transition:border-color .22s var(--ease),box-shadow .22s var(--ease),transform .22s var(--ease);}
+.mx-search:hover{border-color:var(--accent);box-shadow:0 14px 40px -18px rgba(63,98,18,.35);transform:translateY(-1px);}
+.mx-search:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.mx-search svg{width:21px;height:21px;flex:0 0 auto;color:var(--accent);}
+.mx-search > span:nth-child(2){flex:1;color:var(--text-muted);}
+.mx-kbd{display:inline-flex;gap:3px;}
+.mx-kbd kbd{font-family:var(--font-mono);font-size:.72rem;background:var(--bg);border:1px solid var(--line-strong);border-radius:5px;padding:1px 7px;color:var(--text-secondary);}
+
+.mx-actions{display:flex;align-items:center;gap:var(--space-xl);margin:clamp(1.8rem,3vw,2.4rem) 0 0;flex-wrap:wrap;}
+.mx-btn--primary{display:inline-flex;align-items:center;justify-content:center;font-size:1rem;font-weight:600;font-family:inherit;
+  padding:.85rem 1.8rem;border-radius:980px;background:var(--accent);color:var(--on-strong);text-decoration:none;border:1px solid var(--accent);
+  transition:opacity .2s var(--ease),transform .2s var(--ease);}
+.mx-btn--primary:hover{opacity:.9;transform:translateY(-1px);}
+.mx-link{font-size:1rem;color:var(--text);text-decoration:none;border-bottom:none;display:inline-flex;align-items:center;gap:.3rem;transition:color .2s var(--ease);}
+.mx-link:hover{color:var(--accent);}
+
+/* —— 右上角活网络 —— */
+.mx-herofig{margin:0;align-self:start;justify-self:end;width:100%;max-width:320px;display:flex;flex-direction:column;align-items:center;padding-top:clamp(.4rem,1.5vw,1rem);}
+.mx-netcv{position:relative;width:100%;aspect-ratio:1/1;}
+.mx-net-canvas{position:absolute;inset:0;width:100%;height:100%;display:block;}
+.mx-net-fallback{position:absolute;inset:0;width:100%;height:100%;}
+.mx-netcv.js-on .mx-net-fallback{display:none;}
+.mx-herocap{margin-top:.5rem;font-family:var(--font-mono);font-size:.66rem;letter-spacing:.04em;color:var(--text-muted);line-height:1.5;text-align:center;}
+.mx-herocap-k{color:var(--accent);font-weight:600;}
+
+/* —— 三条脉络：极简列表 —— */
+.mx-index{border-top:1px solid var(--line);padding:clamp(3rem,6vw,5rem) 0 clamp(4rem,8vw,7rem);}
+.mx-index-head{display:flex;align-items:baseline;justify-content:space-between;gap:var(--space-lg);flex-wrap:wrap;margin-bottom:clamp(2rem,4vw,3rem);}
+.mx-index-title{font-family:var(--font-heading-cjk);font-size:1rem;font-weight:600;letter-spacing:.02em;color:var(--text);}
+.mx-index-note{font-family:var(--font-mono);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);}
+.mx-index-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line);}
+.mx-index-list li{border-bottom:1px solid var(--line);}
+.mx-row{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:clamp(1rem,4vw,3rem);
+  padding:clamp(1.6rem,3.5vw,2.6rem) 0;text-decoration:none;color:inherit;border-bottom:none;transition:padding-left .3s var(--ease);}
+.mx-row:hover{padding-left:.5rem;}
+.mx-row-num{font-family:var(--font-mono);font-size:.8rem;font-weight:600;color:var(--text-muted);letter-spacing:.1em;padding-top:.4rem;}
+.mx-row-body{display:flex;flex-direction:column;gap:.5rem;min-width:0;}
+.mx-row-name{font-family:var(--font-heading-cjk);font-size:clamp(1.5rem,2.8vw,2.1rem);font-weight:600;color:var(--text);letter-spacing:0;line-height:1.2;transition:color .2s var(--ease);}
+.mx-row:hover .mx-row-name{color:var(--accent);}
+.mx-row-desc{font-size:1rem;line-height:1.7;color:var(--text-secondary);max-width:560px;}
+.mx-row-go{font-family:var(--font-mono);font-size:.82rem;color:var(--text-muted);letter-spacing:.04em;white-space:nowrap;transition:color .2s var(--ease),transform .3s var(--ease);align-self:center;}
+.mx-row:hover .mx-row-go{color:var(--accent);transform:translateX(3px);}
+
+/* —— latest-scroll 横向滚动容器 —— */
+.latest-scroll-wrapper{position:relative}
+.latest-scroll-container{display:flex;gap:1.5rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:1rem;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:var(--line-strong) transparent;cursor:grab}
+.latest-scroll-container::-webkit-scrollbar{height:6px}
+.latest-scroll-container::-webkit-scrollbar-thumb{background-color:var(--line-strong);border-radius:3px}
+.latest-scroll-container .article-card{flex:0 0 auto;width:320px;scroll-snap-align:start;margin:0;background:transparent;border:none;border-top:1px solid var(--line);border-radius:0;overflow:visible;transition:padding-left .3s var(--ease);position:relative;padding:var(--space-lg) 0}
+.latest-scroll-container .article-card:hover{transform:none;box-shadow:none;padding-left:.4rem}
+.latest-scroll-container .article-card::before{display:none}
+.latest-scroll-container .article-card .card-link{padding:0;display:block;text-decoration:none;color:inherit;border:none}
+.latest-scroll-container .card-tag{font-family:var(--font-mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:transparent;padding:0;border-radius:0;margin-bottom:var(--space-sm)}
+.latest-scroll-container .article-card h3{font-family:var(--font-heading-cjk);font-size:1.18rem;font-weight:600;line-height:1.42;color:var(--text);margin:0 0 var(--space-sm);letter-spacing:0}
+.latest-scroll-container .article-card:hover h3{color:var(--accent)}
+.latest-scroll-container .card-excerpt{font-size:.92rem;line-height:1.65;color:var(--text-secondary);-webkit-line-clamp:2}
+.latest-scroll-container .article-card time{font-family:var(--font-mono);font-size:.7rem;color:var(--text-muted);letter-spacing:.04em;margin-top:var(--space-sm);display:block}
+.latest-scroll-container .article-card.featured{width:420px}
+.latest-scroll-container.grabbing{cursor:grabbing}
+
+@media(max-width:900px){
+  .mx-lead{grid-template-columns:1fr;}
+  .mx-lead .mx-herofig{justify-self:center;max-width:240px;margin:var(--space-lg) 0 0;}
+}
+@media(max-width:768px){
+  .mx-wrap{padding:0 var(--space-md);}
+  .mx-lead{padding:clamp(3.5rem,10vw,5rem) 0 clamp(3rem,8vw,4rem);}
+  .mx-title{overflow-wrap:anywhere;}
+  .mx-sub{overflow-wrap:anywhere;}
+  .mx-row{grid-template-columns:auto 1fr;gap:.75rem 1.25rem;}
+  .mx-row-go{grid-column:2;justify-self:start;align-self:start;}
+  .mx-row-desc{font-size:.95rem;}
+  .latest-scroll-container .article-card,.latest-scroll-container .article-card.featured{width:280px}
+}
+@media(prefers-reduced-motion:reduce){.mx-row,.mx-btn--primary{transition:none;}}

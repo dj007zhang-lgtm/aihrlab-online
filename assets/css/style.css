@@ -203,8 +203,8 @@
 /* D 支柱：带右侧 sticky 目录的文章布局，利用宽屏两侧空间（试点：big-tech-ai-org-2026） */
 .article-layout--with-toc{display:grid;grid-template-columns:minmax(0,720px) 264px;gap:52px;max-width:1036px;margin:0 auto;align-items:start}
 .toc-sidebar{position:sticky;top:88px;align-self:start}
-.toc{background:var(--bg-subtle);border:1px solid var(--line);border-radius:12px;padding:1.05rem 1.15rem}
-.toc h4{font-size:var(--fs-2);font-weight:700;letter-spacing:.08em;color:var(--text-secondary);text-transform:uppercase;margin:0 0 .7rem}
+.toc{background:transparent;border:none;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;padding:1.3rem 0}
+.toc h4{font-family:var(--font-mono);font-size:.74rem;font-weight:700;letter-spacing:.16em;color:var(--text-muted);text-transform:uppercase;margin:0 0 1rem}
 .toc ol{list-style:decimal;padding-left:1.25rem;margin:0}
 .toc li{margin:0 0 .55rem;line-height:1.5}
 .toc li:last-child{margin-bottom:0}
@@ -632,7 +632,7 @@ p:not([class*="hero"]):not([class*="subtitle"]),li,blockquote,figcaption,dd{max-
 .article-body h3,.article-content h3,.article-content-wrapper h3{font-size:var(--fs-6);font-family:var(--font-heading-cjk);font-weight:600;letter-spacing:0;margin-top:1.8rem;margin-bottom:.5rem;color:var(--text)}
 
 /* 引用块：背景 + 左侧信号线已足够区分，不加渐变、不加斜体（Butterick #08）*/
-.article-body blockquote,.article-content blockquote,.article-content-wrapper blockquote{margin:1.8em 0;padding:1em 1.3em;background:var(--bg-warm);border-left:4px solid var(--accent);border-radius:0 8px 8px 0;color:var(--text-secondary);font-family:var(--font-serif);font-size:var(--fs-4);line-height:1.8}
+.article-body blockquote,.article-content blockquote,.article-content-wrapper blockquote{margin:2em 0;padding:0 0 0 1.5em;background:transparent;border-left:3px solid var(--accent);border-radius:0;color:var(--text);font-family:var(--font-serif);font-size:var(--fs-5);line-height:1.75}
 
 /* 列表与表格 */
 .article-body ul,.article-body ol,.article-content ul,.article-content ol,.article-content-wrapper ul,.article-content-wrapper ol{margin:1.15em 0;padding-left:1.6em}
@@ -660,3 +660,31 @@ p:not([class*="hero"]):not([class*="subtitle"]),li,blockquote,figcaption,dd{max-
 .article-body figure img,.article-content figure img,.article-content-wrapper figure img{display:block;max-width:100%;height:auto;margin:0 auto}
 .article-body figcaption,.article-content figcaption,.article-content-wrapper figcaption{margin-top:.9em;font-size:var(--fs-2);line-height:1.6;letter-spacing:0;text-align:left;color:var(--text-secondary)}
 .article-body .figure-source,.article-content .figure-source,.article-content-wrapper .figure-source{display:block;margin-top:.4em;font-size:var(--fs-1);line-height:1.5;color:var(--text-muted)}
+
+/* —— 文章库列表页极简化（仅 .page-articles 作用域，2026-12-05）—— */
+.page-articles .hero{background:transparent;border-bottom:1px solid var(--line);padding:clamp(3rem,7vw,5rem) 0 clamp(2rem,4vw,3rem)}
+.page-articles .hero-illustration{display:none}
+.page-articles .hero-inner{display:block;max-width:900px;margin:0 auto;padding:0 var(--space-lg)}
+.page-articles .hero h1{font-family:var(--font-heading-cjk);font-size:clamp(2.2rem,4.6vw,3.4rem);font-weight:600;letter-spacing:0;color:var(--text);margin:0 0 var(--space-md)}
+.page-articles .hero-sub{font-size:clamp(1rem,1.6vw,1.15rem);line-height:1.75;color:var(--text-secondary);max-width:560px;margin:0}
+.page-articles .article-filters{margin:var(--space-xl) auto 0;max-width:900px}
+.page-articles .filter-btn{font-family:var(--font-mono);font-size:.78rem;letter-spacing:.04em;border-color:var(--line);border-radius:980px;background:transparent;color:var(--text-secondary)}
+.page-articles .filter-btn.active,.page-articles .filter-btn:hover{background:var(--accent);color:var(--on-strong);border-color:var(--accent);transform:none;box-shadow:none}
+.page-articles .article-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;max-width:900px;margin:clamp(2rem,4vw,3rem) auto 0;border-top:1px solid var(--line)}
+.page-articles .article-card{background:transparent;border:none;border-bottom:1px solid var(--line);border-radius:0;padding:clamp(1.5rem,3vw,2.2rem) 0;box-shadow:none !important;transform:none !important}
+.page-articles .article-card:nth-child(odd){padding-right:clamp(1.5rem,3vw,2.5rem);border-right:1px solid var(--line)}
+.page-articles .article-card:nth-child(even){padding-left:clamp(1.5rem,3vw,2.5rem)}
+.page-articles .article-card:hover{transform:none;box-shadow:none}
+.page-articles .article-card::before{display:none}
+.page-articles .card-link{padding:0}
+.page-articles .card-tag{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.1em;color:var(--accent);background:transparent;padding:0;border-radius:0}
+.page-articles .article-title{font-family:var(--font-heading-cjk);font-size:1.28rem;font-weight:600;line-height:1.42;color:var(--text);margin:.5rem 0 .6rem}
+.page-articles .card-excerpt{font-size:.94rem;line-height:1.72;color:var(--text-secondary);-webkit-line-clamp:2}
+.page-articles .article-date{font-family:var(--font-mono);font-size:.72rem;color:var(--text-muted);letter-spacing:.04em}
+@media(max-width:768px){
+  .page-articles .article-grid{grid-template-columns:1fr}
+  .page-articles .article-card:nth-child(odd){padding-right:0;border-right:none}
+  .page-articles .article-card:nth-child(even){padding-left:0}
+  .page-articles .hero-inner{padding:0 var(--space-md)}
+}
+
