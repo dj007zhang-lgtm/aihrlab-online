@@ -1165,3 +1165,10 @@ URL: https://www.aihrlab.online/articles/anthropic-safety-headcount-gate-2026.ht
 据财联社二〇二六年十二月二日报道，腾讯非技术岗十二月起外部模型额度降至一成。据第一财经二〇二六年十二月六日报道，腾讯十二月四日向员工致歉，暂停按岗位限制模型类别的额度试点，十二月七日起取消对外部模型额度比例的限制。核心判断是，被撤回的是按岗位身份划分模型类别的做法，留下的是预算总量管理。模型选型权该按业务场景分配，HR该管预算总量与分配机制，不替员工指定模型。
 
 来源：https://www.aihrlab.online/articles/tencent-ai-quota-rollback-2026.html
+
+
+### 233. 字节把三条线收成职能制：AI转型拼的是能力复用
+
+据每日经济新闻二〇二六年十二月八日报道，字节跳动完成新一轮组织架构调整，把抖音、TikTok、头条、番茄小说与红果短剧的产品战略、研发、算法团队整合成公司级职能，CEO梁汝波兼任Seed Model部门负责人。核心判断是，这次动作既不是拆分也不是合并，而是把三条能力线从各产品线抽出横切成职能复用，同时把模型决策权收向顶层。AI转型改的是能力复用方式与决策权落点，不看设了多少AI部门。
+
+来源：https://www.aihrlab.online/articles/bytedance-functional-org-ai-reuse-2026.html
