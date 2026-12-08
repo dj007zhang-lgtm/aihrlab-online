@@ -6749,5 +6749,36 @@
     ],
     "sitemap_urls_before": 390,
     "sitemap_urls_after": 390
+  },
+  {
+    "date": "2026-12-09 06:24",
+    "commit": "59ebef6a8ed5210ee386d8292216a6e6f3381113",
+    "message": "feat: 发布字节职能化组织调整文章与四源同步",
+    "files_count": 21,
+    "files": [
+      "articles/bytedance-functional-org-ai-reuse-2026.html",
+      "articles/index.html",
+      "assets/images/banners/bytedance-functional-org-ai-reuse-2026.webp",
+      "assets/js/article-index.json",
+      "assets/js/tags.json",
+      "categories/ai-hr.html",
+      "categories/ai-org.html",
+      "categories/ai-transformation.html",
+      "categories/ai.html",
+      "categories/bigtech.html",
+      "categories/hr.html",
+      "categories/methodology.html",
+      "categories/org-change.html",
+      "categories/research-report.html",
+      "categories/x.html",
+      "llms-full.txt",
+      "sitemap.xml",
+      "tags/ai-transformation.html",
+      "tags/bigtech.html",
+      "tags/index.html",
+      "tags/leadership.html"
+    ],
+    "sitemap_urls_before": 391,
+    "sitemap_urls_after": 391
   }
 ]
