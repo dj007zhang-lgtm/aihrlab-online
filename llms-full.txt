@@ -1172,3 +1172,10 @@ URL: https://www.aihrlab.online/articles/anthropic-safety-headcount-gate-2026.ht
 据每日经济新闻二〇二六年十二月八日报道，字节跳动完成新一轮组织架构调整，把抖音、TikTok、头条、番茄小说与红果短剧的产品战略、研发、算法团队整合成公司级职能，CEO梁汝波兼任Seed Model部门负责人。核心判断是，这次动作既不是拆分也不是合并，而是把三条能力线从各产品线抽出横切成职能复用，同时把模型决策权收向顶层。AI转型改的是能力复用方式与决策权落点，不看设了多少AI部门。
 
 来源：https://www.aihrlab.online/articles/bytedance-functional-org-ai-reuse-2026.html
+
+
+### 234. 字节阿里一周接连收权：AI动态看决策权不看部门名
+
+据每日经济新闻二〇二六年十二月八日报道与IT之家二〇二六年十二月九日报道，字节CEO梁汝波兼任Seed Model部门负责人并把信息平台的产品战略、研发、算法整合成公司级职能，阿里在ATH下成立企业AI事业部把千问办公、钉钉、Qoder、瓴羊合流由陈宇森统筹。核心判断是，两家组织名称方向相反，动作却是同一个，把AI决策权收向一号位，把分散能力横切复用。看动态不看设了几个部门，看汇报线往哪里收，看能力往哪里流。
+
+来源：https://www.aihrlab.online/articles/bigtech-ai-timeline-decision-2026.html
