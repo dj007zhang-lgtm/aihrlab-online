@@ -6780,5 +6780,29 @@
     ],
     "sitemap_urls_before": 391,
     "sitemap_urls_after": 391
+  },
+  {
+    "date": "2026-12-10 08:56",
+    "commit": "ae3d004020cbad9bd97f93ddf344bcc00d1e612a",
+    "message": "content: 字节阿里一周接连收权AI动态时间线 决策权与能力复用判断",
+    "files_count": 14,
+    "files": [
+      "articles/bigtech-ai-timeline-decision-2026.html",
+      "assets/images/banners/bigtech-ai-timeline-decision-2026.webp",
+      "articles/index.html",
+      "assets/js/article-index.json",
+      "assets/js/tags.json",
+      "categories/ai-hr.html",
+      "categories/bigtech.html",
+      "llms-full.txt",
+      "sitemap.xml",
+      "tags/ai-transformation.html",
+      "tags/bigtech.html",
+      "tags/index.html",
+      "tags/leadership.html",
+      "tags/org-change.html"
+    ],
+    "sitemap_urls_before": 392,
+    "sitemap_urls_after": 392
   }
 ]
