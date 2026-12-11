@@ -1186,3 +1186,10 @@ URL: https://www.aihrlab.online/articles/anthropic-safety-headcount-gate-2026.ht
 据央广网二〇二六年十二月三日报道与Salesforce官方二〇二六年十二月三日发布，字节把AI同事做成飞书里有姓名、部门、直属上级，审批后加入组织的成员，关键操作由负责人确认；Salesforce同日推出Agent Identity，给Agent独立身份与范围访问，十二月八日起个人Agent注册正式上线。核心判断是，Agent从工具变成组织成员，看的不是部署了多少个，而是有没有进入身份账本，谁发身份、谁定权限、谁为动作兜底、成本怎么记。四件事立起来，它才是组织成员，否则只是挂在个人账号下的工具。
 
 来源：https://www.aihrlab.online/articles/ai-colleague-identity-onboarding-2026.html
+
+
+### 236. 高盛把AI提效算进招聘：转型先收窄入口
+
+据彭博二〇二六年十二月十一日报道，高盛高层讨论把投资银行业务年度初级人员招聘规模削减至少一成，方式是减少横向引进与压缩明年发放的暑期实习名额，对象是顾问与融资团队，不涉及交易员，计划尚未敲定。核心判断是，这不是裁员新闻，是招聘口径变化。当AI工具在面向客户的岗位上产生效率提升，企业先重算的不是现有员工数量，而是同等业务量还需要多少新人进入。HR要盯的不是少了多少个初级岗位，而是入口收窄之后，未来的高级岗位从哪里补判断样本。
+
+来源：https://www.aihrlab.online/articles/goldman-ai-hiring-funnel-2026.html
