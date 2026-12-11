@@ -6804,5 +6804,27 @@
     ],
     "sitemap_urls_before": 392,
     "sitemap_urls_after": 392
+  },
+  {
+    "date": "2026-12-11 17:30",
+    "commit": "eddc70b9eab7ccfc22fdaecad6fa96df8dd8f824",
+    "message": "feat: 发布 Agent 身份账本新文与四源同步",
+    "files_count": 12,
+    "files": [
+      "articles/ai-colleague-identity-onboarding-2026.html",
+      "assets/images/banners/ai-colleague-identity-onboarding-2026.webp",
+      "articles/index.html",
+      "assets/js/article-index.json",
+      "assets/js/tags.json",
+      "categories/bigtech.html",
+      "llms-full.txt",
+      "sitemap.xml",
+      "tags/agent.html",
+      "tags/ai-transformation.html",
+      "tags/bigtech.html",
+      "tags/index.html"
+    ],
+    "sitemap_urls_before": 393,
+    "sitemap_urls_after": 393
   }
 ]
