@@ -1179,3 +1179,10 @@ URL: https://www.aihrlab.online/articles/anthropic-safety-headcount-gate-2026.ht
 据每日经济新闻二〇二六年十二月八日报道与IT之家二〇二六年十二月九日报道，字节CEO梁汝波兼任Seed Model部门负责人并把信息平台的产品战略、研发、算法整合成公司级职能，阿里在ATH下成立企业AI事业部把千问办公、钉钉、Qoder、瓴羊合流由陈宇森统筹。核心判断是，两家组织名称方向相反，动作却是同一个，把AI决策权收向一号位，把分散能力横切复用。看动态不看设了几个部门，看汇报线往哪里收，看能力往哪里流。
 
 来源：https://www.aihrlab.online/articles/bigtech-ai-timeline-decision-2026.html
+
+
+### 235. 字节给AI同事办入职：AI转型看身份不看数量
+
+据央广网二〇二六年十二月三日报道与Salesforce官方二〇二六年十二月三日发布，字节把AI同事做成飞书里有姓名、部门、直属上级，审批后加入组织的成员，关键操作由负责人确认；Salesforce同日推出Agent Identity，给Agent独立身份与范围访问，十二月八日起个人Agent注册正式上线。核心判断是，Agent从工具变成组织成员，看的不是部署了多少个，而是有没有进入身份账本，谁发身份、谁定权限、谁为动作兜底、成本怎么记。四件事立起来，它才是组织成员，否则只是挂在个人账号下的工具。
+
+来源：https://www.aihrlab.online/articles/ai-colleague-identity-onboarding-2026.html
