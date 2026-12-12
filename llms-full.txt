@@ -1193,3 +1193,10 @@ URL: https://www.aihrlab.online/articles/anthropic-safety-headcount-gate-2026.ht
 据彭博二〇二六年十二月十一日报道，高盛高层讨论把投资银行业务年度初级人员招聘规模削减至少一成，方式是减少横向引进与压缩明年发放的暑期实习名额，对象是顾问与融资团队，不涉及交易员，计划尚未敲定。核心判断是，这不是裁员新闻，是招聘口径变化。当AI工具在面向客户的岗位上产生效率提升，企业先重算的不是现有员工数量，而是同等业务量还需要多少新人进入。HR要盯的不是少了多少个初级岗位，而是入口收窄之后，未来的高级岗位从哪里补判断样本。
 
 来源：https://www.aihrlab.online/articles/goldman-ai-hiring-funnel-2026.html
+
+
+### 237. 字节撤掉前沿AI季度OKR：转型按任务分口径
+
+据36氪与智能涌现二〇二六年十二月三日报道，字节Seed管理层朱文佳在奖学金活动上首次系统披露，字节在前沿探索部门Seed Edge取消季度OKR和半年考核，目的是保护长期探索，并为Seed配独立豆包股激励与信息流动机制。取消范围限定在Seed Edge，Seed其他工作仍按原有节奏推进。核心判断是，取消考核不等于不要考核，而是把能不能用同一把尺子量这件事拆开，按任务的验证周期分口径。HR的可迁移动作是给任务分类配口径，而不是卷进取不取消OKR的争论。
+
+来源：https://www.aihrlab.online/articles/bytedance-edge-okr-evaluation-2026.html
