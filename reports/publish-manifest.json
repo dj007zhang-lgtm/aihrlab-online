@@ -6851,5 +6851,27 @@
     ],
     "sitemap_urls_before": 394,
     "sitemap_urls_after": 394
+  },
+  {
+    "date": "2026-12-13 06:14",
+    "commit": "54204cb4183384bf2c73676faaf09bd0fa900289",
+    "message": "feat: publish bytedance-edge-okr-evaluation-2026 (字节撤掉前沿AI季度OKR：转型按任务分口径)",
+    "files_count": 12,
+    "files": [
+      "articles/bytedance-edge-okr-evaluation-2026.html",
+      "assets/images/banners/bytedance-edge-okr-evaluation-2026.webp",
+      "articles/index.html",
+      "assets/js/article-index.json",
+      "assets/js/tags.json",
+      "categories/bigtech.html",
+      "llms-full.txt",
+      "sitemap.xml",
+      "tags/ai-transformation.html",
+      "tags/bigtech.html",
+      "tags/index.html",
+      "tags/org-change.html"
+    ],
+    "sitemap_urls_before": 395,
+    "sitemap_urls_after": 395
   }
 ]
