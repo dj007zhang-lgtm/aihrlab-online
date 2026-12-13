@@ -6873,5 +6873,27 @@
     ],
     "sitemap_urls_before": 395,
     "sitemap_urls_after": 395
+  },
+  {
+    "date": "2026-12-14 06:14",
+    "commit": "129b257ebc50a804097eddf7457c95a27b4da822",
+    "message": "feat: 新增蚂蚁合并灵光阿宝产研线文章（AI转型看履约闭环）",
+    "files_count": 12,
+    "files": [
+      "articles/antgroup-lingguang-abao-fulfillment-2026.html",
+      "assets/images/banners/antgroup-lingguang-abao-fulfillment-2026.webp",
+      "articles/index.html",
+      "assets/js/article-index.json",
+      "assets/js/tags.json",
+      "categories/bigtech.html",
+      "llms-full.txt",
+      "sitemap.xml",
+      "tags/ai-transformation.html",
+      "tags/bigtech.html",
+      "tags/index.html",
+      "tags/org-change.html"
+    ],
+    "sitemap_urls_before": 396,
+    "sitemap_urls_after": 396
   }
 ]
