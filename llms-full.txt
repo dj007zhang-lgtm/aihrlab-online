@@ -1200,3 +1200,10 @@ URL: https://www.aihrlab.online/articles/anthropic-safety-headcount-gate-2026.ht
 据36氪与智能涌现二〇二六年十二月三日报道，字节Seed管理层朱文佳在奖学金活动上首次系统披露，字节在前沿探索部门Seed Edge取消季度OKR和半年考核，目的是保护长期探索，并为Seed配独立豆包股激励与信息流动机制。取消范围限定在Seed Edge，Seed其他工作仍按原有节奏推进。核心判断是，取消考核不等于不要考核，而是把能不能用同一把尺子量这件事拆开，按任务的验证周期分口径。HR的可迁移动作是给任务分类配口径，而不是卷进取不取消OKR的争论。
 
 来源：https://www.aihrlab.online/articles/bytedance-edge-okr-evaluation-2026.html
+
+
+### 238. 蚂蚁合并灵光阿宝产研线：AI转型看履约闭环
+
+据科创板日报二〇二六年十二月八日独家报道，蚂蚁集团整合灵光与阿宝产研团队，成立新灵光团队，由蔡伟牵头，蚂蚁截至发稿未公开回应。据同花顺二〇二六年十二月十日报道，整合更多是中台研发资源收拢，灵光同期上线支付宝小程序直连与AI付，外部连接器增至七十九项。核心判断是，这不是产品线合并，是研发中台收拢；看AI转型落地，看的不是设了几个智能体，是有没有把办事能力接进从需求识别到交易支付的履约闭环，以及谁对端到端结果负责。HR的可迁移动作是给AI项目配归属表、履约表和授权表。
+
+来源：https://www.aihrlab.online/articles/antgroup-lingguang-abao-fulfillment-2026.html
