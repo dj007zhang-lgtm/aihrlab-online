@@ -6895,5 +6895,29 @@
     ],
     "sitemap_urls_before": 396,
     "sitemap_urls_after": 396
+  },
+  {
+    "date": "2026-12-15 06:16",
+    "commit": "09a51a4cd0c8f00790856e76518a13aebf206607",
+    "message": "feat: NEC用AI管AI员工文章（转型先立验收闸门）",
+    "files_count": 14,
+    "files": [
+      "articles/nec-ai-workforce-governance-2026.html",
+      "assets/images/banners/nec-ai-workforce-governance-2026.webp",
+      "articles/index.html",
+      "assets/js/article-index.json",
+      "assets/js/tags.json",
+      "categories/org-change.html",
+      "llms-full.txt",
+      "sitemap.xml",
+      "tags/agent.html",
+      "tags/ai-transformation.html",
+      "tags/bigtech.html",
+      "tags/governance.html",
+      "tags/index.html",
+      "tags/org-change.html"
+    ],
+    "sitemap_urls_before": 397,
+    "sitemap_urls_after": 397
   }
 ]
