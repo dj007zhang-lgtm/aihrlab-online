@@ -6919,5 +6919,30 @@
     ],
     "sitemap_urls_before": 397,
     "sitemap_urls_after": 397
+  },
+  {
+    "date": "2026-12-16 06:27",
+    "commit": "5b4049e67192ebf21bd382f1e91d943faff795d1",
+    "message": "feat: 微软不再承诺人数·AI转型改承诺口径(大厂实践)",
+    "files_count": 15,
+    "files": [
+      "articles/microsoft-headcount-promise-commitment-2026.html",
+      "assets/images/banners/microsoft-headcount-promise-commitment-2026.webp",
+      "assets/js/article-index.json",
+      "assets/js/tags.json",
+      "articles/index.html",
+      "llms-full.txt",
+      "categories/bigtech.html",
+      "categories/org-change.html",
+      "tags/bigtech.html",
+      "tags/ai-transformation.html",
+      "tags/leadership.html",
+      "tags/org-change.html",
+      "tags/talent.html",
+      "tags/index.html",
+      "sitemap.xml"
+    ],
+    "sitemap_urls_before": 398,
+    "sitemap_urls_after": 398
   }
 ]
