@@ -1214,3 +1214,8 @@ URL: https://www.aihrlab.online/articles/anthropic-safety-headcount-gate-2026.ht
 据NEC二〇二六年十二月十四日官方发布，该公司在AI自律型组织里新设运营中心，用AI盯着AI员工，把最终判断、紧急停机和独立审计留给人。AI员工从设立时的十七体增至约二百体，靠的不是一个个人盯，是把受入检查、权限授予、异常升级做成可核验的闸门。核心判断是，AI员工上量之后，转型门槛不在部署多少智能体，在验收权、停机权、审计权有没有具体的人和流程接着。HR的可迁移动作是给AI员工配身份权限表、异常升级表和暗默知回流表。
 
 来源：https://www.aihrlab.online/articles/nec-ai-workforce-governance-2026.html
+### 240. 微软不再承诺人数：AI转型改的是承诺口径
+
+据GeekWire二〇二六年十二月十三日报道，微软十二月八日股东大会上，总裁Brad Smith说在科技业改变不是可选项，明确不承诺未来员工数，CEO Nadella把十一人重度使用AI的团队当样板。判断是，AI转型里公司和员工的争议点从裁不裁移到承诺什么，HR的迁移动作是重写承诺口径表、团队规模重定表和自愿退出复盘表。事件日期与 DEC 历史分开标注，自愿买断接受人数未披露处如实写明，不作因果推断。
+
+来源：https://www.aihrlab.online/articles/microsoft-headcount-promise-commitment-2026.html
