@@ -1219,3 +1219,9 @@ URL: https://www.aihrlab.online/articles/anthropic-safety-headcount-gate-2026.ht
 据GeekWire二〇二六年十二月十三日报道，微软十二月八日股东大会上，总裁Brad Smith说在科技业改变不是可选项，明确不承诺未来员工数，CEO Nadella把十一人重度使用AI的团队当样板。判断是，AI转型里公司和员工的争议点从裁不裁移到承诺什么，HR的迁移动作是重写承诺口径表、团队规模重定表和自愿退出复盘表。事件日期与 DEC 历史分开标注，自愿买断接受人数未披露处如实写明，不作因果推断。
 
 来源：https://www.aihrlab.online/articles/microsoft-headcount-promise-commitment-2026.html
+
+### 241. 大厂拆中层补不出台阶：AI转型看晋升缺口
+
+据虎嗅网二〇二六年十二月十一日报道，字节十二月八日把产品、研发、算法收成公司级共享职能并收权到CEO，阿里次日四合一成立企业AI事业部，腾讯在周年讲话里说未来不一定需要那么多管理岗位，李彦宏十一月十二日在百度世界2026上把岗位拆成任务网络。四家方向一致，把拆小换敏捷收成集中换规模。真正的缺口不在年轻人有没有上位，而在拆旧阶梯的速度快过新激励与晋升结构被设计出来的速度。HR要盯的不是被抽掉的中间层是不是天花板，而是脚下的台阶。可迁移动作是画台阶图、任务定价表、破格复盘表。
+
+来源：https://www.aihrlab.online/articles/bigtech-promotion-ladder-gap-2026.html
