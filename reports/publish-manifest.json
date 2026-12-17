@@ -6944,5 +6944,29 @@
     ],
     "sitemap_urls_before": 398,
     "sitemap_urls_after": 398
+  },
+  {
+    "date": "2026-12-17 09:15",
+    "commit": "8eaa048856e17c5669209239dc2d73e0428b82fa",
+    "message": "feat: 发布晋升缺口文章 bigtech-promotion-ladder-gap-2026（大厂拆中层补不出台阶）",
+    "files_count": 14,
+    "files": [
+      "articles/bigtech-promotion-ladder-gap-2026.html",
+      "assets/images/banners/bigtech-promotion-ladder-gap-2026.webp",
+      "articles/index.html",
+      "assets/js/article-index.json",
+      "assets/js/tags.json",
+      "categories/bigtech.html",
+      "llms-full.txt",
+      "tags/ai-transformation.html",
+      "tags/bigtech.html",
+      "tags/index.html",
+      "tags/leadership.html",
+      "tags/org-change.html",
+      "tags/talent.html",
+      "sitemap.xml"
+    ],
+    "sitemap_urls_before": 399,
+    "sitemap_urls_after": 399
   }
 ]
