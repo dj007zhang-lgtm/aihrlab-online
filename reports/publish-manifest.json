@@ -6968,5 +6968,30 @@
     ],
     "sitemap_urls_before": 399,
     "sitemap_urls_after": 399
+  },
+  {
+    "date": "2026-12-18 06:15",
+    "commit": "dcaf95d7b6af261821053297d1efd83a056899c7",
+    "message": "feat: 大厂AI关停只写退款不写责任：转型看承接方",
+    "files_count": 15,
+    "files": [
+      "articles/bigtech-ai-accountability-gap-2026.html",
+      "assets/images/banners/bigtech-ai-accountability-gap-2026.webp",
+      "articles/index.html",
+      "assets/js/article-index.json",
+      "assets/js/tags.json",
+      "llms-full.txt",
+      "tools/editorial-calendar.md",
+      "categories/bigtech.html",
+      "tags/bigtech.html",
+      "tags/ai-transformation.html",
+      "tags/org-change.html",
+      "tags/governance.html",
+      "tags/leadership.html",
+      "ci/unpublished-pages.txt",
+      "sitemap.xml"
+    ],
+    "sitemap_urls_before": 400,
+    "sitemap_urls_after": 400
   }
 ]
