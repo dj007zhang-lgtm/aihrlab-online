@@ -6993,5 +6993,29 @@
     ],
     "sitemap_urls_before": 400,
     "sitemap_urls_after": 400
+  },
+  {
+    "date": "2026-12-19 06:14",
+    "commit": "17050a6aa0f6d7d325bfa87aade884cdb609a3a6",
+    "message": "feat: 大厂AI决策权上收执行断层，转型看中间层考核",
+    "files_count": 14,
+    "files": [
+      "articles/bigtech-ai-middle-layer-execution-gap-2026.html",
+      "assets/images/banners/bigtech-ai-middle-layer-execution-gap-2026.webp",
+      "articles/index.html",
+      "assets/js/article-index.json",
+      "assets/js/tags.json",
+      "categories/bigtech.html",
+      "llms-full.txt",
+      "tags/ai-transformation.html",
+      "tags/bigtech.html",
+      "tags/index.html",
+      "tags/leadership.html",
+      "tags/org-change.html",
+      "tags/performance.html",
+      "sitemap.xml"
+    ],
+    "sitemap_urls_before": 401,
+    "sitemap_urls_after": 401
   }
 ]
