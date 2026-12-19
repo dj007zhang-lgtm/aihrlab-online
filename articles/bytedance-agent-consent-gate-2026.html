@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<script>(function(){try{var t=localStorage.getItem('aihr_theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
+
+<link rel="preconnect" href="https://hm.baidu.com">
+<meta name="msvalidate.01" content="EFE6B970983C4C6F951613B6E14571A0">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/images/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/images/favicon-48x48.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆包下线系统级智能体：AI转型看拒绝权不看权限</title>
+<meta name="description" content="据每日经济新闻二〇二六年十二月十五日实测报道，豆包手机助手十二月十四日下线系统级智能体服务，跨应用自动操作全面失效，此前超一百五十款主流应用通过声明协议明确拒绝AI自动化调用；工信部通知写明未经声明同意的，智能体不得强制调用调取应用。判断是，Agent进组织的瓶颈不在权限给多大，而在被调用方有没有同意、拒绝权怎么分布。HR要盯的是授权链上每一个能说不的节点。">
+<meta name="keywords" content="AI转型,智能体,拒绝权,授权链,大厂实践,组织变革,生态治理,审批链">
+<meta name="answer-what" content="据每日经济新闻二〇二六年十二月十五日实测报道，豆包手机助手团队十二月十四日下线系统级智能体服务，涵盖图形界面智能体等核心功能；报道写到超过一百五十款主流应用明确拒绝AI自动化操作，包括腾讯及关联生态六十五款、阿里及关联生态二十三款。据工信部二〇二六年十一月六日发布的通知，应用分发平台应推动开发者通过电子签名主动声明是否同意智能体调用，未经声明同意的不得强制调用。">
+<meta name="answer-for" content="voice-search; generative-ai">
+<meta name="short-answer" content="这条不是技术新闻，也不是单纯的产品收缩。它把一个组织问题摆到台面上：Agent拿到再大的系统权限，只要被调用的系统、应用或部门能说不，就跑不通。HR能迁移的动作是画一张授权链地图、一张拒绝权清单、一张被拒后的降级路径表。">
+<link rel="canonical" href="https://www.aihrlab.online/articles/bytedance-agent-consent-gate-2026.html">
+
+<link rel="dns-prefetch" href="https://hm.baidu.com">
+<link rel="stylesheet" href="../assets/css/style.min.css">
+<link rel="stylesheet" href="../assets/css/article.css">
+<script src="/assets/js/qa-config.js" defer></script><script src="/assets/js/search.js" defer></script>
+<script src="/assets/js/main.js" defer></script>
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="豆包下线系统级智能体：AI转型看拒绝权不看权限">
+<meta property="og:description" content="据每日经济新闻二〇二六年十二月十五日报道，豆包下线系统级智能体、超一百五十款应用拒绝调用。判断是，Agent落地看拒绝权不看权限。">
+<meta property="og:url" content="https://www.aihrlab.online/articles/bytedance-agent-consent-gate-2026.html">
+<meta property="og:image" content="https://www.aihrlab.online/assets/images/banners/bytedance-agent-consent-gate-2026.webp">
+<meta property="og:site_name" content="AIHR数智引擎">
+<meta name="article:published_time" content="2026-12-20">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="豆包下线系统级智能体：AI转型看拒绝权不看权限">
+<meta name="twitter:description" content="权限给足也跑不动，瓶颈在被调用方愿不愿意。">
+<meta name="twitter:image" content="https://www.aihrlab.online/assets/images/banners/bytedance-agent-consent-gate-2026.webp">
+<script src="/assets/js/analytics-loader.js" defer></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "豆包下线系统级智能体：AI转型看拒绝权不看权限",
+  "description": "据每日经济新闻二〇二六年十二月十五日实测报道，豆包手机助手十二月十四日下线系统级智能体服务，跨应用自动操作全面失效，此前超一百五十款主流应用通过声明协议明确拒绝AI自动化调用；工信部通知写明未经声明同意的，智能体不得强制调用调取应用。判断是，Agent进组织的瓶颈不在权限给多大，而在被调用方有没有同意、拒绝权怎么分布。HR要盯的是授权链上每一个能说不的节点。",
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://www.aihrlab.online/assets/images/banners/bytedance-agent-consent-gate-2026.webp",
+    "width": 1216,
+    "height": 832
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "AIHR数智引擎",
+    "url": "https://www.aihrlab.online/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AIHR数智引擎",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.aihrlab.online/assets/images/banners/bytedance-agent-consent-gate-2026.webp",
+      "width": 1216,
+      "height": 832
+    }
+  },
+  "datePublished": "2026-12-20T07:00:00+08:00",
+  "dateModified": "2026-12-20T07:00:00+08:00",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.aihrlab.online/articles/bytedance-agent-consent-gate-2026.html"
+  },
+  "inLanguage": "zh-CN",
+  "articleSection": "大厂实践",
+  "keywords": [
+    "AI转型",
+    "智能体",
+    "拒绝权",
+    "授权链",
+    "大厂实践",
+    "组织变革",
+    "生态治理",
+    "审批链"
+  ],
+  "wordCount": "5100",
+  "timeRequired": "PT19M",
+  "citation": [
+    {
+      "@type": "Article",
+      "name": "每日经济新闻二〇二六年十二月十五日实测报道，含豆包系统级智能体十二月十四日二十二时下线、涉及努比亚M153与NaviX Ultra两款机型、跨应用自动操作全面失效、屏幕问答保留、SAEP协议下超一百五十款应用拒绝清单、盘和林生态不接纳判断与孟博消费者维权表述。",
+      "url": "https://www.nbd.com.cn/articles/2026-12-15/4679168.html"
+    },
+    {
+      "@type": "Article",
+      "name": "工业和信息化部办公厅关于加强智能体终端设备进网管理的通知，工信厅信管〔2026〕42号，二〇二六年十月二十四日发文、十一月六日发布，含未经声明同意的不得强制调用调取应用、终端智能体配备唯一身份码、现网升级方案与适配验证列表等条款。",
+      "url": "https://www.miit.gov.cn/jgsj/xgj/sbgl/art/2026/art_1a83077d0f334f41a00d468e56df5303.html"
+    },
+    {
+      "@type": "Article",
+      "name": "央广网二〇二六年十一月七日报道，含刘兴亮对通知的解读，即智能体产品要从演示成功一次走向在明确支持的设备上持续可靠、手机卖出去责任还要跟着升级走、应用分发平台把审核延伸到兼容性和调用授权。",
+      "url": "https://www.cnr.cn/jingji/ycbd/20261107/t20261107_527865633.shtml"
+    },
+    {
+      "@type": "Article",
+      "name": "网经社二〇二六年十二月十五日报道，含豆包系统级智能体下线涉及两款机型、截至十月十四日一百五十五款应用明确拒绝、豆包通用Session团队计划减员约一半属媒体报道、字节从深度系统集成路线后撤。",
+      "url": "https://www.100ec.cn/detail--6666867.html"
+    },
+    {
+      "@type": "Article",
+      "name": "腾讯新闻二〇二六年十二月五日报道，含腾讯十二月四日在乐问发帖暂停Token额度试点、十二月七日起取消外部模型额度比例限制、理由为前期调研论证不够充分与不够尊重员工选择权、不按岗位限制模型使用类别。",
+      "url": "https://news.qq.com/rain/a/20261205A01P4H00"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "豆包这次到底下线了什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "据每日经济新闻二〇二六年十二月十五日实测报道，豆包手机助手团队十二月十四日在社区发布通知，因功能调整于当日二十二时下线系统级智能体服务，涵盖图形界面智能体等核心功能，涉及努比亚M153与努比亚NaviX Ultra两款机型。官方明确两款机型的豆包App、语音助手等基础功能不受影响，下线的是可识别屏幕界面、模拟触控操作、实现跨应用自动任务的核心差异化能力。据同篇实测，下线后一句“打开京东点一杯冰美式”只完成打开京东，界面操作提示需要用户手动完成，屏幕问答能力保留。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "超一百五十款应用拒绝，是怎么回事？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "据每日经济新闻二〇二六年十二月十五日报道，努比亚NaviX Ultra在九月发售时推出屏幕自动化操作声明协议，把AI操作边界的决定权交给第三方开发者；协议三十天公示期结束后，拒绝清单显示超过一百五十款主流应用明确拒绝AI自动化操作，包括拼多多、Kimi、快手系、美团系、小红书、DeepSeek，淘宝、千问、支付宝等二十三款阿里及关联生态应用，微信、QQ、王者荣耀等六十五款腾讯及关联生态应用。据网经社二〇二六年十二月十五日报道，截至十月十四日已有一百五十五款应用明确拒绝。两个数字的口径与时点不同，本文并列不合并。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "工信部通知在这件事上写了什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "据工业和信息化部办公厅二〇二六年十一月六日发布的通知，健全智能体分发管理机制要求应用分发平台推动应用程序开发者通过电子签名主动声明是否同意智能体调用，未经声明同意的，智能体不得强制调用调取应用；终端上使用的智能体应参考智能体互联系列国家标准配备唯一身份码。通知二〇二六年十月二十四日发文，落点在声明同意与可核验身份，不在能力达标。这是终端与分发侧的监管规则，不是企业内部制度，但逻辑同构。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "为什么说瓶颈是拒绝权，不是权限？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "权限是组织自上而下授予Agent的，例如开通账号、拿到接口密钥、配好角色；拒绝权分散在每一个被调用系统和应用的负责人手里。据每日经济新闻二〇二六年十二月十五日引述盘和林的判断，智能体无法嵌入生态、App开发者抵制接入，本质不是技术做不出来，而是生态不接纳。据央广网二〇二六年十一月七日引述刘兴亮的分析，产品要从演示成功一次走向在明确支持的设备上持续可靠。能力已经够用，跑不通卡在被调用方愿不愿意。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "HR该拿走什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "三张表。第一张授权链地图，写清Agent要跨的每个系统由谁签字授权、授权怎么留痕、有效期多久。第二张拒绝权清单，写清哪些系统默认拒绝、谁有权改默认值、拒绝理由要不要回填。第三张降级路径表，写清Agent被拒之后转人工、转队列还是换入口，每一步由谁接手。判断依据不是Agent有多大权限，而是授权链上每一个能说不的节点有没有被写进制度。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首页",
+      "item": "https://www.aihrlab.online/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "大厂实践",
+      "item": "https://www.aihrlab.online/articles/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "豆包下线系统级智能体：AI转型看拒绝权不看权限"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="container"><a href="/index.html" class="site-logo" aria-label="AIHR数智引擎首页"><img src="/assets/images/logo.png" class="logo-icon" alt="AIHR数智引擎" width="28" height="28"> AIHR<span class="logo-dot">数智引擎</span></a><button class="nav-toggle" aria-label="打开导航菜单">&#9776;</button><nav class="site-nav" aria-label="主导航"><a href="/index.html">首页</a><a href="/articles/index.html" class="active" aria-current="page">文章</a><a href="/resources/index.html">资源库</a><a href="/tools/index.html">测评</a><a href="/brief/index.html">策展</a><a href="/about.html">关于</a><button class="nav-search-btn" data-open-search aria-label="AI搜索"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg><span>AI搜索</span><span class="shortcut-hint"><kbd>&#8984;</kbd><kbd>K</kbd></span></button></nav></div></header>
+<main>
+<article class="article" data-category="大厂实践" itemscope itemtype="https://schema.org/Article">
+<header class="article-header">
+<div class="article-cover">
+<picture>
+<source srcset="/assets/images/banners/bytedance-agent-consent-gate-2026.webp" type="image/webp">
+<img src="/assets/images/banners/bytedance-agent-consent-gate-2026.webp" alt="豆包下线系统级智能体：AI转型看拒绝权不看权限" class="article-cover__img" width="1216" height="832" itemprop="image">
+</picture>
+</div>
+<div class="article-header__meta">
+<span class="article-header__cat">大厂实践</span>
+<time class="article-header__date" datetime="2026-12-20">2026 年 12 月 20 日</time>
+</div>
+<h1 itemprop="headline">豆包下线系统级智能体：AI转型看拒绝权不看权限</h1>
+<p class="article-header__dek">权限是自己手里的，拒绝权在被调用方手里。Agent能不能落地，先看有多少个地方能对它说不。</p>
+</header>
+
+<div class="article-body">
+
+<div class="geo-answer-capsule">
+      <p class="geo-answer-capsule__label">核心结论</p>
+      <p class="geo-answer-capsule__text">据每日经济新闻二〇二六年十二月十五日实测报道，豆包手机助手十二月十四日下线系统级智能体服务，跨应用自动操作全面失效，此前超一百五十款主流应用通过声明协议明确拒绝AI自动化调用；工信部通知写明未经声明同意的，智能体不得强制调用调取应用。把这两件事放在一起看，结论更清楚：Agent进组织的瓶颈，不在权限给多大，而在被调用方有没有同意、拒绝权怎么分布。权限是组织发下去的，拒绝权分散在每一个被调用系统的负责人手里。HR要盯的，是授权链上每一个能说不的节点。</p>
+    </div>
+    <div class="geo-stats">
+      <h3>关键事实</h3>
+      <ul>
+        <li><strong>系统级智能体下线</strong>：据每日经济新闻二〇二六年十二月十五日实测报道，豆包手机助手团队十二月十四日下线系统级智能体服务，涵盖图形界面智能体等核心功能，涉及努比亚M153与NaviX Ultra两款机型，豆包App与语音助手等基础功能不受影响。<em>来源：每日经济新闻，二〇二六年十二月十五日。</em></li>
+        <li><strong>超一百五十款应用拒绝调用</strong>：据同篇报道，屏幕自动化操作声明协议公示期结束后，拒绝清单超过一百五十款主流应用，其中腾讯及关联生态六十五款、阿里及关联生态二十三款，拼多多、美团系、小红书、DeepSeek在列。<em>来源：每日经济新闻，二〇二六年十二月十五日。</em></li>
+        <li><strong>实测能力边界</strong>：据同篇实测，下线后一句“打开京东点一杯冰美式”只完成打开京东，界面操作提示需用户手动完成；打开B站、抖音搜索播放只完成唤醒，屏幕问答能力保留。<em>来源：每日经济新闻，二〇二六年十二月十五日。</em></li>
+        <li><strong>监管落在声明同意</strong>：据工信部二〇二六年十一月六日发布的通知，未经声明同意的，智能体不得强制调用调取应用，终端上使用的智能体应参考国家标准配备唯一身份码。通知二〇二六年十月二十四日发文。<em>来源：工业和信息化部办公厅通知。</em></li>
+        <li><strong>瓶颈是生态不是技术</strong>：据同篇报道引述盘和林的判断，智能体无法嵌入生态、App开发者抵制接入，本质不是技术做不出来，而是生态不接纳，是一种创新受阻。<em>来源：每日经济新闻，二〇二六年十二月十五日。</em></li>
+      </ul>
+    </div>
+
+    <div class="geo-quote">
+      <blockquote>本质不是技术做不出来，而是生态不接纳。</blockquote>
+      <p class="geo-quote__cite">据每日经济新闻二〇二六年十二月十五日报道，工信部信息通信经济专家委员会委员盘和林判断</p>
+    </div>
+
+<h2>先把这次下线和拒绝的事实钉牢</h2>
+<p>据每日经济新闻二〇二六年十二月十五日实测报道，豆包手机助手团队在社区发布通知，因功能调整，于十二月十四日二十二时下线系统级智能体服务，涵盖图形界面智能体等核心功能，涉及努比亚M153与努比亚NaviX Ultra两款机型。其中M153是二〇二五年十二月发布的技术预览版，NaviX Ultra是当年九月上市的量产机型。官方明确，两款机型的豆包App、语音助手等基础功能不受影响，此次下线的正是可识别屏幕界面、模拟触控操作、实现跨应用自动任务的核心差异化能力。</p>
+<p>据同篇实测，下线之后记者用此前已验证可成功的场景复测，提出“打开京东，点一杯冰美式”，豆包打开京东后结束操作，并显示界面操作没有办法自动完成、需要用户手动操作；提出打开哔哩哔哩或抖音搜索并播放，也只完成App唤醒，无法在应用内自动搜索；提出打开抖音选购五百元以内蓝牙耳机，同样只能启动App，但补充输出了商品推荐内容。标志性的跨应用自动化能力全面失效，屏幕问答能力保留。</p>
+<p>据网经社二〇二六年十二月十五日报道，取消的直接原因指向应用生态阻力。豆包手机助手在十月公布屏幕自动化操作规则，允许第三方开发者声明拒绝，截至十月十四日已有一百五十五款应用明确拒绝自动化操作。据每日经济新闻同篇报道，量产机型推出屏幕自动化操作声明协议、把操作边界决定权交给第三方开发者后，三十天公示期结束时的拒绝清单超过一百五十款，其中拼多多、Kimi、快手系、美团系、小红书、DeepSeek在列，淘宝、千问、支付宝等二十三款阿里及关联生态应用与微信、QQ、王者荣耀等六十五款腾讯及关联生态应用也在其中。这里要标清边界，一百五十五款与超过一百五十款的时点和口径不同，本文并列陈述，不合并成一个数。</p>
+<p>据工信部办公厅二〇二六年十一月六日发布的通知，健全智能体分发管理机制写明，应用分发平台应推动应用程序开发者通过电子签名主动声明是否同意智能体调用，未经声明同意的，智能体不得强制调用调取应用；终端上使用的智能体应参考智能体互联系列国家标准配备唯一身份码。该通知文号为工信厅信管〔2026〕42号，二〇二六年十月二十四日发文。这是终端与分发侧的监管规则，不是企业内部制度，但把决定权放在被调用方这一点上，和组织里的情形同构。</p>
+<p>本站此前在<a class="article-inline-link" href="/articles/ai-colleague-identity-onboarding-2026.html">字节给AI同事办入职：AI转型看身份不看数量</a>里写过AI同事进入身份账本，要看谁发身份、谁定权限、谁为动作兜底。那篇处理的是AI在组织里的身份。本篇处理身份之外的另一件事：就算身份发全了、权限给足了，被调用的系统、应用或部门有没有说不的权利。</p>
+
+<h2>权限给足了，为什么还是跑不动</h2>
+<p>据每日经济新闻二〇二六年十二月十五日报道引述工信部信息通信经济专家委员会委员盘和林的判断，智能体无法嵌入生态，App开发者抵制智能体接入，导致智能体没办法发挥能力，本质不是技术做不出来，而是生态不接纳，是一种创新受阻。这个判断把瓶颈从技术侧移到关系侧。豆包一年前的技术演示曾引发行业震动，能识别屏幕、模拟触控、跨应用自动任务，能力并不需要重新证明；跑不动是因为沿途每一个应用都能拦住它。</p>
+<p>据央广网二〇二六年十一月七日报道引述DCCI互联网研究院院长刘兴亮的分析，通知要求智能体开发者开展适配验证并公示适配列表，意味着智能体产品要从“演示成功一次”走向“在明确支持的设备上持续可靠”。他同时提到，对终端厂商的挑战是管理设备上市之后的能力变化，手机卖出去，责任还要跟着升级走；对应用分发平台的挑战，是把审核延伸到兼容性和调用授权。演示与持续可靠的差别，就是拿一次权限与维持一条授权链的差别。</p>
+<p>组织里的情形同构。企业给Agent配权限，通常是自上而下的一次授予：开通系统账号、拿到接口密钥、配好角色。但Agent真正干活要跨系统，查考勤、提审批、改排班、发通知，每一步都要调用另一个系统。每个系统的负责人都能说不。权限是总部发下去的，拒绝权分散在每一个被调用系统的负责人手里。组织 designer 常犯的错，是把前者当成全部，以为授权文件一发，Agent就能端到端跑起来。</p>
+<p>据腾讯新闻二〇二六年十二月五日报道，腾讯十二月四日在内部平台乐问发帖，暂停Token额度试点，十二月七日起取消对外部模型额度比例的限制，理由是前期调研论证做得不够充分、不够尊重员工的选择权、按照岗位限制模型使用类别也不符合目前的业务和管理导向。这是组织内部版的同一件事：一纸自上而下的资源规则，遇到一线的使用选择权，被撤回。选择权与拒绝权不是修辞上的近似，是同一类权力在不同场景的两个名字。</p>
+<p>本站此前在<a class="article-inline-link" href="/articles/tencent-ai-quota-rollback-2026.html">腾讯撤回AI额度试点：转型管预算不管岗位身份</a>里写过预算口径，判断是管总预算、不管岗位身份。那篇讲资源怎么分，本篇讲被分配方和被调方有没有否决权。两件事叠在一起，才是Agent进组织完整的权力图景。</p>
+
+<h2>可证伪假设：授权链齐了才算数</h2>
+<p>把观察写成一条可以推翻的假设：若拒绝权是Agent进入组织的真实门槛，那么判断一个Agent项目能不能落地，要先看它能拿到多少被调用系统的书面授权、以及被拒绝时有没有降级路径；若后续公开的Agent落地案例里，能力强的项目即使拿不到被调用方同意也能稳定跑通，那么拒绝权就不是门槛，本篇判断应被推翻。</p>
+<p>拿这条假设回到材料。据每日经济新闻二〇二六年十二月十五日报道，豆包系统级智能体在能力上已经能做到识别屏幕、模拟触控、跨应用自动任务，技术不是瓶颈；被拒之后，字节把落地路径从操作系统层面转向应用层，豆包工作承载办公场景的自动化协同，公测中的小豆承接了当初豆包手机助手的部分功能愿景，在用户授权的单一入口内完成智能体能力落地。报道把这条路径概括为绕开手机系统层面的生态壁垒。换个能拿到同意的入口，比提升能力更管用，这条假设在样本内成立。</p>
+<p>据工信部通知，规则落在“声明同意”上，不是落在“能力达标”上。判断的坐标系从Agent能做什么，换成谁允许它做。据每日经济新闻同篇报道引述盘和林的判断，现阶段还没有一家能够广泛获得App开发者的集体认可，未来手机厂商、大模型厂商和应用厂商的博弈将是漫长过程。这是缺位型证据，企业内部授权链没有公开数据，本文把它写成待验假设，不写成既定事实。</p>
+<p>本站此前在<a class="article-inline-link" href="/articles/bigtech-ai-timeline-decision-2026.html">字节阿里一周接连收权：AI动态看决策权不看部门名</a>里写过决策权落点，判断是看权力收向哪里，不看新设哪个部门名。这里把同一组判断再推一层：权力收上去之后，被调用方的拒绝权有没有被写进制度。收权完成不等于拒绝权归位，这是两道不同的工序。</p>
+
+<h2>三组对撞项，不替任何一方裁决</h2>
+<p>第一组是技术可行与生态可行。据每日经济新闻二〇二六年十二月十五日报道，盘和林说本质不是技术做不出来，而是生态不接纳；同一报道也写到字节转向应用层之后，豆包工作、小豆仍在跑，绕开系统级壁垒后在单一入口内能完成不少任务。技术可行与生态可行是两件事，写成技术失败，或者写成产品毫无问题，都超出材料能支撑的范围。能写的只有：系统级路径在生态侧没有跑通，应用层路径仍在探索。</p>
+<p>第二组是演示成功与持续可靠。据央广网二〇二六年十一月七日报道，刘兴亮说产品要从演示成功一次走向在明确支持的设备上持续可靠，同一个任务换一个型号、换一个操作系统版本能否稳定执行，是新的门槛。据每日经济新闻二〇二六年十二月十五日报道，豆包手机助手技术预览版发布时的跨应用演示曾引发行业震动，一年后核心能力下线。演示是真的，下线也是真的，两者同帧存在。用演示否认下线，或者用下线否认技术的进展，都是把一边压过另一边。</p>
+<p>第三组是安全治理与创新受阻。据工信部通知，规则的目的是维护用户合法权益、保障用户知情权和选择权，落点是声明同意与可核验身份；据每日经济新闻同篇引述盘和林的判断，生态契合度差叠加安全焦虑，是当前智能体商业化的共性难题，是一种创新受阻。监管的必要性与创新被拖住同时成立，写成监管扼杀了创新，或者写成监管毫无代价，都只取了一边。材料没有给出两者何时合拢的时间表。</p>
+<p>本站此前在<a class="article-inline-link" href="/articles/bigtech-ai-accountability-gap-2026.html">大厂AI关停只写退款不写责任：转型看承接方</a>里写过责任承接方，判断是组织调整不生产签字主体。这里补的是：拒绝权也需要一个能签字的主体。一个系统负责人说不，要有可追溯的签字和理由，否则授权链无法审计，责任也无法往回追。</p>
+
+<h2>给HR的三张表</h2>
+<p>第一张是授权链地图。据工信部通知，智能体调用要经过开发者声明同意，未经声明同意不得强制调用。企业内部对应的是，把Agent要跨的每一个系统列出来，写清谁是这个系统的授权签字人、授权以什么形式留痕、有效期多久、到期谁来续。据每日经济新闻二〇二六年十二月十五日报道，豆包被拒的应用分属腾讯系六十五款、阿里系二十三款等多个生态，授权不是一次谈完的，是逐系统谈的。地图的作用，是把一次性的授权动作拆成可管理的节点。</p>
+<p>第二张是拒绝权清单。据每日经济新闻同篇报道，屏幕自动化操作声明协议把操作边界的决定权交给第三方开发者，结果超过一百五十款应用选择拒绝。企业内部同理，要写清哪些系统默认拒绝Agent调用、谁有权改这个默认值、拒绝的理由要不要回填、回填到哪里。据腾讯新闻二〇二六年十二月五日报道，腾讯撤回额度试点的理由提到不够尊重员工选择权，这份清单就是给选择权一个制度出口，而不是留在口头。</p>
+<p>第三张是降级路径表。据每日经济新闻二〇二六年十二月十五日实测，豆包在应用内无法自动操作时，改为提示用户手动完成，屏幕问答等能力保留。企业内部Agent被拒之后，也要有明确的降级动作，转人工、转队列还是换入口，写清每一步由谁接、在什么时限内接、接完怎么回到主流程。本站此前在<a class="article-inline-link" href="/articles/ai-native-decision-rights-2026.html">AI 原生组织的决策权：谁还在拍板</a>里写过决策权谁签字，这里补的是被拒之后谁接手。</p>
+<p>三张表的顺序不能倒。先画授权链地图，才知道要过几道关；再列拒绝权清单，才知道哪道关可能关上；最后做降级路径，才知道关上之后怎么办。跳过第一步直接谈Agent提效，会把权力问题做成工具问题，和给小汽车装上飞机引擎却不改底盘是同一类错误。</p>
+
+<h2>不替报道补写的四件事</h2>
+<p>第一，豆包通用Session团队减员的规模。据网经社二〇二六年十二月十五日报道，该团队计划减员约一半属媒体报道，未见公司确认，本文不把减员数字写成事实。第二，企业内部授权链的实际形态。手上材料没有一家企业公开内部的Agent授权制度，本文只写可迁移的动作，不写谁已经做到了。</p>
+<p>第三，一百五十五款与超过一百五十款的关系。据每日经济新闻与网经社二〇二六年十二月十五日报道，两个数字的口径与时点不同，本文并列陈述，不合并、不加减。第四，拒绝权是否造成实际纠纷。据每日经济新闻同篇引述律师孟博的表述，消费者若不予认可可继续协商或依法通过投诉、调解、诉讼主张权利，但手上材料没有这类实际纠纷案例，本文只写观察与假设，不写后果。</p>
+<p>能归纳成一句的是：这次大厂动作改的不是Agent能力够不够，而是权限之外那套拒绝权有没有被画出来。据每日经济新闻二〇二六年十二月十五日报道，豆包下线系统级智能体、超一百五十款应用拒绝调用，技术不是瓶颈；据工信部通知，规则把决定权放在被调用方的声明同意上；据腾讯新闻二〇二六年十二月五日报道，一纸自上而下的额度规则遇到选择权被撤回。HR能迁移的不是这几款应用的名单，而是授权链地图、拒绝权清单、降级路径表。先分清权限发到了哪一步、拒绝权归位到了哪一步，才知道自己组织里Agent跑不动的真正卡口在哪。</p>
+
+<section class="verified-sources">
+  <h2 class="verified-sources__title">参考信源</h2>
+      <ul class="verified-sources__list">
+        <li class="verified-sources__item">【核心事实与判断：每日经济新闻二〇二六年十二月十五日实测报道，含豆包十二月十四日二十二时下线系统级智能体、涉及两款机型、跨应用操作全面失效、屏幕问答保留、SAEP协议下超一百五十款应用拒绝清单、盘和林生态不接纳判断】：<a href="https://www.nbd.com.cn/articles/2026-12-15/4679168.html" rel="nofollow">每日经济新闻，二〇二六年十二月十五日</a>。</li>
+        <li class="verified-sources__item">【监管原文：工业和信息化部办公厅通知，工信厅信管〔2026〕42号，二〇二六年十月二十四日发文、十一月六日发布，含未经声明同意不得强制调用、终端智能体配备唯一身份码、现网升级方案与适配验证列表】：<a href="https://www.miit.gov.cn/jgsj/xgj/sbgl/art/2026/art_1a83077d0f334f41a00d468e56df5303.html" rel="nofollow">工业和信息化部办公厅，二〇二六年十一月六日</a>。</li>
+        <li class="verified-sources__item">【解读对撞：央广网二〇二六年十一月七日报道，含刘兴亮从演示成功一次走向在明确支持的设备上持续可靠、责任跟着升级走、审核延伸到兼容性与调用授权】：<a href="https://www.cnr.cn/jingji/ycbd/20261107/t20261107_527865633.shtml" rel="nofollow">央广网，二〇二六年十一月七日</a>。</li>
+        <li class="verified-sources__item">【拒绝数量与团队报道：网经社二〇二六年十二月十五日报道，含截至十月十四日一百五十五款应用拒绝、豆包通用Session团队减员约一半属媒体报道、字节后撤深度系统集成路线】：<a href="https://www.100ec.cn/detail--6666867.html" rel="nofollow">网经社，二〇二六年十二月十五日</a>。</li>
+        <li class="verified-sources__item">【组织内选择权对撞：腾讯新闻二〇二六年十二月五日报道，含十二月四日乐问暂停Token额度试点、十二月七日起取消外部模型额度比例限制、理由为调研不充分与不够尊重员工选择权】：<a href="https://news.qq.com/rain/a/20261205A01P4H00" rel="nofollow">腾讯新闻，二〇二六年十二月五日</a>。</li>
+      </ul>
+    </section>
+
+<!--RELATED_READING_START-->
+<section class="related-reading" aria-label="延伸阅读">
+  <h2 class="related-reading__title">延伸阅读</h2>
+  <ul class="related-reading__list">
+    <li class="related-reading__item"><a class="related-reading__link" href="/articles/ai-colleague-identity-onboarding-2026.html" data-target-type="article">字节给AI同事办入职：AI转型看身份不看数量</a><span class="related-reading__note">身份账本 · 谁发身份与谁定权限</span></li>
+    <li class="related-reading__item"><a class="related-reading__link" href="/articles/tencent-ai-quota-rollback-2026.html" data-target-type="article">腾讯撤回AI额度试点：转型管预算不管岗位身份</a><span class="related-reading__note">预算口径 · 额度分配权的落点</span></li>
+    <li class="related-reading__item"><a class="related-reading__link" href="/articles/bigtech-ai-accountability-gap-2026.html" data-target-type="article">大厂AI关停只写退款不写责任：转型看承接方</a><span class="related-reading__note">责任边界 · 谁签字与谁兜底</span></li>
+    <li class="related-reading__item"><a class="related-reading__link" href="/articles/bigtech-ai-timeline-decision-2026.html" data-target-type="article">字节阿里一周接连收权：AI动态看决策权不看部门名</a><span class="related-reading__note">收权 · 决策权收向哪里</span></li>
+  </ul>
+</section>
+<!--RELATED_READING_END-->
+
+<!--NEXT_PATH_START-->
+<section class="next-path" aria-label="读完这篇之后的路径">
+  <h2 class="next-path__title">读完这篇，下一步</h2>
+  <ol class="next-path__list">
+    <li class="next-path__item"><a class="next-path__link" href="/articles/ai-native-decision-rights-2026.html" data-track="next_path_click" data-target-type="article">AI 原生组织的决策权：谁还在拍板</a><span class="next-path__note">决策权 · 同一组动作的上一层</span></li>
+    <li class="next-path__item"><a class="next-path__link" href="/articles/bigtech-promotion-ladder-gap-2026.html" data-track="next_path_click" data-target-type="article">大厂拆中层补不出台阶：AI转型看晋升缺口</a><span class="next-path__note">晋升缺口 · 被抽掉的台阶</span></li>
+    <li class="next-path__item"><a class="next-path__link" href="/articles/bigtech-ai-middle-layer-execution-gap-2026.html" data-track="next_path_click" data-target-type="article">AI决策权上收执行断层：转型看中间层考核</a><span class="next-path__note">执行断层 · 收权之后的执行层</span></li>
+    <li class="next-path__item"><a class="next-path__link" href="/ask/" data-track="next_path_click" data-target-type="copilot">基于 AIHR 全部文章的 AI 问答</a><span class="next-path__note">站内 AI 问答 · 基于本站文章作答并附来源</span></li>
+  </ol>
+</section>
+<!--NEXT_PATH_END-->
+<div class="insight-box">📚 本文收录于 <a href="/hub/big-tech-cases-hub.html" style="color: var(--accent);font-weight:600;">大厂 AI 组织变革案例全景：谁在重装组织，怎么重装</a>（专题枢纽 · 同主题深度长文聚合）</div>
+
+</div>
+<div class="article-footer-qr">
+  <img src="/assets/images/qrcode-wechat.webp" alt="AIHR数智引擎公众号二维码" width="128" height="128" loading="lazy">
+  <div class="afq-body">
+    <div class="afq-eyebrow">AIHR 数智引擎 · 公众号</div>
+    <div class="afq-line">AI 时代组织变革与 HR 转型的深度分析</div>
+    <div class="afq-note">每周更新 · 与站点文章同源</div>
+  </div>
+</div>
+</article>
+</main>
+<footer class="site-footer"><div class="footer-inner"><div class="footer-brand"><a href="/index.html" class="site-logo"><img src="/assets/images/logo.png" class="logo-icon" alt="AIHR数智引擎" width="28" height="28"> AIHR<span class="logo-dot">数智引擎</span></a><p>AI 时代组织变革实验室。聚焦 AI 驱动组织变革、大厂组织架构调整、AI 人才战略与智能组织设计。</p></div><div class="footer-links"><div class="footer-col"><h4>内容</h4><a href="/articles/index.html">全部文章</a><a href="/hub/index.html">专题枢纽</a><a href="/resources/index.html">资源库</a><a href="/glossary/index.html">术语词典</a></div><div class="footer-col"><h4>测评与策展</h4><a href="/tools/index.html">在线测评</a><a href="/assessments/index.html">测评方法论</a><a href="/brief/index.html">策展</a></div><div class="footer-col"><h4>关于</h4><a href="/about.html">关于我们</a></div></div></div><div class="footer-bottom">&copy; 2026 AIHR数智引擎. 内容基于公开信息与原创分析，转载请注明来源。</div></footer>
+
+<script src="/assets/js/content-protect.js" defer></script>
+</body>
+</html>
