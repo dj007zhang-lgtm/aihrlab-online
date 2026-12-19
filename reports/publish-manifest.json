@@ -7017,5 +7017,40 @@
     ],
     "sitemap_urls_before": 401,
     "sitemap_urls_after": 401
+  },
+  {
+    "date": "2026-12-20 06:13",
+    "commit": "8e8e3770d3a25ff7618d14b092a8451de77d176b",
+    "message": "feat: 豆包下线系统级智能体：AI转型看拒绝权不看权限 (bytedance-agent-consent-gate-2026)",
+    "files_count": 25,
+    "files": [
+      "articles/bytedance-agent-consent-gate-2026.html",
+      "assets/images/banners/bytedance-agent-consent-gate-2026.webp",
+      "articles/index.html",
+      "assets/js/article-index.json",
+      "assets/js/tags.json",
+      "llms-full.txt",
+      "sitemap.xml",
+      "categories/bigtech.html",
+      "tags/agent.html",
+      "tags/agile-org.html",
+      "tags/ai-native.html",
+      "tags/ai-transformation.html",
+      "tags/ai.html",
+      "tags/assessment.html",
+      "tags/bigtech.html",
+      "tags/digital.html",
+      "tags/ex.html",
+      "tags/flattening.html",
+      "tags/hr-transformation.html",
+      "tags/index.html",
+      "tags/layoff.html",
+      "tags/prompt.html",
+      "tags/remote.html",
+      "tags/skills-first.html",
+      "tags/x.html"
+    ],
+    "sitemap_urls_before": 402,
+    "sitemap_urls_after": 402
   }
 ]
