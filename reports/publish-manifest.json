@@ -7052,5 +7052,28 @@
     ],
     "sitemap_urls_before": 402,
     "sitemap_urls_after": 402
+  },
+  {
+    "date": "2026-12-21 06:16",
+    "commit": "d5dc08a951ceb5d315d5a4b7fe23a9053caa2a3b",
+    "message": "feat: Meta裁AI岗换决策速度转型看点头的人",
+    "files_count": 13,
+    "files": [
+      "articles/meta-ai-decision-bandwidth-2026.html",
+      "assets/images/banners/meta-ai-decision-bandwidth-2026.webp",
+      "articles/index.html",
+      "assets/js/article-index.json",
+      "assets/js/tags.json",
+      "categories/bigtech.html",
+      "llms-full.txt",
+      "sitemap.xml",
+      "tags/ai-transformation.html",
+      "tags/bigtech.html",
+      "tags/governance.html",
+      "tags/index.html",
+      "tags/org-change.html"
+    ],
+    "sitemap_urls_before": 403,
+    "sitemap_urls_after": 403
   }
 ]
