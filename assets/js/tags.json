@@ -15,15 +15,26 @@
     "治理与伦理",
     "智能体"
   ],
+  "agile-hr-practices-2026": [
+    "组织变革",
+    "敏捷组织",
+    "AI转型",
+    "测评工具"
+  ],
   "ai-agent-roi-reality-2026": [
     "大厂实践",
     "AI转型",
+    "智能体"
+  ],
+  "ai-as-transformative-agent-2026": [
+    "组织变革",
     "智能体"
   ],
   "ai-bounded-rationality": [
     "组织变革",
     "AI转型"
   ],
+  "ai-candidate-outreach-playbook-2026": [],
   "ai-change-hr-heart": [
     "组织变革",
     "AI转型"
@@ -37,6 +48,69 @@
     "AI原生组织",
     "组织变革"
   ],
+  "ai-cognitive-offloading-deskilling-2026": [
+    "组织变革",
+    "大厂实践"
+  ],
+  "ai-collab-engineering-org-2026": [
+    "AI原生组织",
+    "智能体"
+  ],
+  "ai-colleague-identity-onboarding-2026": [
+    "大厂实践",
+    "AI转型",
+    "智能体"
+  ],
+  "ai-compensation-design-guide-2026": [
+    "技能优先",
+    "AI转型"
+  ],
+  "ai-employee-communication-2026": [
+    "组织变革",
+    "绩效变革",
+    "员工体验"
+  ],
+  "ai-employee-data-privacy-2026": [
+    "治理与伦理"
+  ],
+  "ai-employee-engagement-commitment": [
+    "员工体验"
+  ],
+  "ai-employee-experience-meaning": [
+    "员工体验"
+  ],
+  "ai-employee-retention-strategy-2026": [
+    "人才战略"
+  ],
+  "ai-era-collective-bargaining-2026": [],
+  "ai-era-dei-2026": [
+    "人才战略"
+  ],
+  "ai-era-employee-agency-2026": [
+    "绩效变革"
+  ],
+  "ai-era-employee-burnout-designed-2026": [
+    "绩效变革"
+  ],
+  "ai-era-employee-data-rights-2026": [],
+  "ai-era-employee-onboarding-2026": [],
+  "ai-era-employee-psychological-contract-2026": [
+    "提示词工程"
+  ],
+  "ai-era-employee-psychological-safety-2026": [],
+  "ai-era-employee-relations-2026": [],
+  "ai-era-employee-retention-2026": [
+    "组织变革",
+    "AI裁员"
+  ],
+  "ai-era-employee-voice-silence-2026": [
+    "组织变革",
+    "测评工具"
+  ],
+  "ai-era-employee-wellbeing-2026": [
+    "AI裁员",
+    "绩效变革"
+  ],
   "ai-era-high-roi-4-things": [
     "AI转型",
     "组织变革"
@@ -47,6 +121,36 @@
   "ai-era-org-rigidity": [
     "组织变革",
     "AI转型"
+  ],
+  "ai-era-organizational-citizenship-2026": [
+    "组织变革"
+  ],
+  "ai-era-organizational-trust-2026": [
+    "组织变革",
+    "AI裁员"
+  ],
+  "ai-era-productivity-metrics-2026": [
+    "绩效变革"
+  ],
+  "ai-era-promotion-rules-2026": [
+    "组织扁平化",
+    "绩效变革",
+    "技能优先"
+  ],
+  "ai-era-skill-rebuild-judgment-2026": [
+    "组织变革",
+    "技能优先",
+    "AI转型"
+  ],
+  "ai-era-skills-divide-2026": [
+    "大厂实践",
+    "组织变革",
+    "技能优先"
+  ],
+  "ai-ethics-performance-evaluation-2026": [
+    "绩效变革",
+    "AI转型",
+    "测评工具"
   ],
   "ai-evaluation-split-2026": [
     "组织变革",
@@ -65,6 +169,10 @@
     "AI转型",
     "HR转型",
     "领导力"
+  ],
+  "ai-governance-framework-2026": [
+    "AI转型",
+    "治理与伦理"
   ],
   "ai-governance-gap-hr-2026": [
     "组织变革",
@@ -115,12 +223,27 @@
     "治理与伦理",
     "HR转型"
   ],
+  "ai-hr-shared-services-2026": [
+    "组织变革"
+  ],
+  "ai-hr-three-pillar-model-2026": [
+    "HR转型"
+  ],
+  "ai-in-overseas-hr-2026": [
+    "人才战略",
+    "AI转型",
+    "治理与伦理"
+  ],
+  "ai-interview-arms-race-2026": [
+    "人才战略"
+  ],
   "ai-interview-compliance-2026": [
     "人才战略",
     "AI转型",
     "治理与伦理",
     "测评工具"
   ],
+  "ai-jd-writing-playbook-2026": [],
   "ai-landing-fails-org-not-changed": [
     "组织变革",
     "AI转型"
@@ -152,818 +275,11 @@
     "AI裁员",
     "人才战略"
   ],
-  "ai-native-org-hr-2026": [
-    "AI原生组织",
-    "大厂实践",
-    "人才战略",
-    "AI转型"
-  ],
-  "ai-native-org-paradigm-map-2026": [
-    "AI原生组织",
-    "组织扁平化",
-    "组织变革",
-    "智能体"
-  ],
-  "ai-org-redesign-2026": [
-    "组织变革"
-  ],
-  "ai-org-two-models-compare-2026": [
-    "AI原生组织",
-    "组织扁平化"
-  ],
-  "ai-performance-management": [
-    "绩效变革",
-    "AI转型",
-    "领导力"
-  ],
-  "ai-rebuild-training-coach-2026": [
-    "组织变革",
-    "AI原生组织"
-  ],
-  "ai-recruitment-bias-compliance-2026": [
-    "组织变革",
-    "人才战略",
-    "治理与伦理"
-  ],
-  "ai-recruitment-selection-guide-2026": [
-    "组织变革",
-    "人才战略",
-    "AI转型"
-  ],
-  "ai-silent-org-signals": [
-    "组织变革",
-    "AI转型"
-  ],
-  "ai-skills-based-org-2026": [
-    "组织变革",
-    "人才战略",
-    "技能优先"
-  ],
-  "ai-talent-profile-reconstruction-2026": [
-    "组织变革",
-    "人才战略",
-    "技能优先",
-    "智能体"
-  ],
-  "alibaba-ai-org-restructuring-2026": [
-    "大厂实践",
-    "组织变革",
-    "领导力"
-  ],
-  "ant-group-ai-org-restructuring-2026": [
-    "大厂实践",
-    "领导力"
-  ],
-  "anthropic-best-ai-company": [
-    "大厂实践"
-  ],
-  "anthropic-danger-signals": [
-    "大厂实践"
-  ],
-  "anthropic-engineer-three-stages": [
-    "AI转型",
-    "大厂实践",
-    "智能体"
-  ],
-  "baidu-tp-reform": [
-    "大厂实践",
-    "人才战略"
-  ],
-  "big-tech-ai-org-2026": [
-    "大厂实践",
-    "组织变革",
-    "敏捷组织",
-    "AI转型"
-  ],
-  "big-tech-ai-product-dynamics-2026": [
-    "组织变革",
-    "大厂实践"
-  ],
-  "bigtech-ai-reorg-2026": [
-    "组织变革",
-    "大厂实践",
-    "AI转型",
-    "领导力"
-  ],
-  "bigtech-hr-rotation-2026": [
-    "大厂实践",
-    "绩效变革",
-    "人才战略",
-    "技能优先"
-  ],
-  "bytedance-160b-ai-org": [
-    "大厂实践",
-    "组织变革"
-  ],
-  "bytedance-7000-interns": [
-    "大厂实践",
-    "人才战略"
-  ],
-  "bytedance-campus-7000": [
-    "大厂实践"
-  ],
-  "bytedance-context-management-ai-agent": [
-    "大厂实践",
-    "领导力"
-  ],
-  "bytedance-doubao-org-engine-2026": [
-    "大厂实践",
-    "组织变革",
-    "AI原生组织",
-    "领导力"
-  ],
-  "bytedance-performance-review-2026": [
-    "大厂实践",
-    "绩效变革",
-    "测评工具",
-    "领导力"
-  ],
-  "china-ai-org-three-routes": [
-    "AI原生组织",
-    "大厂实践"
-  ],
-  "china-labor-market-ai-task-restructuring-2026": [
-    "组织变革",
-    "人才战略"
-  ],
-  "deepmind-no-kpi-talent-management": [
-    "大厂实践",
-    "绩效变革",
-    "领导力"
-  ],
-  "deloitte-2026": [
-    "组织变革",
-    "AI转型"
-  ],
-  "digital-org-chart-2026": [
-    "组织变革",
-    "数字化转型"
-  ],
-  "dingtalk-ceo-change-control-vs-empowerment": [
-    "组织变革",
-    "AI原生组织",
-    "领导力"
-  ],
-  "disc-style-test-2026": [
-    "智能体",
-    "测评工具"
-  ],
-  "dri-kaifu-lisa-su": [
-    "大厂实践",
-    "AI转型",
-    "治理与伦理"
-  ],
-  "drucker-ai-era-answer": [
-    "组织变革",
-    "AI转型",
-    "HR转型"
-  ],
-  "fat-donglai-you-cant-learn": [
-    "大厂实践",
-    "组织变革",
-    "AI转型"
-  ],
-  "from-company-to-intelligent-organization": [
-    "AI原生组织",
-    "组织变革",
-    "智能体"
-  ],
-  "frontier-firm-ai-agent-2026": [
-    "组织变革",
-    "大厂实践",
-    "智能体"
-  ],
-  "genai-productivity-evidence-2026": [
-    "大厂实践",
-    "AI转型"
-  ],
-  "global-talent-supply-chain-2026": [
-    "组织变革",
-    "人才战略",
-    "治理与伦理"
-  ],
-  "global-tech-hr-ai-disruption-2026": [
-    "大厂实践",
-    "AI裁员",
-    "组织变革",
-    "HR转型"
-  ],
-  "gtc2026-ai-infrastructure-org-evolution": [
-    "大厂实践"
-  ],
-  "gtc2026-org-evolution": [
-    "大厂实践"
-  ],
-  "hr-ai-prompt-toolbox-21": [
-    "绩效变革",
-    "人才战略",
-    "提示词工程"
-  ],
-  "hr-bigfive-recruitment-screening": [
-    "组织变革",
-    "绩效变革",
-    "人才战略",
-    "测评工具"
-  ],
-  "hr-digital-employee-2026": [
-    "组织变革",
-    "人才战略",
-    "AI转型",
-    "治理与伦理"
-  ],
-  "hr-handle-boss-ai-fever": [],
-  "hr-skill-graph-2026": [
-    "组织变革",
-    "技能优先",
-    "领导力"
-  ],
-  "hr-tech-talent-standard-2026": [
-    "组织变革",
-    "人才战略",
-    "治理与伦理"
-  ],
-  "hr-three-pillar-ai": [
-    "智能体",
-    "HR转型"
-  ],
-  "huawei-hr-leaders-history": [
-    "大厂实践",
-    "组织变革",
-    "HR转型",
-    "领导力"
-  ],
-  "human-ai-equation": [
-    "组织变革",
-    "绩效变革",
-    "人才战略",
-    "AI转型"
-  ],
-  "huoshui-plan-2026": [
-    "大厂实践",
-    "绩效变革",
-    "人才战略"
-  ],
-  "idc-2026-hr-ai-agent-guide": [
-    "AI转型",
-    "智能体"
-  ],
-  "jd-pinduoduo-ai-org-2026": [
-    "大厂实践",
-    "组织扁平化",
-    "组织变革"
-  ],
-  "jimeng-organization-logic": [
-    "大厂实践",
-    "组织变革"
-  ],
-  "karpathy-ai-replacement-test": [
-    "大厂实践"
-  ],
-  "keling-ai-innovation-path": [
-    "大厂实践"
-  ],
-  "kpi-failure-ai-org-restructure": [
-    "AI原生组织",
-    "大厂实践",
-    "绩效变革"
-  ],
-  "mckinsey-2026-org-report-deep-dive": [
-    "组织变革"
-  ],
-  "mckinsey-2026-organization-report": [
-    "组织变革",
-    "人才战略",
-    "AI转型"
-  ],
-  "mckinsey-2026-training-vs-screening": [
-    "组织变革",
-    "技能优先",
-    "AI转型"
-  ],
-  "mckinsey-6pct-trust": [
-    "组织变革",
-    "AI转型"
-  ],
-  "mckinsey-hidden-deadlock": [
-    "AI裁员",
-    "人才战略",
-    "AI转型"
-  ],
-  "mckinsey-human-ai-orchestration": [
-    "技能优先",
-    "测评工具"
-  ],
-  "mercer-2026": [
-    "人才战略"
-  ],
-  "meta-300b-ai-layoff": [
-    "大厂实践",
-    "AI裁员",
-    "敏捷组织"
-  ],
-  "meta-ai-code-75-percent": [
-    "大厂实践",
-    "AI转型"
-  ],
-  "meta-ai-optimizes-middle-managers": [
-    "大厂实践",
-    "AI裁员",
-    "组织扁平化",
-    "组织变革"
-  ],
-  "meta-layoffs-middle-managers": [
-    "大厂实践",
-    "AI裁员",
-    "组织扁平化",
-    "组织变革"
-  ],
-  "meta-pod-structure": [
-    "大厂实践",
-    "组织变革",
-    "敏捷组织",
-    "AI转型"
-  ],
-  "microsoft-ai-decoupling": [
-    "组织变革",
-    "大厂实践",
-    "AI转型"
-  ],
-  "microsoft-anthropic-ai-org-restructure": [
-    "大厂实践",
-    "组织扁平化",
-    "组织变革",
-    "AI转型"
-  ],
-  "microsoft-cisco-ai-restructuring-2026": [
-    "大厂实践",
-    "AI裁员",
-    "智能体"
-  ],
-  "microsoft-decoupling-openai-strategy": [
-    "大厂实践",
-    "组织变革",
-    "AI转型"
-  ],
-  "microsoft-hr-system-overhaul": [
-    "大厂实践",
-    "组织变革",
-    "AI转型"
-  ],
-  "microsoft-hr-transformation-ai-thinking": [
-    "大厂实践",
-    "组织变革",
-    "AI转型",
-    "HR转型"
-  ],
-  "musk-2026-ai-interview": [
-    "组织变革",
-    "AI转型"
-  ],
-  "musk-2026-ai-recursive-evolution": [
-    "大厂实践",
-    "组织变革",
-    "AI转型"
-  ],
-  "openclaw-ai-agent-management": [
-    "AI原生组织",
-    "AI转型",
-    "智能体"
-  ],
-  "pod-org-ai-agent-2026": [
-    "组织变革",
-    "敏捷组织",
-    "绩效变革",
-    "技能优先"
-  ],
-  "recruitment-ai-fullstack": [
-    "大厂实践",
-    "人才战略",
-    "AI转型",
-    "智能体"
-  ],
-  "remote-work-ai-era-2026": [
-    "组织变革",
-    "人才战略",
-    "远程与混合办公"
-  ],
-  "sme-ai-hr-2026": [
-    "组织变革"
-  ],
-  "talent-pricing-logic-2026": [
-    "组织变革",
-    "大厂实践",
-    "人才战略"
-  ],
-  "tencent-319b-ali-3800b": [
-    "大厂实践",
-    "组织扁平化",
-    "AI原生组织",
-    "HR转型"
-  ],
-  "tencent-ai-lab-disbanded": [
-    "大厂实践"
-  ],
-  "tencent-huawei-hr-rotation-mechanism-2026": [
-    "大厂实践",
-    "人才战略"
-  ],
-  "tencent-huoshui-internal-mobility": [
-    "大厂实践",
-    "人才战略"
-  ],
-  "tencent-teg-cadre-activation": [
-    "大厂实践",
-    "AI裁员",
-    "组织变革",
-    "绩效变革"
-  ],
-  "tencent-vs-bytedance-flat-2026": [
-    "大厂实践",
-    "组织扁平化",
-    "领导力"
-  ],
-  "token-kpi-new-corporate-metrics": [
-    "大厂实践",
-    "绩效变革",
-    "测评工具"
-  ],
-  "unitree-flat-org-trap": [
-    "大厂实践",
-    "组织扁平化",
-    "人才战略",
-    "领导力"
-  ],
-  "unitree-ipo-org-analysis": [
-    "组织变革"
-  ],
-  "wangxing-meituan-management-talk": [
-    "大厂实践",
-    "组织变革",
-    "AI转型"
-  ],
-  "wwdc-2026-hr-insights": [
-    "大厂实践",
-    "领导力"
-  ],
-  "xiaomi-2026-org-evolution": [
-    "AI原生组织",
-    "组织变革",
-    "领导力"
-  ],
-  "eu-ai-act-omnibus-hr-2026": [
-    "人才战略",
-    "治理与伦理"
-  ],
-  "bigtech-ai-dept-split-merge-2026": [
-    "大厂实践",
-    "组织变革"
-  ],
-  "ai-talent-review-ninebox-2026": [
-    "组织变革",
-    "绩效变革",
-    "人才战略"
-  ],
-  "hr-90-days-after-ai-org-change-2026": [
-    "大厂实践",
-    "组织变革",
-    "绩效变革",
-    "AI转型"
-  ],
-  "pod-redesign-fails-2026": [
-    "组织变革",
-    "大厂实践",
-    "敏捷组织"
-  ],
-  "ai-as-transformative-agent-2026": [
-    "组织变革",
-    "智能体"
-  ],
-  "ai-employee-engagement-commitment": [
-    "员工体验"
-  ],
-  "ai-employee-experience-meaning": [
-    "员工体验"
-  ],
-  "ai-product-release-rhythm-org-health-2026": [
-    "大厂实践",
-    "组织变革"
-  ],
-  "alibaba-1-6-n-ai-restructure-2026": [
-    "大厂实践",
-    "组织变革",
-    "领导力"
-  ],
-  "bytedance-performance-reform-2026": [
-    "大厂实践",
-    "组织变革",
-    "绩效变革",
-    "AI转型"
-  ],
-  "digital-agent-vs-intelligent-agent-2026": [
-    "组织变革",
-    "AI转型",
-    "智能体"
-  ],
-  "hr-agent-landing-guide-2026": [
-    "组织变革",
-    "AI转型",
-    "智能体"
-  ],
-  "mckinsey-2026-ai-automation-sector-impact": [
-    "组织变革"
-  ],
-  "ai-era-skill-rebuild-judgment-2026": [
-    "组织变革",
-    "技能优先",
-    "AI转型"
-  ],
-  "ai-native-org-metrics-2026": [
-    "AI原生组织",
-    "组织变革",
-    "绩效变革",
-    "AI转型"
-  ],
-  "ai-organizational-intelligence-2026": [
-    "AI原生组织",
-    "组织变革",
-    "AI转型"
-  ],
-  "hr-ai-investment-case-2026": [
-    "组织变革",
-    "AI转型"
-  ],
-  "ai-org-resilience-2026": [
-    "AI转型",
-    "组织变革"
-  ],
-  "ai-scale-deployment-2026": [
-    "AI转型",
-    "组织变革"
-  ],
-  "ai-ethics-performance-evaluation-2026": [
-    "绩效变革",
-    "AI转型",
-    "测评工具"
-  ],
-  "ai-native-org-capability-boundary-2026": [
-    "大厂实践",
-    "组织变革",
-    "AI原生组织",
-    "智能体"
-  ],
-  "sme-owner-ai-architect-2026": [
-    "AI转型"
-  ],
-  "ai-compensation-design-guide-2026": [
-    "技能优先",
-    "AI转型"
-  ],
-  "agile-hr-practices-2026": [
-    "组织变革",
-    "敏捷组织",
-    "AI转型",
-    "测评工具"
-  ],
-  "ai-employee-retention-strategy-2026": [
-    "人才战略"
-  ],
-  "ai-governance-framework-2026": [
-    "AI转型",
-    "治理与伦理"
-  ],
-  "ai-native-organizational-design-2026": [
-    "组织变革",
-    "AI转型",
-    "AI原生组织",
-    "测评工具"
-  ],
-  "ai-okr-integration-guide-2026": [
-    "绩效变革"
-  ],
-  "alibaba-ai-midplatform-org-case-2026": [
-    "大厂实践",
-    "组织变革",
-    "AI转型",
-    "测评工具"
-  ],
-  "bytedance-ai-native-org-case-2026": [
-    "大厂实践",
-    "组织变革",
-    "AI转型",
-    "AI原生组织"
-  ],
-  "change-management-methodology-2026": [
-    "组织变革",
-    "AI转型",
-    "测评工具"
-  ],
-  "change-resistance-diagnosis-2026": [
-    "组织变革",
-    "AI转型",
-    "测评工具"
-  ],
-  "data-driven-hr-analytics-2026": [
-    "组织变革",
-    "AI转型",
-    "测评工具"
-  ],
-  "digital-transformation-org-capability-2026": [
-    "组织变革",
-    "AI转型",
-    "测评工具",
-    "数字化转型"
-  ],
-  "employee-experience-design-2026": [
-    "组织变革",
-    "AI转型",
-    "测评工具",
-    "员工体验"
-  ],
-  "future-of-work-hr-2026": [
-    "组织变革",
-    "AI转型",
-    "测评工具"
-  ],
-  "hr-transformation-roadmap-2026": [
-    "AI转型",
-    "组织变革",
-    "测评工具"
-  ],
-  "leadership-development-ai-era-2026": [
-    "组织变革",
-    "AI转型",
-    "测评工具",
-    "领导力"
-  ],
-  "org-diagnosis-framework-2026": [
-    "组织变革",
-    "AI转型",
-    "测评工具"
-  ],
-  "organizational-culture-debt-2026": [
-    "绩效变革",
-    "AI转型"
-  ],
-  "organizational-culture-diagnosis-2026": [
-    "组织变革",
-    "AI转型",
-    "测评工具"
-  ],
-  "organizational-design-agility-2026": [
-    "组织变革",
-    "敏捷组织",
-    "AI转型",
-    "测评工具"
-  ],
-  "organizational-network-analysis-ona-2026": [
-    "组织变革",
-    "AI转型",
-    "测评工具"
-  ],
-  "performance-management-system-2026": [
-    "组织变革",
-    "绩效变革",
-    "AI转型",
-    "测评工具"
-  ],
-  "remote-team-management-challenges-2026": [
-    "组织变革",
-    "AI转型",
-    "测评工具"
-  ],
-  "skills-based-organization-2026": [
-    "组织变革",
-    "人才战略",
-    "技能优先"
-  ],
-  "talent-acquisition-strategy-2026": [
-    "组织变革",
-    "人才战略",
-    "AI转型",
-    "测评工具"
-  ],
-  "talent-development-framework-2026": [
-    "组织变革",
-    "人才战略",
-    "AI转型",
-    "测评工具"
-  ],
-  "team-effectiveness-framework-2026": [
-    "组织变革",
-    "AI转型",
-    "测评工具"
-  ],
-  "tencent-ai-org-huoshui-case-2026": [
-    "大厂实践",
-    "组织变革",
-    "人才战略",
-    "AI转型"
-  ],
   "ai-literacy-org-capability-2026": [
     "组织变革",
     "大厂实践",
     "技能优先",
     "AI转型"
-  ],
-  "ai-succession-planning-2026": [
-    "组织变革",
-    "技能优先",
-    "领导力"
-  ],
-  "nvidia-ai-org-transformation-2026": [
-    "大厂实践",
-    "组织变革",
-    "AI转型",
-    "AI原生组织"
-  ],
-  "eu-ai-act-recruitment-compliance-2026": [
-    "人才战略",
-    "AI转型",
-    "治理与伦理",
-    "测评工具"
-  ],
-  "openai-org-transformation-2026": [
-    "大厂实践",
-    "组织变革",
-    "AI转型"
-  ],
-  "deepseek-rise-2026": [
-    "组织扁平化"
-  ],
-  "industry-ai-adoption-2026": [
-    "AI转型",
-    "绩效变革",
-    "人才战略",
-    "治理与伦理"
-  ],
-  "skills-graph-2026": [
-    "组织变革",
-    "技能优先"
-  ],
-  "algorithmic-management-workplace-2026": [
-    "组织变革",
-    "绩效变革",
-    "测评工具",
-    "员工体验"
-  ],
-  "ai-interview-arms-race-2026": [
-    "人才战略"
-  ],
-  "entry-level-jobs-ai-talent-pipeline-2026": [
-    "组织变革",
-    "组织扁平化"
-  ],
-  "ai-candidate-outreach-playbook-2026": [],
-  "ai-jd-writing-playbook-2026": [],
-  "ai-recruiting-analytics-playbook-2026": [
-    "人才战略"
-  ],
-  "ai-resume-screening-playbook-2026": [],
-  "ai-structured-interview-playbook-2026": [
-    "人才战略"
-  ],
-  "ai-cognitive-offloading-deskilling-2026": [
-    "组织变革",
-    "大厂实践"
-  ],
-  "ai-collab-engineering-org-2026": [
-    "AI原生组织",
-    "智能体"
-  ],
-  "ai-employee-communication-2026": [
-    "组织变革",
-    "绩效变革",
-    "员工体验"
-  ],
-  "ai-employee-data-privacy-2026": [
-    "治理与伦理"
-  ],
-  "ai-era-employee-psychological-safety-2026": [],
-  "ai-era-employee-retention-2026": [
-    "组织变革",
-    "AI裁员"
-  ],
-  "ai-era-employee-voice-silence-2026": [
-    "组织变革",
-    "测评工具"
-  ],
-  "ai-era-organizational-citizenship-2026": [
-    "组织变革"
-  ],
-  "ai-era-organizational-trust-2026": [
-    "组织变革",
-    "AI裁员"
-  ],
-  "ai-hr-shared-services-2026": [
-    "组织变革"
-  ],
-  "ai-hr-three-pillar-model-2026": [
-    "HR转型"
-  ],
-  "ai-in-overseas-hr-2026": [
-    "人才战略",
-    "AI转型",
-    "治理与伦理"
   ],
   "ai-native-anti-patterns-2026": [
     "AI转型",
@@ -1007,6 +323,18 @@
   "ai-native-org-boundary-2026": [
     "AI原生组织"
   ],
+  "ai-native-org-capability-boundary-2026": [
+    "大厂实践",
+    "组织变革",
+    "AI原生组织",
+    "智能体"
+  ],
+  "ai-native-org-hr-2026": [
+    "AI原生组织",
+    "大厂实践",
+    "人才战略",
+    "AI转型"
+  ],
   "ai-native-org-landing-2026": [
     "组织扁平化",
     "组织变革",
@@ -1016,17 +344,120 @@
   "ai-native-org-memory-2026": [
     "AI原生组织"
   ],
+  "ai-native-org-metrics-2026": [
+    "AI原生组织",
+    "组织变革",
+    "绩效变革",
+    "AI转型"
+  ],
+  "ai-native-org-paradigm-map-2026": [
+    "AI原生组织",
+    "组织扁平化",
+    "组织变革",
+    "智能体"
+  ],
+  "ai-native-organizational-design-2026": [
+    "组织变革",
+    "AI转型",
+    "AI原生组织",
+    "测评工具"
+  ],
   "ai-native-talent-density-2026": [
     "大厂实践",
     "人才战略",
     "AI原生组织"
   ],
+  "ai-okr-integration-guide-2026": [
+    "绩效变革"
+  ],
+  "ai-org-redesign-2026": [
+    "组织变革"
+  ],
+  "ai-org-resilience-2026": [
+    "AI转型",
+    "组织变革"
+  ],
+  "ai-org-two-models-compare-2026": [
+    "AI原生组织",
+    "组织扁平化"
+  ],
+  "ai-organizational-intelligence-2026": [
+    "AI原生组织",
+    "组织变革",
+    "AI转型"
+  ],
   "ai-organizational-learning-2026": [
     "AI原生组织"
+  ],
+  "ai-performance-management": [
+    "绩效变革",
+    "AI转型",
+    "领导力"
+  ],
+  "ai-product-release-rhythm-org-health-2026": [
+    "大厂实践",
+    "组织变革"
+  ],
+  "ai-rebuild-training-coach-2026": [
+    "组织变革",
+    "AI原生组织"
+  ],
+  "ai-recruiting-analytics-playbook-2026": [
+    "人才战略"
+  ],
+  "ai-recruitment-bias-compliance-2026": [
+    "组织变革",
+    "人才战略",
+    "治理与伦理"
+  ],
+  "ai-recruitment-selection-guide-2026": [
+    "组织变革",
+    "人才战略",
+    "AI转型"
+  ],
+  "ai-reorg-headcount-layer-2026": [
+    "大厂实践",
+    "组织变革",
+    "AI转型",
+    "智能体",
+    "组织扁平化"
+  ],
+  "ai-resume-screening-playbook-2026": [],
+  "ai-scale-deployment-2026": [
+    "AI转型",
+    "组织变革"
+  ],
+  "ai-silent-org-signals": [
+    "组织变革",
+    "AI转型"
+  ],
+  "ai-skills-based-org-2026": [
+    "组织变革",
+    "人才战略",
+    "技能优先"
+  ],
+  "ai-structured-interview-playbook-2026": [
+    "人才战略"
+  ],
+  "ai-succession-planning-2026": [
+    "组织变革",
+    "技能优先",
+    "领导力"
   ],
   "ai-synthetic-content-pollution-2026": [
     "组织变革",
     "治理与伦理"
+  ],
+  "ai-talent-profile-reconstruction-2026": [
+    "组织变革",
+    "人才战略",
+    "技能优先",
+    "智能体"
+  ],
+  "ai-talent-review-ninebox-2026": [
+    "组织变革",
+    "绩效变革",
+    "人才战略"
   ],
   "ai-task-level-work-redesign-2026": [
     "AI原生组织",
@@ -1040,31 +471,421 @@
   "algorithmic-management-worker-rights-2026": [
     "组织变革"
   ],
+  "algorithmic-management-workplace-2026": [
+    "组织变革",
+    "绩效变革",
+    "测评工具",
+    "员工体验"
+  ],
+  "alibaba-1-6-n-ai-restructure-2026": [
+    "大厂实践",
+    "组织变革",
+    "领导力"
+  ],
+  "alibaba-ai-financial-segment-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "财报分部",
+    "考核口径"
+  ],
+  "alibaba-ai-midplatform-org-case-2026": [
+    "大厂实践",
+    "组织变革",
+    "AI转型",
+    "测评工具"
+  ],
+  "alibaba-ai-org-restructuring-2026": [
+    "大厂实践",
+    "组织变革",
+    "领导力"
+  ],
+  "alibaba-qwen-hiring-hierarchy-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "组织层级",
+    "AI人才"
+  ],
+  "alibaba-token-foundry-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "AI原生组织",
+    "商业化"
+  ],
+  "amazon-hiring-gate-ai-transition-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "招聘口径",
+    "组织层级"
+  ],
+  "amazon-layoffs-hiring-ledger-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "AI裁员",
+    "组织扁平化"
+  ],
+  "ant-group-ai-org-restructuring-2026": [
+    "大厂实践",
+    "领导力"
+  ],
   "ant-middle-platform-decline-2026": [
     "智能体"
+  ],
+  "antgroup-lingguang-abao-fulfillment-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "个人智能体",
+    "履约闭环"
+  ],
+  "anthropic-best-ai-company": [
+    "大厂实践"
+  ],
+  "anthropic-danger-signals": [
+    "大厂实践"
+  ],
+  "anthropic-engineer-three-stages": [
+    "AI转型",
+    "大厂实践",
+    "智能体"
+  ],
+  "anthropic-safety-headcount-gate-2026": [
+    "大厂实践",
+    "AI转型",
+    "安全治理",
+    "编制重排",
+    "审批链"
+  ],
+  "baidu-acg-two-layer-2026": [
+    "大厂实践",
+    "组织变革",
+    "AI转型",
+    "智能组织"
+  ],
+  "baidu-smart-org-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "治理与伦理",
+    "人才战略"
+  ],
+  "baidu-tp-reform": [
+    "大厂实践",
+    "人才战略"
+  ],
+  "big-tech-ai-org-2026": [
+    "大厂实践",
+    "组织变革",
+    "敏捷组织",
+    "AI转型"
+  ],
+  "big-tech-ai-product-dynamics-2026": [
+    "组织变革",
+    "大厂实践"
+  ],
+  "bigtech-ai-accountability-gap-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "治理与伦理",
+    "领导力"
+  ],
+  "bigtech-ai-dept-split-merge-2026": [
+    "大厂实践",
+    "组织变革"
+  ],
+  "bigtech-ai-middle-layer-execution-gap-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "绩效变革",
+    "领导力"
+  ],
+  "bigtech-ai-office-consolidation-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "AI办公",
+    "组织能力"
+  ],
+  "bigtech-ai-permission-gates-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "审批链",
+    "权限治理"
   ],
   "bigtech-ai-product-traps-2026": [
     "大厂实践"
   ],
+  "bigtech-ai-reorg-2026": [
+    "组织变革",
+    "大厂实践",
+    "AI转型",
+    "领导力"
+  ],
+  "bigtech-ai-restructure-three-tier-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "AI原生组织"
+  ],
+  "bigtech-ai-timeline-decision-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "决策权",
+    "时间线"
+  ],
+  "bigtech-hr-rotation-2026": [
+    "大厂实践",
+    "绩效变革",
+    "人才战略",
+    "技能优先"
+  ],
+  "bigtech-promotion-ladder-gap-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "人才战略",
+    "领导力"
+  ],
+  "bytedance-160b-ai-org": [
+    "大厂实践",
+    "组织变革"
+  ],
+  "bytedance-7000-interns": [
+    "大厂实践",
+    "人才战略"
+  ],
+  "bytedance-agent-consent-gate-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "智能体",
+    "治理与伦理"
+  ],
+  "bytedance-ai-native-org-case-2026": [
+    "大厂实践",
+    "组织变革",
+    "AI转型",
+    "AI原生组织"
+  ],
+  "bytedance-campus-7000": [
+    "大厂实践"
+  ],
+  "bytedance-commercial-genai-dissolved-2026": [
+    "大厂实践",
+    "组织变革",
+    "AI转型",
+    "人才战略"
+  ],
+  "bytedance-context-management-ai-agent": [
+    "大厂实践",
+    "领导力"
+  ],
+  "bytedance-doubao-org-engine-2026": [
+    "大厂实践",
+    "组织变革",
+    "AI原生组织",
+    "领导力"
+  ],
+  "bytedance-edge-okr-evaluation-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "考核口径",
+    "字节跳动"
+  ],
+  "bytedance-functional-org-ai-reuse-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "职能化",
+    "能力复用"
+  ],
+  "bytedance-jianying-model-reporting-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "汇报线",
+    "授权边界"
+  ],
+  "bytedance-maas-sales-org-reorg-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "编制口径",
+    "考核指标"
+  ],
+  "bytedance-performance-reform-2026": [
+    "大厂实践",
+    "组织变革",
+    "绩效变革",
+    "AI转型"
+  ],
+  "bytedance-performance-review-2026": [
+    "大厂实践",
+    "绩效变革",
+    "测评工具",
+    "领导力"
+  ],
+  "bytedance-seed-alignment-department-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "字节跳动",
+    "AI安全"
+  ],
+  "bytedance-seed-maas-feedback-loop-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "反馈回路",
+    "MaaS"
+  ],
+  "bytedance-seed-safety-alignment-dept-2026": [
+    "大厂实践",
+    "AI原生组织",
+    "组织变革",
+    "治理与伦理"
+  ],
   "bytedance-tencent-horse-race-2026": [],
+  "change-management-methodology-2026": [
+    "组织变革",
+    "AI转型",
+    "测评工具"
+  ],
+  "change-resistance-diagnosis-2026": [
+    "组织变革",
+    "AI转型",
+    "测评工具"
+  ],
+  "china-ai-org-three-routes": [
+    "AI原生组织",
+    "大厂实践"
+  ],
+  "china-labor-market-ai-task-restructuring-2026": [
+    "组织变革",
+    "人才战略"
+  ],
   "cross-cultural-team-management-2026": [
     "组织变革"
   ],
+  "data-driven-hr-analytics-2026": [
+    "组织变革",
+    "AI转型",
+    "测评工具"
+  ],
+  "deepmind-no-kpi-talent-management": [
+    "大厂实践",
+    "绩效变革",
+    "领导力"
+  ],
+  "deepseek-rise-2026": [
+    "组织扁平化"
+  ],
+  "deloitte-2026": [
+    "组织变革",
+    "AI转型"
+  ],
+  "digital-agent-vs-intelligent-agent-2026": [
+    "组织变革",
+    "AI转型",
+    "智能体"
+  ],
+  "digital-org-chart-2026": [
+    "组织变革",
+    "数字化转型"
+  ],
+  "digital-transformation-org-capability-2026": [
+    "组织变革",
+    "AI转型",
+    "测评工具",
+    "数字化转型"
+  ],
+  "dingtalk-ceo-change-control-vs-empowerment": [
+    "组织变革",
+    "AI原生组织",
+    "领导力"
+  ],
+  "disc-style-test-2026": [
+    "智能体",
+    "测评工具"
+  ],
+  "dri-kaifu-lisa-su": [
+    "大厂实践",
+    "AI转型",
+    "治理与伦理"
+  ],
+  "drucker-ai-era-answer": [
+    "组织变革",
+    "AI转型",
+    "HR转型"
+  ],
   "employee-ai-trust-calibration-2026": [
     "组织变革"
+  ],
+  "employee-experience-design-2026": [
+    "组织变革",
+    "AI转型",
+    "测评工具",
+    "员工体验"
   ],
   "end-to-end-org-revolution-2026": [
     "组织变革",
     "AI转型"
   ],
+  "entry-level-jobs-ai-talent-pipeline-2026": [
+    "组织变革",
+    "组织扁平化"
+  ],
   "eor-employer-of-record-2026": [
     "组织变革",
     "治理与伦理"
+  ],
+  "eu-ai-act-omnibus-hr-2026": [
+    "人才战略",
+    "治理与伦理"
+  ],
+  "eu-ai-act-recruitment-compliance-2026": [
+    "人才战略",
+    "AI转型",
+    "治理与伦理",
+    "测评工具"
   ],
   "expatriate-vs-localization-2026": [
     "组织变革",
     "人才战略",
     "远程与混合办公"
+  ],
+  "fat-donglai-you-cant-learn": [
+    "大厂实践",
+    "组织变革",
+    "AI转型"
+  ],
+  "from-company-to-intelligent-organization": [
+    "AI原生组织",
+    "组织变革",
+    "智能体"
+  ],
+  "frontier-firm-ai-agent-2026": [
+    "组织变革",
+    "大厂实践",
+    "智能体"
+  ],
+  "future-of-work-hr-2026": [
+    "组织变革",
+    "AI转型",
+    "测评工具"
+  ],
+  "genai-productivity-evidence-2026": [
+    "大厂实践",
+    "AI转型"
   ],
   "global-compensation-design-2026": [
     "组织变革",
@@ -1072,15 +893,362 @@
     "技能优先",
     "AI转型"
   ],
+  "global-talent-supply-chain-2026": [
+    "组织变革",
+    "人才战略",
+    "治理与伦理"
+  ],
+  "global-tech-hr-ai-disruption-2026": [
+    "大厂实践",
+    "AI裁员",
+    "组织变革",
+    "HR转型"
+  ],
+  "goldman-ai-hiring-funnel-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "人才战略",
+    "领导力"
+  ],
+  "gtc2026-ai-infrastructure-org-evolution": [
+    "大厂实践"
+  ],
+  "gtc2026-org-evolution": [
+    "大厂实践"
+  ],
+  "hr-90-days-after-ai-org-change-2026": [
+    "大厂实践",
+    "组织变革",
+    "绩效变革",
+    "AI转型"
+  ],
+  "hr-agent-landing-guide-2026": [
+    "组织变革",
+    "AI转型",
+    "智能体"
+  ],
+  "hr-ai-investment-case-2026": [
+    "组织变革",
+    "AI转型"
+  ],
+  "hr-ai-prompt-toolbox-21": [
+    "绩效变革",
+    "人才战略",
+    "提示词工程"
+  ],
+  "hr-bigfive-recruitment-screening": [
+    "组织变革",
+    "绩效变革",
+    "人才战略",
+    "测评工具"
+  ],
   "hr-data-governance-2026": [
     "组织变革",
     "绩效变革",
     "人才战略",
     "治理与伦理"
   ],
+  "hr-digital-employee-2026": [
+    "组织变革",
+    "人才战略",
+    "AI转型",
+    "治理与伦理"
+  ],
+  "hr-handle-boss-ai-fever": [],
+  "hr-skill-graph-2026": [
+    "组织变革",
+    "技能优先",
+    "领导力"
+  ],
+  "hr-tech-talent-standard-2026": [
+    "组织变革",
+    "人才战略",
+    "治理与伦理"
+  ],
+  "hr-three-pillar-ai": [
+    "智能体",
+    "HR转型"
+  ],
+  "hr-transformation-roadmap-2026": [
+    "AI转型",
+    "组织变革",
+    "测评工具"
+  ],
+  "huawei-hr-leaders-history": [
+    "大厂实践",
+    "组织变革",
+    "HR转型",
+    "领导力"
+  ],
+  "huawei-pangu-back-to-lab-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "考核口径",
+    "生态配套"
+  ],
+  "human-ai-equation": [
+    "组织变革",
+    "绩效变革",
+    "人才战略",
+    "AI转型"
+  ],
+  "human-ai-mixed-team-governance-2026": [
+    "治理与伦理"
+  ],
+  "huoshui-plan-2026": [
+    "大厂实践",
+    "绩效变革",
+    "人才战略"
+  ],
+  "idc-2026-hr-ai-agent-guide": [
+    "AI转型",
+    "智能体"
+  ],
+  "industry-ai-adoption-2026": [
+    "AI转型",
+    "绩效变革",
+    "人才战略",
+    "治理与伦理"
+  ],
+  "jd-double11-ai-decision-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "智能体",
+    "数字化转型"
+  ],
+  "jd-pinduoduo-ai-org-2026": [
+    "大厂实践",
+    "组织扁平化",
+    "组织变革"
+  ],
+  "jd-tech-cloud-ai-restructure-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "AI原生组织",
+    "研发管理"
+  ],
+  "jimeng-organization-logic": [
+    "大厂实践",
+    "组织变革"
+  ],
+  "karpathy-ai-replacement-test": [
+    "大厂实践"
+  ],
+  "keling-ai-innovation-path": [
+    "大厂实践"
+  ],
+  "kpi-failure-ai-org-restructure": [
+    "AI原生组织",
+    "大厂实践",
+    "绩效变革"
+  ],
+  "kuaishou-kling-ai-spinoff-governance-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "授权边界",
+    "分拆治理"
+  ],
+  "leadership-development-ai-era-2026": [
+    "组织变革",
+    "AI转型",
+    "测评工具",
+    "领导力"
+  ],
+  "mckinsey-2026-ai-automation-sector-impact": [
+    "组织变革"
+  ],
+  "mckinsey-2026-org-report-deep-dive": [
+    "组织变革"
+  ],
+  "mckinsey-2026-organization-report": [
+    "组织变革",
+    "人才战略",
+    "AI转型"
+  ],
+  "mckinsey-2026-training-vs-screening": [
+    "组织变革",
+    "技能优先",
+    "AI转型"
+  ],
+  "mckinsey-6pct-trust": [
+    "组织变革",
+    "AI转型"
+  ],
   "mckinsey-atomic-capabilities-2026": [
     "组织变革",
     "技能优先"
+  ],
+  "mckinsey-hidden-deadlock": [
+    "AI裁员",
+    "人才战略",
+    "AI转型"
+  ],
+  "mckinsey-human-ai-orchestration": [
+    "技能优先",
+    "测评工具"
+  ],
+  "mercer-2026": [
+    "人才战略"
+  ],
+  "meta-300b-ai-layoff": [
+    "大厂实践",
+    "AI裁员",
+    "敏捷组织"
+  ],
+  "meta-ai-code-75-percent": [
+    "大厂实践",
+    "AI转型"
+  ],
+  "meta-ai-decision-bandwidth-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "授权边界",
+    "审批链"
+  ],
+  "meta-ai-optimizes-middle-managers": [
+    "大厂实践",
+    "AI裁员",
+    "组织扁平化",
+    "组织变革"
+  ],
+  "meta-layoffs-middle-managers": [
+    "大厂实践",
+    "AI裁员",
+    "组织扁平化",
+    "组织变革"
+  ],
+  "meta-pause-ai-restructuring-2026": [
+    "大厂实践",
+    "组织变革"
+  ],
+  "meta-pod-structure": [
+    "大厂实践",
+    "组织变革",
+    "敏捷组织",
+    "AI转型"
+  ],
+  "microsoft-ai-decoupling": [
+    "组织变革",
+    "大厂实践",
+    "AI转型"
+  ],
+  "microsoft-anthropic-ai-org-restructure": [
+    "大厂实践",
+    "组织扁平化",
+    "组织变革",
+    "AI转型"
+  ],
+  "microsoft-cisco-ai-restructuring-2026": [
+    "大厂实践",
+    "AI裁员",
+    "智能体"
+  ],
+  "microsoft-decoupling-openai-strategy": [
+    "大厂实践",
+    "组织变革",
+    "AI转型"
+  ],
+  "microsoft-graduate-ai-budget-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "AI预算",
+    "招聘口径"
+  ],
+  "microsoft-headcount-promise-commitment-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "人才战略",
+    "领导力"
+  ],
+  "microsoft-hr-system-overhaul": [
+    "大厂实践",
+    "组织变革",
+    "AI转型"
+  ],
+  "microsoft-hr-transformation-ai-thinking": [
+    "大厂实践",
+    "组织变革",
+    "AI转型",
+    "HR转型"
+  ],
+  "microsoft-veo-ai-reallocation-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织重组",
+    "人力再分配",
+    "资本支出"
+  ],
+  "musk-2026-ai-interview": [
+    "组织变革",
+    "AI转型"
+  ],
+  "musk-2026-ai-recursive-evolution": [
+    "大厂实践",
+    "组织变革",
+    "AI转型"
+  ],
+  "nec-ai-workforce-governance-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "智能体",
+    "治理与伦理"
+  ],
+  "nio-ai-native-cbu-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "经营单元",
+    "责任认领"
+  ],
+  "nvidia-ai-org-transformation-2026": [
+    "大厂实践",
+    "组织变革",
+    "AI转型",
+    "AI原生组织"
+  ],
+  "openai-org-transformation-2026": [
+    "大厂实践",
+    "组织变革",
+    "AI转型"
+  ],
+  "openclaw-ai-agent-management": [
+    "AI原生组织",
+    "AI转型",
+    "智能体"
+  ],
+  "org-diagnosis-framework-2026": [
+    "组织变革",
+    "AI转型",
+    "测评工具"
+  ],
+  "organizational-culture-debt-2026": [
+    "绩效变革",
+    "AI转型"
+  ],
+  "organizational-culture-diagnosis-2026": [
+    "组织变革",
+    "AI转型",
+    "测评工具"
+  ],
+  "organizational-design-agility-2026": [
+    "组织变革",
+    "敏捷组织",
+    "AI转型",
+    "测评工具"
+  ],
+  "organizational-network-analysis-ona-2026": [
+    "组织变革",
+    "AI转型",
+    "测评工具"
   ],
   "overseas-control-model-2026": [
     "组织变革"
@@ -1103,244 +1271,50 @@
   "overseas-labor-risk-2026": [
     "组织变革"
   ],
-  "shadow-ai-governance-2026": [
-    "AI原生组织"
-  ],
-  "strategic-workforce-planning-ai-2026": [
-    "人才战略",
-    "领导力"
-  ],
-  "ai-era-dei-2026": [
-    "人才战略"
-  ],
-  "ai-era-employee-agency-2026": [
-    "绩效变革"
-  ],
-  "ai-era-employee-burnout-designed-2026": [
-    "绩效变革"
-  ],
-  "ai-era-employee-data-rights-2026": [],
-  "human-ai-mixed-team-governance-2026": [
-    "治理与伦理"
-  ],
-  "ai-era-employee-psychological-contract-2026": [
-    "提示词工程"
-  ],
-  "ai-era-skills-divide-2026": [
-    "大厂实践",
+  "performance-management-system-2026": [
     "组织变革",
-    "技能优先"
+    "绩效变革",
+    "AI转型",
+    "测评工具"
   ],
-  "ai-era-employee-onboarding-2026": [],
-  "ai-era-employee-relations-2026": [],
-  "ai-era-employee-wellbeing-2026": [
-    "AI裁员",
-    "绩效变革"
-  ],
-  "ai-era-productivity-metrics-2026": [
-    "绩效变革"
-  ],
-  "ai-era-promotion-rules-2026": [
-    "组织扁平化",
+  "pod-org-ai-agent-2026": [
+    "组织变革",
+    "敏捷组织",
     "绩效变革",
     "技能优先"
   ],
-  "ai-era-collective-bargaining-2026": [],
-  "meta-pause-ai-restructuring-2026": [
-    "大厂实践",
-    "组织变革"
-  ],
-  "bytedance-seed-alignment-department-2026": [
-    "大厂实践",
-    "AI转型",
+  "pod-redesign-fails-2026": [
     "组织变革",
-    "字节跳动",
-    "AI安全"
-  ],
-  "amazon-layoffs-hiring-ledger-2026": [
     "大厂实践",
+    "敏捷组织"
+  ],
+  "recruitment-ai-fullstack": [
+    "大厂实践",
+    "人才战略",
     "AI转型",
-    "组织变革",
-    "AI裁员",
-    "组织扁平化"
+    "智能体"
   ],
-  "ai-reorg-headcount-layer-2026": [
-    "大厂实践",
+  "remote-team-management-challenges-2026": [
     "组织变革",
     "AI转型",
-    "智能体",
-    "组织扁平化"
+    "测评工具"
   ],
-  "jd-double11-ai-decision-2026": [
-    "大厂实践",
-    "AI转型",
+  "remote-work-ai-era-2026": [
     "组织变革",
-    "智能体",
-    "数字化转型"
+    "人才战略",
+    "远程与混合办公"
   ],
-  "tencent-ai-subtraction-2026": [
-    "大厂实践",
-    "组织变革",
-    "AI转型",
-    "智能体",
-    "组织扁平化"
-  ],
-  "bigtech-ai-restructure-three-tier-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
+  "shadow-ai-governance-2026": [
     "AI原生组织"
   ],
-  "microsoft-veo-ai-reallocation-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织重组",
-    "人力再分配",
-    "资本支出"
-  ],
-  "alibaba-token-foundry-2026": [
-    "大厂实践",
-    "AI转型",
+  "skills-based-organization-2026": [
     "组织变革",
-    "AI原生组织",
-    "商业化"
+    "人才战略",
+    "技能优先"
   ],
-  "bytedance-commercial-genai-dissolved-2026": [
-    "大厂实践",
+  "skills-graph-2026": [
     "组织变革",
-    "AI转型",
-    "人才战略"
-  ],
-  "baidu-acg-two-layer-2026": [
-    "大厂实践",
-    "组织变革",
-    "AI转型",
-    "智能组织"
-  ],
-  "bytedance-seed-safety-alignment-dept-2026": [
-    "大厂实践",
-    "AI原生组织",
-    "组织变革",
-    "治理与伦理"
-  ],
-  "baidu-smart-org-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "治理与伦理",
-    "人才战略"
-  ],
-  "jd-tech-cloud-ai-restructure-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "AI原生组织",
-    "研发管理"
-  ],
-  "tencent-army-navy-ai-redeploy-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "AI原生组织",
-    "编制管理"
-  ],
-  "tencent-ai-reorg-q3-cost-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "AI原生组织",
-    "财务口径"
-  ],
-  "alibaba-ai-financial-segment-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "财报分部",
-    "考核口径"
-  ],
-  "bytedance-maas-sales-org-reorg-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "编制口径",
-    "考核指标"
-  ],
-  "bytedance-seed-maas-feedback-loop-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "反馈回路",
-    "MaaS"
-  ],
-  "bigtech-ai-office-consolidation-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "AI办公",
-    "组织能力"
-  ],
-  "kuaishou-kling-ai-spinoff-governance-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "授权边界",
-    "分拆治理"
-  ],
-  "bigtech-ai-permission-gates-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "审批链",
-    "权限治理"
-  ],
-  "alibaba-qwen-hiring-hierarchy-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "组织层级",
-    "AI人才"
-  ],
-  "nio-ai-native-cbu-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "经营单元",
-    "责任认领"
-  ],
-  "tencent-management-role-gating-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "管理岗",
-    "授权机制"
-  ],
-  "anthropic-safety-headcount-gate-2026": [
-    "大厂实践",
-    "AI转型",
-    "安全治理",
-    "编制重排",
-    "审批链"
-  ],
-  "microsoft-graduate-ai-budget-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "AI预算",
-    "招聘口径"
-  ],
-  "bytedance-jianying-model-reporting-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "汇报线",
-    "授权边界"
-  ],
-  "huawei-pangu-back-to-lab-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "考核口径",
-    "生态配套"
+    "技能优先"
   ],
   "skt-ai-cic-abolish-decision-chain-2026": [
     "大厂实践",
@@ -1349,12 +1323,52 @@
     "决策链",
     "组织合并"
   ],
-  "amazon-hiring-gate-ai-transition-2026": [
-    "大厂实践",
-    "AI转型",
+  "sme-ai-hr-2026": [
+    "组织变革"
+  ],
+  "sme-owner-ai-architect-2026": [
+    "AI转型"
+  ],
+  "strategic-workforce-planning-ai-2026": [
+    "人才战略",
+    "领导力"
+  ],
+  "talent-acquisition-strategy-2026": [
     "组织变革",
-    "招聘口径",
-    "组织层级"
+    "人才战略",
+    "AI转型",
+    "测评工具"
+  ],
+  "talent-development-framework-2026": [
+    "组织变革",
+    "人才战略",
+    "AI转型",
+    "测评工具"
+  ],
+  "talent-pricing-logic-2026": [
+    "组织变革",
+    "大厂实践",
+    "人才战略"
+  ],
+  "team-effectiveness-framework-2026": [
+    "组织变革",
+    "AI转型",
+    "测评工具"
+  ],
+  "tencent-319b-ali-3800b": [
+    "大厂实践",
+    "组织扁平化",
+    "AI原生组织",
+    "HR转型"
+  ],
+  "tencent-ai-lab-disbanded": [
+    "大厂实践"
+  ],
+  "tencent-ai-org-huoshui-case-2026": [
+    "大厂实践",
+    "组织变革",
+    "人才战略",
+    "AI转型"
   ],
   "tencent-ai-quota-rollback-2026": [
     "大厂实践",
@@ -1363,86 +1377,79 @@
     "Token额度",
     "员工选择权"
   ],
-  "bytedance-functional-org-ai-reuse-2026": [
+  "tencent-ai-reorg-q3-cost-2026": [
     "大厂实践",
     "AI转型",
     "组织变革",
-    "职能化",
-    "能力复用"
+    "AI原生组织",
+    "财务口径"
   ],
-  "bigtech-ai-timeline-decision-2026": [
+  "tencent-ai-subtraction-2026": [
     "大厂实践",
-    "AI转型",
     "组织变革",
-    "决策权",
-    "时间线"
-  ],
-  "ai-colleague-identity-onboarding-2026": [
-    "大厂实践",
     "AI转型",
-    "智能体"
-  ],
-  "goldman-ai-hiring-funnel-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "人才战略",
-    "领导力"
-  ],
-  "bytedance-edge-okr-evaluation-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "考核口径",
-    "字节跳动"
-  ],
-  "antgroup-lingguang-abao-fulfillment-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "个人智能体",
-    "履约闭环"
-  ],
-  "nec-ai-workforce-governance-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
     "智能体",
-    "治理与伦理"
+    "组织扁平化"
   ],
-  "microsoft-headcount-promise-commitment-2026": [
+  "tencent-army-navy-ai-redeploy-2026": [
     "大厂实践",
     "AI转型",
     "组织变革",
-    "人才战略",
+    "AI原生组织",
+    "编制管理"
+  ],
+  "tencent-huawei-hr-rotation-mechanism-2026": [
+    "大厂实践",
+    "人才战略"
+  ],
+  "tencent-huoshui-internal-mobility": [
+    "大厂实践",
+    "人才战略"
+  ],
+  "tencent-management-role-gating-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "管理岗",
+    "授权机制"
+  ],
+  "tencent-teg-cadre-activation": [
+    "大厂实践",
+    "AI裁员",
+    "组织变革",
+    "绩效变革"
+  ],
+  "tencent-vs-bytedance-flat-2026": [
+    "大厂实践",
+    "组织扁平化",
     "领导力"
   ],
-  "bigtech-promotion-ladder-gap-2026": [
+  "token-kpi-new-corporate-metrics": [
     "大厂实践",
-    "AI转型",
-    "组织变革",
-    "人才战略",
-    "领导力"
-  ],
-  "bigtech-ai-accountability-gap-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "治理与伦理",
-    "领导力"
-  ],
-  "bigtech-ai-middle-layer-execution-gap-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
     "绩效变革",
+    "测评工具"
+  ],
+  "unitree-flat-org-trap": [
+    "大厂实践",
+    "组织扁平化",
+    "人才战略",
     "领导力"
   ],
-  "bytedance-agent-consent-gate-2026": [
+  "unitree-ipo-org-analysis": [
+    "组织变革"
+  ],
+  "wangxing-meituan-management-talk": [
     "大厂实践",
-    "AI转型",
     "组织变革",
-    "智能体",
-    "治理与伦理"
+    "AI转型"
+  ],
+  "wwdc-2026-hr-insights": [
+    "大厂实践",
+    "领导力"
+  ],
+  "xiaomi-2026-org-evolution": [
+    "AI原生组织",
+    "组织变革",
+    "领导力"
   ]
 }
