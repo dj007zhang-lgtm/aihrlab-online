@@ -7075,5 +7075,25 @@
     ],
     "sitemap_urls_before": 403,
     "sitemap_urls_after": 403
+  },
+  {
+    "date": "2026-12-22 06:11",
+    "commit": "053bb52c2e2eb475e7b02753a22d424038dfabd8",
+    "message": "feat: 12月大厂AI改核算单位转型看组织账单",
+    "files_count": 10,
+    "files": [
+      "articles/bigtech-ai-unit-of-account-2026.html",
+      "assets/images/banners/bigtech-ai-unit-of-account-2026.webp",
+      "articles/index.html",
+      "assets/js/article-index.json",
+      "assets/js/tags.json",
+      "categories/bigtech.html",
+      "llms-full.txt",
+      "sitemap.xml",
+      "tags/bigtech.html",
+      "tags/index.html"
+    ],
+    "sitemap_urls_before": 404,
+    "sitemap_urls_after": 404
   }
 ]
