@@ -7095,5 +7095,29 @@
     ],
     "sitemap_urls_before": 404,
     "sitemap_urls_after": 404
+  },
+  {
+    "date": "2026-12-23 06:09",
+    "commit": "e003fbad137bc4a86169007c93efe47c4537c90a",
+    "message": "feat: 发布大厂AI改写岗位标准：转型改的是能力合格线",
+    "files_count": 14,
+    "files": [
+      "articles/bigtech-ai-job-standard-reset-2026.html",
+      "articles/index.html",
+      "assets/images/banners/bigtech-ai-job-standard-reset-2026.webp",
+      "assets/js/article-index.json",
+      "assets/js/tags.json",
+      "categories/bigtech.html",
+      "llms-full.txt",
+      "sitemap.xml",
+      "tags/agent.html",
+      "tags/ai-transformation.html",
+      "tags/bigtech.html",
+      "tags/index.html",
+      "tags/org-change.html",
+      "tags/performance.html"
+    ],
+    "sitemap_urls_before": 405,
+    "sitemap_urls_after": 405
   }
 ]
