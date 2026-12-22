@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<script>(function(){try{var t=localStorage.getItem('aihr_theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
+
+<link rel="preconnect" href="https://hm.baidu.com">
+<meta name="msvalidate.01" content="EFE6B970983C4C6F951613B6E14571A0">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/images/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/images/favicon-48x48.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大厂AI改写岗位标准：转型改的是能力合格线</title>
+<meta name="description" content="据凤凰网科技二〇二六年十二月二十二日刊发的豹变原创报道，字节与阿里十二月八日、九日重划AI组织之后，运营借AI自行写产品需求文档并直接对接研发，商业分析与数据分析的应届校招和初级社招岗位在变少，而合格商分更难招，关键条件变成能不能定义数据口径；同期纯学术背景的科学家退出一线管理序列。据美团招聘十二月二十一日、阿里钉钉招聘十二月十七日、腾讯招聘十二月十八日更新的三份岗位文本，拆解业务判断逻辑、定义智能体规格与评估体系、审核人工智能产出已被写进任职要求。判断是，这一轮大厂AI转型改的是岗位的能力合格线，不是部门边界。">
+<meta name="keywords" content="AI转型,岗位标准,能力合格线,招聘口径,数据口径,Agent评测,大厂实践,组织变革">
+<meta name="answer-what" content="据凤凰网科技二〇二六年十二月二十二日刊发的豹变原创报道，字节与阿里十二月八日、九日重划AI组织之后，运营借人工智能自行写产品需求文档并直接对接研发，简单取数形成变相内闭环，商业分析与数据分析的校招和初级社招岗位变少，招聘更看重定义数据口径的能力；技术侧纯学术背景的科学家退出一线管理序列。据美团招聘十二月二十一日、阿里钉钉招聘十二月十七日、腾讯招聘十二月十八日更新的岗位文本，把业务判断逻辑拆成工作流、定义智能体规格与评估体系、识别幻觉与口径风险已成为明确要求。">
+<meta name="answer-for" content="voice-search; generative-ai">
+<meta name="short-answer" content="这一轮大厂AI转型落到人身上，改的不是部门名称，而是岗位的能力合格线。执行动作交给人工智能之后，被抬高的是口径定义、结果审核与责任兜底，工具使用本身不再构成区分度。HR能迁移的动作是三张表：岗位能力分界表、口径定义责任表、初级岗位培养路径表。先分界，再定口径责任，最后补判断样本的来源；只发工具清单而不改岗位说明书，评价表上就会多一行用量统计。">
+<link rel="canonical" href="https://www.aihrlab.online/articles/bigtech-ai-job-standard-reset-2026.html">
+
+<link rel="dns-prefetch" href="https://hm.baidu.com">
+<link rel="stylesheet" href="../assets/css/style.min.css">
+<link rel="stylesheet" href="../assets/css/article.css">
+<script src="/assets/js/qa-config.js" defer></script><script src="/assets/js/search.js" defer></script>
+<script src="/assets/js/main.js" defer></script>
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="大厂AI改写岗位标准：转型改的是能力合格线">
+<meta property="og:description" content="据凤凰网科技二〇二六年十二月二十二日刊发的豹变原创报道，一线岗位正在内闭环，初级商分缩水而合格商分更难招。三份真实招聘文本把新的能力合格线写成了条款。">
+<meta property="og:url" content="https://www.aihrlab.online/articles/bigtech-ai-job-standard-reset-2026.html">
+<meta property="og:image" content="https://www.aihrlab.online/assets/images/banners/bigtech-ai-job-standard-reset-2026.webp">
+<meta property="og:site_name" content="AIHR数智引擎">
+<meta name="article:published_time" content="2026-12-23">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="大厂AI改写岗位标准：转型改的是能力合格线">
+<meta name="twitter:description" content="组织图改完，岗位说明书里那一行合格线才刚开始动。">
+<meta name="twitter:image" content="https://www.aihrlab.online/assets/images/banners/bigtech-ai-job-standard-reset-2026.webp">
+<script src="/assets/js/analytics-loader.js" defer></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "大厂AI改写岗位标准：转型改的是能力合格线",
+  "description": "据凤凰网科技二〇二六年十二月二十二日刊发的豹变原创报道，字节与阿里十二月八日、九日重划AI组织之后，运营借AI自行写产品需求文档并直接对接研发，商业分析与数据分析的应届校招和初级社招岗位在变少，而合格商分更难招，关键条件变成能不能定义数据口径；同期纯学术背景的科学家退出一线管理序列。据美团招聘十二月二十一日、阿里钉钉招聘十二月十七日、腾讯招聘十二月十八日更新的三份岗位文本，拆解业务判断逻辑、定义智能体规格与评估体系、审核人工智能产出已被写进任职要求。判断是，这一轮大厂AI转型改的是岗位的能力合格线，不是部门边界。",
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://www.aihrlab.online/assets/images/banners/bigtech-ai-job-standard-reset-2026.webp",
+    "width": 1216,
+    "height": 832
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "AIHR数智引擎",
+    "url": "https://www.aihrlab.online/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AIHR数智引擎",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.aihrlab.online/assets/images/banners/bigtech-ai-job-standard-reset-2026.webp",
+      "width": 1216,
+      "height": 832
+    }
+  },
+  "datePublished": "2026-12-23T07:00:00+08:00",
+  "dateModified": "2026-12-23T07:00:00+08:00",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.aihrlab.online/articles/bigtech-ai-job-standard-reset-2026.html"
+  },
+  "inLanguage": "zh-CN",
+  "articleSection": "大厂实践",
+  "keywords": [
+    "AI转型",
+    "岗位标准",
+    "能力合格线",
+    "招聘口径",
+    "数据口径",
+    "Agent评测",
+    "大厂实践",
+    "组织变革"
+  ],
+  "wordCount": "5100",
+  "timeRequired": "PT20M",
+  "citation": [
+    {
+      "@type": "Article",
+      "name": "凤凰网科技二〇二六年十二月二十二日刊发豹变原创报道《CEO亲自带队、科学家退场：互联大厂的AI「组织战」》，作者周可、编辑王珊，含十二月八日字节内部信与十二月九日阿里企业AI事业部、十二月十一日字节AI额度、运营写产品需求文档与取数变相内闭环、李敏与小宇关于商分口径与中层实操及教育滞后的观察、林俊旸郁博文周靖人吴永辉杨红霞人事轨迹。",
+      "url": "https://tech.ifeng.com/c/8z4Hb2JmHf9"
+    },
+    {
+      "@type": "Article",
+      "name": "美团招聘二〇二六年十二月二十一日更新《商业分析专家-AI Building方向社招-正式》，含拆解工作流程与业务判断逻辑、搭建Agent与分析工作流、经验沉淀为知识库与Skill、围绕数据准确性与归因完整性及结论可用性的评测体系、识别幻觉与口径风险。",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4974142316"
+    },
+    {
+      "@type": "Article",
+      "name": "阿里钉钉招聘二〇二六年十二月十七日更新《企业AI事业部-AI产品经理-创新产品》，含不是只出产品需求文档、定义Agent的SPEC与Evals并搭评估体系、Agent上下文工程实战、月AI消费在二百美元以上。",
+      "url": "https://talent.dingtalk.com/off-campus/position-detail?positionId=100059000009"
+    },
+    {
+      "@type": "Article",
+      "name": "腾讯招聘二〇二六年十二月十八日更新《企业微信-商业分析-AI/SaaS方向（广州/深圳）》，含SaaS与AI商业模式设计优化、市场研究与竞品定价追踪、定价模型搭建与B端客户决策逻辑。",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2046110875739389952"
+    },
+    {
+      "@type": "Article",
+      "name": "21世纪经济报道记者冉黎黎二〇二六年十二月二十二日《中国信通院研判：不只降本增效，AI正重塑制造与互联网》，含魏凯关于基础大模型能力综合提升超过百分之三十与组织变革结果验证慢一拍的表述、推动智能原生需从部署一个模型转向重构一段业务流程。",
+      "url": "https://news.qq.com/rain/a/20261222A0EL0300"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "十二月这轮大厂AI组织调整，落到工位上改了什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "据凤凰网科技二〇二六年十二月二十二日刊发的豹变原创报道，运营借AI自行写产品需求文档并直接对接研发，简单取数自己跑完形成变相内闭环；商业分析与数据分析的应届校招和初级社招岗位变少，合格商分更难招，关键条件变成能不能定义数据口径；中层也被要求自己懂实操，才能审核AI产出并替最终观点兜底。技术侧则出现纯学术背景科学家退出一线管理序列、CEO直接带大模型部门的人事轨迹。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "三份大厂招聘文本里，新的岗位合格线具体写了什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "据美团招聘二〇二六年十二月二十一日更新的商分AI Building岗位文本，要求拆解工作流程与业务判断逻辑、搭建Agent与分析工作流、建立围绕数据准确性与归因完整性及结论可用性的评测体系，并能识别幻觉与口径风险。据阿里钉钉招聘十二月十七日更新的企业AI事业部AI产品经理岗位文本，写明能自己动手搭原型验证想法、不是只出产品需求文档，要定义Agent的SPEC与Evals并搭评估体系，还要求月AI消费在二百美元以上。据腾讯招聘十二月十八日更新的企业微信商业分析岗位文本，重点是SaaS与AI商业模式设计、定价模型与B端客户决策逻辑。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "为什么初级商分岗位变少，合格商分反而更难招？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "据凤凰网科技刊发的豹变原创报道引述从事商业分析的受访者李敏（化名）观察，标准跑数与文字排版的时间被AI压缩，省下的时间填进了了解业务真实运转、解释数据涨跌、亲自审核AI结果这些工作；招聘的关键条件从会不会取数移到能不能定义数据口径，例如一条订单走到哪一步才算有效订单、什么才算成交GMV，这种能力靠长期业务沉淀。据美团十二月二十一日的岗位文本，商分经验还要被拆成工作流、知识库与Skill，判断逻辑的沉淀与初级培养入口收窄之间仍有张力。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "科学家退出一线，等于大厂不再重视技术判断吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不能这样推。据凤凰网科技刊发的豹变原创报道，阿里与字节确实出现纯学术背景科学家在一线管理序列退潮、梁汝波与吴泳铭分别亲自带大模型核心部门的轨迹，但同一篇报道里腾讯三月二十日撤销AI Lab后把研发并入大语言模型部与产学研合作中心、七月二十三日合并基础模型部交由首席AI科学家姚顺雨负责，技术判断权在不同公司有不同落点。这些是媒体对人事轨迹的梳理，不是统一的任职政策，本文把任职场景变化与技术判断权强弱分开记。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "HR明天可以先做哪三件事？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "三张表。岗位能力分界表把每个岗位拆成执行动作、口径定义、结果审核、责任兜底四栏，标清人做什么、AI做什么、谁审核；口径定义责任表写清指标谁定义、口径变更谁批准、AI结果谁复核、出错谁解释；初级岗位培养路径表明确内闭环之后新人从哪里获得判断样本，是保留基础工单、复核记录转案例，还是由评测集承担。顺序是先分界，再定口径责任，最后补判断样本来源，只发工具清单不改岗位说明书，评价表上就只会多一行用量统计。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首页",
+      "item": "https://www.aihrlab.online/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "大厂实践",
+      "item": "https://www.aihrlab.online/articles/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "大厂AI改写岗位标准：转型改的是能力合格线"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="container"><a href="/index.html" class="site-logo" aria-label="AIHR数智引擎首页"><img src="/assets/images/logo.png" class="logo-icon" alt="AIHR数智引擎" width="28" height="28"> AIHR<span class="logo-dot">数智引擎</span></a><button class="nav-toggle" aria-label="打开导航菜单">&#9776;</button><nav class="site-nav" aria-label="主导航"><a href="/index.html">首页</a><a href="/articles/index.html" class="active" aria-current="page">文章</a><a href="/resources/index.html">资源库</a><a href="/tools/index.html">测评</a><a href="/brief/index.html">策展</a><a href="/about.html">关于</a><button class="nav-search-btn" data-open-search aria-label="AI搜索"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg><span>AI搜索</span><span class="shortcut-hint"><kbd>&#8984;</kbd><kbd>K</kbd></span></button></nav></div></header>
+<main>
+<article class="article" data-category="大厂实践" itemscope itemtype="https://schema.org/Article">
+<header class="article-header">
+<div class="article-cover">
+<picture>
+<source srcset="/assets/images/banners/bigtech-ai-job-standard-reset-2026.webp" type="image/webp">
+<img src="/assets/images/banners/bigtech-ai-job-standard-reset-2026.webp" alt="大厂AI改写岗位标准：转型改的是能力合格线" class="article-cover__img" width="1216" height="832" itemprop="image">
+</picture>
+</div>
+<div class="article-header__meta">
+<span class="article-header__cat">大厂实践</span>
+<time class="article-header__date" datetime="2026-12-23">2026 年 12 月 23 日</time>
+</div>
+<h1 itemprop="headline">大厂AI改写岗位标准：转型改的是能力合格线</h1>
+<p class="article-header__dek">组织图改完，工位上的合格线才刚开始重画：口径定义、结果审核与兜底责任被写进招聘条款。</p>
+</header>
+
+<div class="article-body">
+
+<div class="geo-answer-capsule">
+      <p class="geo-answer-capsule__label">核心结论</p>
+      <p class="geo-answer-capsule__text">据凤凰网科技二〇二六年十二月二十二日刊发的豹变原创报道，字节与阿里十二月八日、九日重划AI组织之后，变化已经落到工位：运营借AI自行写产品需求文档并直接对接研发，简单取数形成变相内闭环，商业分析与数据分析的应届校招和初级社招岗位变少，合格商分反而更难招，关键条件变成能不能定义数据口径；同期纯学术背景的科学家退出一线管理序列。据美团招聘十二月二十一日、阿里钉钉招聘十二月十七日、腾讯招聘十二月十八日更新的三份岗位文本，拆解业务判断逻辑、定义智能体规格与评估体系、审核人工智能产出已写进任职要求。判断是，这一轮大厂AI转型改的是岗位的能力合格线，不是部门边界。</p>
+    </div>
+    <div class="geo-stats">
+      <h3>关键事实</h3>
+      <ul>
+        <li><strong>工位上的内闭环</strong>：据凤凰网科技二〇二六年十二月二十二日刊发的豹变原创报道，受访运营表示借AI写产品需求文档后可以直接和研发沟通，简单取数也能自己跑完，不必再向数据分析团队提工单排队，受访者把这种变化叫作变相内闭环。<em>来源：凤凰网科技刊发豹变原创报道，二〇二六年十二月二十二日。</em></li>
+        <li><strong>初级商分缩水与合格商分难招同时发生</strong>：据同篇报道，从事商业分析的受访者观察到，商业分析与数据分析岗位的应届校招和初级社招在变少，与此同时招到一个合格商分反而更难，关键要求从会不会取数移到能不能定义数据口径，例如一条订单走到哪一步才算有效订单、什么才算成交GMV。<em>来源：凤凰网科技刊发豹变原创报道，二〇二六年十二月二十二日。</em></li>
+        <li><strong>美团把评测体系写进商分岗位</strong>：据美团招聘二〇二六年十二月二十一日更新的《商业分析专家-AI Building方向社招-正式》岗位文本，职责包括拆解工作流程与业务判断逻辑、设计并搭建Agent与分析工作流、把商分经验沉淀为知识库与Skill、建立围绕数据准确性与归因完整性及结论可用性的商分Agent评测体系，基本要求写明能判断AI产出质量、识别幻觉与口径风险。<em>来源：美团招聘，二〇二六年十二月二十一日。</em></li>
+        <li><strong>阿里把只出产品需求文档排除在合格线之外</strong>：据阿里钉钉招聘二〇二六年十二月十七日更新的《企业AI事业部-AI产品经理-创新产品》岗位文本，职责写明能自己动手搭原型验证想法、不是只出产品需求文档，要定义Agent的SPEC与Evals并搭对应评估体系，任职要求还包含Agent上下文工程实战经验与月AI消费在二百美元以上。<em>来源：阿里钉钉招聘，二〇二六年十二月十七日。</em></li>
+        <li><strong>模型能力跑得快，组织验证慢一拍</strong>：据21世纪经济报道二〇二六年十二月二十二日报道，中国信息通信研究院人工智能研究所所长魏凯在二〇二七中国信通院深度观察报告会上用快与慢概括本年节奏，快的一面基础大模型能力综合提升超过百分之三十，慢的一面应用落地、组织变革、核心环节和结果验证都在节奏上慢一拍，个人提效很快、组织增效却慢得多。<em>来源：21世纪经济报道，二〇二六年十二月二十二日。</em></li>
+      </ul>
+    </div>
+
+    <div class="geo-quote">
+      <blockquote>如果你对一个结果负责的话，工作从来没变轻松。</blockquote>
+      <p class="geo-quote__cite">据凤凰网科技二〇二六年十二月二十二日刊发的豹变原创报道引述从事商业分析的受访者李敏（化名）的表述</p>
+    </div>
+
+<h2>先把十二月的变化钉在工位上</h2>
+<p>据凤凰网科技二〇二六年十二月二十二日刊发的豹变原创报道，十二月八日字节跳动CEO梁汝波发内部信提出加强产品技术职能化并兼任大模型团队Seed Model负责人，新设由支颖统筹的产品战略部门；一天之后，阿里在ATH事业群下新设企业AI事业部，把钉钉、千问办公、Qoder与瓴羊四条B端线并到陈宇森麾下。同篇报道还记录，十二月十一日字节发布AI办公资源使用计划，技术、质量保障、AI数据运营、数据科学、企业解决方案五个序列每人每月限额一千五百美元，其他序列每人每月五百美元，超出部分按梯度由员工承担一定比例费用。虎嗅与三十六氪同日刊发的同源稿件与上述日期、人名、额度逐项一致。</p>
+<p>本站此前在<a class="article-inline-link" href="/articles/bytedance-functional-org-ai-reuse-2026.html">字节把三条线收成职能制：AI转型拼的是能力复用</a>和<a class="article-inline-link" href="/articles/bigtech-ai-unit-of-account-2026.html">12月大厂AI改核算单位：个人提效换不来组织结果</a>里分别写过这两次调整的能力复用与算账方式。本篇不再重复组织图与账本，转而追一个问题：架构邮件发完之后，工位上用来判断一个人合不合格的标准，有没有跟着改。</p>
+<p>据凤凰网科技刊发的豹变原创报道，一线受访者给出的答案相当具体。有运营表示，以前业务运营不会写产品需求文档，不能直接和研发对话，有了AI之后可以自己写、直接沟通；产品经理小宇（化名）说，过去哪怕一个小问题也要跨部门找接口人反复拉齐，现在无效的沟通变少了。变化最大的是取数：过去业务方不懂结构化查询语句、摸不清底层表结构，只能向数据分析或数据开发团队提工单排队；现在简单取数用AI工具就能跑完，受访者把「自己用AI搞定的时间成本比找接口人沟通还快」称为变相内闭环。</p>
+<p>内闭环没有让工作变轻。据同篇报道，从事商业分析的李敏（化名）说，省下来的跑数和文字排版时间全填进了AI替代不了的地方，她现在要盯更多业务线，得了解每条业务的真实运转流程，才能解释数据为什么涨、业务到底干了什么，还要亲自审核AI吐出来的每一组结果。李敏还把这个变化推到中层：过去负责人主要定方向做指导，数据提取和文档整理交给初级员工，以后中层本人必须懂实操、会处理文档和取数，才能判断AI干得对不对、替最终观点兜底。</p>
+<p>招聘端已经在同步收紧。据同一篇报道，李敏观察到商业分析与数据分析岗位中，应届校招生和初级社招岗位在变少，招一个合格商分反而更难；现在招人除了会取数、懂业务，最关键的是能定义数据口径，比如一条订单走到哪一步才算有效订单、什么才算成交GMV，这类能力靠长期业务沉淀，刚出校门很难立刻掌握。据同篇报道，技术侧的轨迹方向一致：阿里在成立ATH前后，千问大模型技术负责人林俊旸、后训练负责人郁博文等相继离开，周靖人于六月卸任大模型事业部一线实权转任集团首席科学家；字节原Seed部门负责人吴永辉在梁汝波接管一号位后转为与项亮、朱文佳、时光等人平行向CEO汇报，更早一轮中杨红霞已于二〇二四年离职回归学界。报道把这两条并置为CEO亲自带AI部门与纯学术背景科学家在一线管理序列退潮。</p>
+
+<h2>三份真实招聘文本把合格线写成了条款</h2>
+<p>受访者观察容易被当成个案，公开岗位文本提供了可核对的硬证据。按更新时间先后看三份大厂招聘页，能读出同一条能力分界线。</p>
+<p>据阿里钉钉招聘二〇二六年十二月十七日更新的《企业AI事业部-AI产品经理-创新产品》岗位文本，这份工作要求五年以上产品经验、其中两年以上AI产品落地经验、主导过至少一款AI产品从零到一；职责里第一条就写着定方向、定节奏、定优先级，能自己动手搭原型、验证想法，不是只出产品需求文档。往下是更具体的条款：定义Agent的SPEC与Evals，写清任务边界、行为规格、工具与上下文的使用方式，并搭对应评估体系；设计并落地Agent上下文工程，在真实场景里平衡效果与成本；任职要求还列出月AI消费在二百美元以上且重度使用海外AI工具。把产品交付压缩成「会写文档」的那条旧合格线，在这份文本里被明确划掉，替换成定义规格、搭评测、自己验证。</p>
+<p>据美团招聘二〇二六年十二月二十一日更新的《商业分析专家-AI Building方向社招-正式》岗位文本，岗位归属核心本地商业到餐事业部，职责是围绕目标规划、策略执行、分析复盘的经营决策链路建设商分AI能力，具体动作包括深入商分各团队拆解工作流程与业务判断逻辑，设计并搭建Agent与分析工作流，把商分经验沉淀为知识库与Skill并推动规模化应用，以及建立围绕数据准确性、归因完整性、结论可用性的商分Agent评测体系。基本要求写得很直白：三年以上商业分析经验，懂经营指标体系、目标测算与归因分析方法，能判断AI产出质量、识别幻觉与口径风险。这份文本把「业务判断逻辑」从人脑子里的隐性经验，变成了必须被拆解、被封装、被评测的显性对象。</p>
+<p>据腾讯招聘二〇二六年十二月十八日更新的《企业微信-商业分析-AI/SaaS方向》岗位文本，要求三年以上互联网、SaaS或AI领域商业化相关经验，负责SaaS和AI的商业模式设计与优化、市场研究与竞品定价追踪，加分项包括定价模型搭建与B端客户决策逻辑。它和前两份文本指向不同业务场景，但共同点是：没有一份把「会用AI工具」当成核心区分度，三份都把经营口径、判断质量与商业结果放在前台。</p>
+<p>把三份文本和豹变的一线采访放在一起，合格线的移动方向就清楚了。执行动作被交给AI之后，被抬高的是四类能力：定义口径、设计评测、审核产出、替结论兜底。这也解释了为什么初级商分缩水与合格商分难招会同时出现，被压缩的是按既有口径跑数与排版的那一截，被抬高的是决定什么口径算数、判断AI结果能不能用的那一截。据21世纪经济报道二〇二六年十二月二十二日报道，中国信息通信研究院人工智能研究所所长魏凯在同一场报告会上也提出，要推动智能原生，得让技术工程、组织分工、知识与数据共同进入运行机制，把企业工作重心从部署一个模型转向重构一段业务流程；这是宏观研判，与一线访谈和招聘文本互为参照，但不互为统计证明。</p>
+
+<h2>可证伪假设：新合格线要能在三处被找到</h2>
+<p>把观察写成一条能推翻的假设：若岗位能力合格线是这一轮大厂AI转型的真实落点，那么组织调整之后，应同时出现三类可观察证据。第一，公开岗位文本或内部岗位说明书出现口径定义、智能体规格与评估、AI产出审核等可判定条款；第二，绩效评价与晋升标准里出现对判断质量和兜底责任的要求，而不只是统计工具用量；第三，招聘与培养入口同步收紧纯执行型初级岗位，同时提高对业务沉淀的要求。</p>
+<p>拿已披露材料逐条对照。第一类已有三份岗位文本落在纸面；第三类有豹变记录的商分校招与初级社招减少、招聘更看重定义口径，但这是受访者对招聘风向的观察，不是任何一家公司公布的招聘统计；第二类目前没有公开制度文本，本文把它留在待验位置。若后续半年内，三家公司的调整只体现为部门名与汇报线变化，岗位说明书继续沿用旧描述，校招仍按原规模招执行型初级岗，评价表只多出一行AI使用量，那么改的就只是组织图，本篇判断应被推翻。</p>
+<p>本站此前在<a class="article-inline-link" href="/articles/ai-reorg-headcount-layer-2026.html">大厂AI重组改到编制层：岗位不再等于人</a>里写过编制与岗位的拆分，也在<a class="article-inline-link" href="/articles/bigtech-promotion-ladder-gap-2026.html">大厂拆中层补不出台阶：AI转型看晋升缺口</a>里写过中层台阶的变化。本篇补的是两者之间的连接：编制与台阶要重新定价，先得说清一个岗位里哪一段动作归AI、哪一段判断归人，合格线划在哪里，晋升与招聘才有共同标尺。</p>
+
+<h2>三组对撞项，不替任何一方裁决</h2>
+<p>第一组是学术资历退潮与技术判断权上移。据凤凰网科技刊发的豹变原创报道，阿里与字节都出现纯学术背景的科学家退出一线管理序列、CEO直接带大模型部门的轨迹，同一篇报道也记录了受访产品经理小宇对人才供给的反向判断：现在抢AI博士是因为行业正处在搭底层基建阶段，四五年后行业若进入应用时代，需求减少时反而会涌现一大批博士。两组材料说明，一线技术负责人的任职场景在变，并不等于技术判断权被削弱；把「科学家退场」读成「不重视技术」，和把它读成「技术一律由CEO兼管」，都越过了材料边界。</p>
+<p>第二组是初级岗缩水与合格人才供给变窄。据同篇报道，商业分析与数据分析的校招和初级社招变少，但合格商分更难招，关键能力是能定义有效订单与成交GMV这类口径。这里有一条尚未解开的张力：据美团招聘二〇二六年十二月二十一日的岗位文本，商分AI能力建设要求把工作流程与业务判断逻辑拆出来、沉淀为知识库与Skill，而这种判断逻辑恰恰靠长期做基础分析积累；如果初级执行岗位被内闭环压缩，沉淀判断样本的人从哪里来，公开材料没有回答。岗位被AI提效与新人培养入口被收窄，是同一件事的两面，还是可以分开设计，本篇不代为裁决。</p>
+<p>第三组是AI消费被写成能力门槛，与被当成成本闸门。据阿里钉钉招聘二〇二六年十二月十七日的岗位文本，月AI消费在二百美元以上是该岗位的任职要求之一；据凤凰网科技刊发的豹变原创报道，字节十二月十一日的AI办公资源使用计划给五个序列设每人每月一千五百美元额度、其他序列五百美元，超出按梯度自担。同一个变量，一份文本用它筛能力，另一份制度用它控成本，两者并不必然矛盾，但公开材料没有说明当筛选门槛遇上额度上限时怎么折算，也不说明不同序列的额度差异如何影响岗位评价。把这两组口径并列保留，比替公司编一套内部折算规则更诚实。</p>
+<p>本站此前在<a class="article-inline-link" href="/articles/goldman-ai-hiring-funnel-2026.html">高盛把AI提效算进招聘：转型先收窄入口</a>里写过入口端如何把提效写进编制决策，也在<a class="article-inline-link" href="/articles/bigtech-ai-middle-layer-execution-gap-2026.html">AI决策权上收执行断层：转型看中间层考核</a>里写过中间层考核口径的问题。本篇给这两处补上岗位文本这一层：入口收窄和中间层角色变化，最终都要落在岗位说明书里那几行可判定的能力条款上，否则收的是入口，换的是考核表，工位上的合格线仍旧是旧的。</p>
+
+<h2>给HR的三张表</h2>
+<p>第一张是岗位能力分界表。把每个岗位的工作拆成执行动作、口径定义、结果审核、责任兜底四栏，逐项写清由人完成、由AI辅助完成、还是由AI执行但由人审核。据美团招聘二〇二六年十二月二十一日的岗位文本，能判断AI产出质量、识别幻觉与口径风险已是硬性要求；据阿里钉钉招聘二〇二六年十二月十七日的岗位文本，定义Agent的SPEC与Evals并搭评估体系是核心职责；据凤凰网科技刊发的豹变原创报道，中层必须自己懂实操才能判断AI干得对不对并替最终观点兜底。四栏一摆，岗位说明书里过去默认由新人承担、现在交给AI的那一段才有了明确归属。</p>
+<p>第二张是口径定义责任表。一条指标谁定义、口径变更谁批准、AI跑出的结果谁复核、出错之后谁对外解释，四件事写在同一行里。据凤凰网科技刊发的豹变原创报道，商分招聘最关键的变化是要求能定义数据口径，比如一条订单走到哪一步才算有效订单、什么才算成交GMV；据美团招聘十二月二十一日的岗位文本，归因完整性与结论可用性已经被列为评测维度。口径没有归属，AI跑得越快，同一张报表在不同部门对不上的概率越高，复核成本会反过来吃掉内闭环省下的时间。</p>
+<p>第三张是初级岗位培养路径表。若简单取数与文档整理被内闭环，明确新人从哪里拿到判断样本：保留多大比例的基础工单由人完整跑一遍、复核记录怎么变成可学的案例、评测集由谁维护。据凤凰网科技刊发的豹变原创报道，商分校招与初级社招变少与合格商分更难招同时出现；据美团招聘十二月二十一日的岗位文本，把商分经验沉淀为知识库与Skill是明确职责。沉淀的前提是有人持续产出并校验原始经验，把培养路径整段省掉，三年之后所谓合格商分的供给只会更窄。三张表的顺序不能倒：先分界，再定口径责任，最后补判断样本来源。顺序反了，最容易发生的动作是给全员发一份AI工具清单，岗位说明书一个字没改，评价表上多出一行用量统计。</p>
+
+<h2>不替报道补写的四件事</h2>
+<p>第一，豹变报道中的一线受访者小宇与李敏均为化名，取数内闭环、初级商分缩水与中层职责变化属于访谈观察，不是任何一家公司的全量岗位统计，本文不把它换算成比例或覆盖率。第二，科学家退出一线管理序列是媒体对多起人事轨迹的梳理，三家公司并未发布统一的学术背景任职限制文件，周靖人转任首席科学家、吴永辉改为平行汇报、杨红霞回归学界各自有不同语境，本文不合并成一条公司政策。第三，三份招聘文本是公开上架的任职要求，能证明企业怎么写岗位标准，不能证明实际面试、定级与晋升已经完全按此执行；阿里岗位文本中月AI消费在二百美元以上的要求属于该特定岗位，不外推为全公司门槛。第四，字节十二月十一日的AI额度计划与阿里岗位文本里的AI消费要求，分属成本控制与能力筛选两种用途，公开材料没有披露两者在同一家公司内部如何调和，本文把它留在待验假设里，不替任何一方补写规则。</p>
+<p>能收成一句的是：从十二月八日与九日的组织调整，到十二月十七日至二十一日三份岗位文本，再到十二月二十二日写到的一线工位，这一轮变化已经穿过组织图，落到什么算合格这件事上。据凤凰网科技刊发的豹变原创报道，被抬高的是口径定义与结果兜底；据三份招聘文本，能力标准已经从会不会写文档、会不会取数，移到能不能拆出判断逻辑、定义规格与评估体系。HR能迁移的不是把科学家换成产品经理，而是把岗位说明书里那些过去默认由新人承担、现在由AI代劳的动作重新分栏，写清谁定义口径、谁审核结果、谁替结论兜底，以及新人从哪里拿到判断样本。组织图改完而合格线不改，新架构接的还是旧岗位。</p>
+
+<section class="verified-sources">
+  <h2 class="verified-sources__title">参考信源</h2>
+      <ul class="verified-sources__list">
+        <li class="verified-sources__item">【一线岗位重划、科学家退场与招聘风向：凤凰网科技二〇二六年十二月二十二日刊发豹变原创报道《CEO亲自带队、科学家退场：互联大厂的AI「组织战」》，作者周可、编辑王珊，含十二月八日字节内部信与十二月九日阿里企业AI事业部、十二月十一日字节AI额度、运营写产品需求文档与取数变相内闭环、受访者李敏与小宇关于商分口径与中层实操及教育滞后的观察、林俊旸郁博文周靖人吴永辉杨红霞人事轨迹；三十六氪与虎嗅同日刊发同源稿件交叉核对日期】：<a href="https://tech.ifeng.com/c/8z4Hb2JmHf9" rel="nofollow">凤凰网科技刊发豹变原创报道，二〇二六年十二月二十二日</a>。</li>
+        <li class="verified-sources__item">【商分AI能力建设与评测体系怎么写进任职要求：美团招聘二〇二六年十二月二十一日更新《商业分析专家-AI Building方向社招-正式》，含拆解工作流程与业务判断逻辑、搭建Agent与分析工作流、经验沉淀为知识库与Skill、围绕数据准确性与归因完整性及结论可用性的评测体系、识别幻觉与口径风险】：<a href="https://zhaopin.meituan.com/web/position/detail?jobUnionId=4974142316" rel="nofollow">美团招聘，二〇二六年十二月二十一日</a>。</li>
+        <li class="verified-sources__item">【智能体规格与评估及动手验证要求：阿里钉钉招聘二〇二六年十二月十七日更新《企业AI事业部-AI产品经理-创新产品》，含不是只出产品需求文档、定义Agent的SPEC与Evals并搭评估体系、Agent上下文工程实战、月AI消费在二百美元以上】：<a href="https://talent.dingtalk.com/off-campus/position-detail?positionId=100059000009" rel="nofollow">阿里钉钉招聘，二〇二六年十二月十七日</a>。</li>
+        <li class="verified-sources__item">【商业化能力与定价口径要求：腾讯招聘二〇二六年十二月十八日更新《企业微信-商业分析-AI/SaaS方向（广州/深圳）》，含SaaS与AI商业模式设计优化、市场研究与竞品定价追踪、定价模型搭建与B端客户决策逻辑】：<a href="https://careers.tencent.com/jobdesc.html?postId=2046110875739389952" rel="nofollow">腾讯招聘，二〇二六年十二月十八日</a>。</li>
+        <li class="verified-sources__item">【模型能力与组织验证的快慢落差：21世纪经济报道记者冉黎黎二〇二六年十二月二十二日《中国信通院研判：不只降本增效，AI正重塑制造与互联网》，含中国信息通信研究院人工智能研究所所长魏凯关于基础大模型能力综合提升超过百分之三十与组织变革结果验证慢一拍的表述、推动智能原生需让技术工程组织分工知识与数据共同进入运行机制、从部署一个模型转向重构一段业务流程】：<a href="https://news.qq.com/rain/a/20261222A0EL0300" rel="nofollow">21世纪经济报道，二〇二六年十二月二十二日（腾讯新闻转载）</a>。</li>
+      </ul>
+    </section>
+
+<!--RELATED_READING_START-->
+<section class="related-reading" aria-label="延伸阅读">
+  <h2 class="related-reading__title">延伸阅读</h2>
+  <ul class="related-reading__list">
+    <li class="related-reading__item"><a class="related-reading__link" href="/articles/ai-reorg-headcount-layer-2026.html" data-target-type="article">大厂AI重组改到编制层：岗位不再等于人</a><span class="related-reading__note">编制层 · 岗位与人的拆分</span></li>
+    <li class="related-reading__item"><a class="related-reading__link" href="/articles/bigtech-promotion-ladder-gap-2026.html" data-target-type="article">大厂拆中层补不出台阶：AI转型看晋升缺口</a><span class="related-reading__note">晋升台阶 · 中层角色重估</span></li>
+    <li class="related-reading__item"><a class="related-reading__link" href="/articles/goldman-ai-hiring-funnel-2026.html" data-target-type="article">高盛把AI提效算进招聘：转型先收窄入口</a><span class="related-reading__note">招聘入口 · 提效如何进入编制</span></li>
+    <li class="related-reading__item"><a class="related-reading__link" href="/articles/bigtech-ai-middle-layer-execution-gap-2026.html" data-target-type="article">AI决策权上收执行断层：转型看中间层考核</a><span class="related-reading__note">中间层考核 · 角色变化后的口径</span></li>
+  </ul>
+</section>
+<!--RELATED_READING_END-->
+
+<!--NEXT_PATH_START-->
+<section class="next-path" aria-label="读完这篇之后的路径">
+  <h2 class="next-path__title">读完这篇，下一步</h2>
+  <ol class="next-path__list">
+    <li class="next-path__item"><a class="next-path__link" href="/articles/bigtech-ai-unit-of-account-2026.html" data-track="next_path_click" data-target-type="article">12月大厂AI改核算单位：个人提效换不来组织结果</a><span class="next-path__note">核算单位 · 同一轮调整的算账侧</span></li>
+    <li class="next-path__item"><a class="next-path__link" href="/articles/bytedance-functional-org-ai-reuse-2026.html" data-track="next_path_click" data-target-type="article">字节把三条线收成职能制：AI转型拼的是能力复用</a><span class="next-path__note">能力复用 · 十二月八日组织动作</span></li>
+    <li class="next-path__item"><a class="next-path__link" href="/articles/ai-colleague-identity-onboarding-2026.html" data-track="next_path_click" data-target-type="article">字节给AI同事办入职：AI转型看身份不看数量</a><span class="next-path__note">身份账本 · AI进入组织后的归属</span></li>
+    <li class="next-path__item"><a class="next-path__link" href="/ask/" data-track="next_path_click" data-target-type="copilot">基于 AIHR 全部文章的 AI 问答</a><span class="next-path__note">站内 AI 问答 · 基于本站文章作答并附来源</span></li>
+  </ol>
+</section>
+<!--NEXT_PATH_END-->
+<div class="insight-box">📚 本文收录于 <a href="/hub/big-tech-cases-hub.html" style="color: var(--accent);font-weight:600;">大厂 AI 组织变革案例全景：谁在重装组织，怎么重装</a>（专题枢纽 · 同主题深度长文聚合）</div>
+
+<div class="article-footer-qr">
+  <img src="/assets/images/qrcode-wechat.webp" alt="AIHR数智引擎公众号二维码" width="128" height="128" loading="lazy">
+  <div class="afq-body">
+    <div class="afq-eyebrow">AIHR 数智引擎 · 公众号</div>
+    <div class="afq-line">AI 时代组织变革与 HR 转型的深度分析</div>
+    <div class="afq-note">每周更新 · 与站点文章同源</div>
+  </div>
+</div>
+</article>
+</main>
+<footer class="site-footer"><div class="footer-inner"><div class="footer-brand"><a href="/index.html" class="site-logo"><img src="/assets/images/logo.png" class="logo-icon" alt="AIHR数智引擎" width="28" height="28"> AIHR<span class="logo-dot">数智引擎</span></a><p>AI 时代组织变革实验室。聚焦 AI 驱动组织变革、大厂组织架构调整、AI 人才战略与智能组织设计。</p></div><div class="footer-links"><div class="footer-col"><h4>内容</h4><a href="/articles/index.html">全部文章</a><a href="/hub/index.html">专题枢纽</a><a href="/resources/index.html">资源库</a><a href="/glossary/index.html">术语词典</a></div><div class="footer-col"><h4>测评与策展</h4><a href="/tools/index.html">在线测评</a><a href="/assessments/index.html">测评方法论</a><a href="/brief/index.html">策展</a></div><div class="footer-col"><h4>关于</h4><a href="/about.html">关于我们</a></div></div></div><div class="footer-bottom">&copy; 2026 AIHR数智引擎. 内容基于公开信息与原创分析，转载请注明来源。</div></footer>
+
+<script src="/assets/js/content-protect.js" defer></script>
+</body>
+</html>
