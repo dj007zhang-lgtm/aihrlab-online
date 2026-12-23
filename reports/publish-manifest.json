@@ -7119,5 +7119,29 @@
     ],
     "sitemap_urls_before": 405,
     "sitemap_urls_after": 405
+  },
+  {
+    "date": "2026-12-24 06:15",
+    "commit": "753b7f2249c0cb2a0430e239e57841e6180ea6b1",
+    "message": "feat: 发布联想让岗位转向任务单元：AI转型改的是角色配置",
+    "files_count": 14,
+    "files": [
+      "articles/index.html",
+      "articles/lenovo-ai-native-task-unit-2026.html",
+      "assets/images/banners/lenovo-ai-native-task-unit-2026.webp",
+      "assets/js/article-index.json",
+      "assets/js/tags.json",
+      "categories/bigtech.html",
+      "llms-full.txt",
+      "sitemap.xml",
+      "tags/agent.html",
+      "tags/ai-native.html",
+      "tags/ai-transformation.html",
+      "tags/bigtech.html",
+      "tags/index.html",
+      "tags/org-change.html"
+    ],
+    "sitemap_urls_before": 406,
+    "sitemap_urls_after": 406
   }
 ]
