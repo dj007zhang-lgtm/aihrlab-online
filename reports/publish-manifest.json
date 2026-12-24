@@ -7143,5 +7143,29 @@
     ],
     "sitemap_urls_before": 406,
     "sitemap_urls_after": 406
+  },
+  {
+    "date": "2026-12-25 06:10",
+    "commit": "b0901ef3351a69b1b95b40ca645907a55a93f140",
+    "message": "feat: 腾讯优图并入产品部门，AI研究改按交付链归位",
+    "files_count": 14,
+    "files": [
+      "articles/index.html",
+      "articles/tencent-youtu-product-chain-2026.html",
+      "assets/images/banners/tencent-youtu-product-chain-2026.webp",
+      "assets/js/article-index.json",
+      "assets/js/tags.json",
+      "categories/bigtech.html",
+      "llms-full.txt",
+      "sitemap.xml",
+      "tags/ai-transformation.html",
+      "tags/bigtech.html",
+      "tags/index.html",
+      "tags/org-change.html",
+      "tags/performance.html",
+      "tags/x.html"
+    ],
+    "sitemap_urls_before": 407,
+    "sitemap_urls_after": 407
   }
 ]
