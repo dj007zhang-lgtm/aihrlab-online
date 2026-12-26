@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<script>(function(){try{var t=localStorage.getItem('aihr_theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
+
+<link rel="preconnect" href="https://hm.baidu.com">
+<meta name="msvalidate.01" content="EFE6B970983C4C6F951613B6E14571A0">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/images/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/images/favicon-48x48.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12月大厂AI额度对照：配额分档划出三个成本池</title>
+<meta name="description" content="据新浪科技二〇二六年十二月十一日报道，字节公布员工Token管理方案，技术与质量保障等五个序列每人每月一千五百美元，其他序列每人每月五百美元，新增团队额度，团队项目与数字员工不再占用个人额度，超额按倍数由公司与个人分档承担。据第一财经旗下Yicai Global二〇二六年十二月七日报道，腾讯十二月四日致员工信暂停Token额度试点并致歉，十二月七日起取消外部模型额度比例限制，二〇二七年一月起由各部门在总预算内分配额度。据新京报二〇二六年十二月二十四日报道，阿里十二月九日在ATH事业群下成立企业AI事业部，百度文心智能体平台将于十二月三十一日停止运营。判断是，配额分档划出三个成本池，AI资源分配从按人头发福利转向按用途分池配给。">
+<meta name="keywords" content="AI转型,AI额度,Token配额,资源配给,成本归属,大厂实践,组织变革,字节跳动,腾讯">
+<meta name="answer-what" content="据新浪科技二〇二六年十二月十一日报道，字节公布员工Token管理方案，技术与质量保障、AI数据运营、数据科学、企业解决方案五个序列每人每月基础额度一千五百美元，其他序列每人每月五百美元；新增团队额度，团队项目与数字员工不再占用个人额度；当月基础额度用完后，一至一点五倍部分公司承担百分之九十五、个人承担百分之五，一点五至五倍部分公司承担百分之九十、个人承担百分之十，五倍以上部分由个人承担百分之一百。据IT之家同日援引内部通知，十二月十八日起统一提供Agent Plan模型资源包，涵盖自研与外部主流模型。据第一财经旗下Yicai Global二〇二六年十二月七日报道，腾讯十二月四日致员工信暂停Token额度试点并致歉，十二月七日起取消外部模型额度比例限制，仍鼓励优先使用混元。据新京报二〇二六年十二月二十四日报道，阿里十二月九日在ATH事业群下成立企业AI事业部，百度文心智能体平台将于十二月三十一日停止运营。">
+<meta name="answer-for" content="voice-search; generative-ai">
+<meta name="short-answer" content="十二月大厂AI额度变化的落点不在数字大小，在成本归属。字节把个人办公、团队项目与数字员工拆成不同池子，按岗位序列定基础额度并设超额自担红线；腾讯撤回按岗位限制模型类别的试点，把分配权交给部门在总预算内掌握；阿里与百度则从产品和入口侧收拢，把分散的AI消耗归到一条交付链上。HR要动的是AI资源分池与归属表、序列分档与超额条款表、模型类别与额度权限分离核对表。">
+<link rel="canonical" href="https://www.aihrlab.online/articles/bigtech-ai-quota-pooling-2026.html">
+
+<link rel="dns-prefetch" href="https://hm.baidu.com">
+<link rel="stylesheet" href="../assets/css/style.min.css">
+<link rel="stylesheet" href="../assets/css/article.css">
+<script src="/assets/js/qa-config.js" defer></script><script src="/assets/js/search.js" defer></script>
+<script src="/assets/js/main.js" defer></script>
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="12月大厂AI额度对照：配额分档划出三个成本池">
+<meta property="og:description" content="四家大厂十二月动作按日期对照，配额分档先划成本归属，再谈额度高低。">
+<meta property="og:url" content="https://www.aihrlab.online/articles/bigtech-ai-quota-pooling-2026.html">
+<meta property="og:image" content="https://www.aihrlab.online/assets/images/banners/bigtech-ai-quota-pooling-2026.webp">
+<meta property="og:site_name" content="AIHR数智引擎">
+<meta name="article:published_time" content="2026-12-26">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="12月大厂AI额度对照：配额分档划出三个成本池">
+<meta name="twitter:description" content="个人办公、团队项目、数字员工各进各的池子。">
+<meta name="twitter:image" content="https://www.aihrlab.online/assets/images/banners/bigtech-ai-quota-pooling-2026.webp">
+<script src="/assets/js/analytics-loader.js" defer></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "12月大厂AI额度对照：配额分档划出三个成本池",
+  "description": "据新浪科技二〇二六年十二月十一日报道，字节公布员工Token管理方案，技术与质量保障等五个序列每人每月一千五百美元，其他序列每人每月五百美元，新增团队额度，团队项目与数字员工不再占用个人额度，超额按倍数由公司与个人分档承担。据第一财经旗下Yicai Global二〇二六年十二月七日报道，腾讯十二月四日致员工信暂停Token额度试点并致歉，十二月七日起取消外部模型额度比例限制，二〇二七年一月起由各部门在总预算内分配额度。据新京报二〇二六年十二月二十四日报道，阿里十二月九日在ATH事业群下成立企业AI事业部，百度文心智能体平台将于十二月三十一日停止运营。判断是，配额分档划出三个成本池，AI资源分配从按人头发福利转向按用途分池配给。",
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://www.aihrlab.online/assets/images/banners/bigtech-ai-quota-pooling-2026.webp",
+    "width": 1216,
+    "height": 832
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "AIHR数智引擎",
+    "url": "https://www.aihrlab.online/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AIHR数智引擎",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.aihrlab.online/assets/images/banners/bigtech-ai-quota-pooling-2026.webp",
+      "width": 1216,
+      "height": 832
+    }
+  },
+  "datePublished": "2026-12-26T07:00:00+08:00",
+  "dateModified": "2026-12-26T07:00:00+08:00",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.aihrlab.online/articles/bigtech-ai-quota-pooling-2026.html"
+  },
+  "inLanguage": "zh-CN",
+  "articleSection": "大厂实践",
+  "keywords": [
+    "AI转型",
+    "AI额度",
+    "Token配额",
+    "资源配给",
+    "成本归属",
+    "大厂实践",
+    "组织变革",
+    "字节跳动",
+    "腾讯"
+  ],
+  "wordCount": "6500",
+  "timeRequired": "PT22M",
+  "citation": [
+    {
+      "@type": "Article",
+      "name": "新浪科技二〇二六年十二月十一日《字节公布最新员工Token管理方案 新增团队额度》，含五个序列每人每月一千五百美元与其他序列五百美元、新增团队额度且团队项目与数字员工不占个人额度、超额一至一点五倍个人担百分之五与一点五至五倍个人担百分之十及五倍以上个人全额承担。",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkctzrr6257222.shtml"
+    },
+    {
+      "@type": "Article",
+      "name": "IT之家二〇二六年十二月十一日《字节AI办公新政曝光：最高每月1500美元额度，支持各类内外部AI工具、超额个人需承担阶梯费用》，含十二月十八日起统一提供Agent Plan模型资源包、涵盖自研与外部主流模型、分档额度与超额个人承担比例。",
+      "url": "https://www.ithome.com/1/040/501.htm"
+    },
+    {
+      "@type": "Article",
+      "name": "读特新闻二〇二六年十二月《Token不再无限供应，字节跳动18号开始调整员工资源包，背后的意图更重要》，含美元额度为内部计价口径并非现金、个人基础额度与团队独立额度及阶梯式超额承担机制。",
+      "url": "https://dutenews.com/n/article/60149617"
+    },
+    {
+      "@type": "Article",
+      "name": "第一财经旗下Yicai Global二〇二六年十二月七日《Tencent Scraps AI Token Limits for Third-Party Models After Employee Backlash》，含腾讯十二月四日致员工信暂停Token额度试点、十二月七日起取消外部模型额度比例限制、就未尊重员工选择权致歉、仍鼓励优先使用混元。",
+      "url": "https://www.yicaiglobal.com/news/chinas-tencent-to-lift-employee-token-quota-on-external-ai-models-after-internal-backlash"
+    },
+    {
+      "@type": "Article",
+      "name": "The TechBag二〇二六年十二月七日关于腾讯暂停Token额度试点并取消外部模型限制的整理报道，含腾讯HR项目组十二月四日乐问全员信全文转述、二〇二七年一月起各部门在Token总预算内自主分配且不限制模型类别、方案由HR项目组主导、援引经济观察报六月报道。",
+      "url": "https://www.thetechbag.com/blog/tencent-drops-cap-staff-outside-ai-models"
+    },
+    {
+      "@type": "Article",
+      "name": "新京报贝壳财经二〇二六年十二月二十四日《阿里、腾讯、百度集体调整：AI应用入口正在被重新收编》（网易转载），含阿里千问办公整合与十二月九日企业AI事业部、百度文心智能体平台十二月三十一日停运并整合至百度一镜及平台规模、洪涛关于旧工作流无法导出的提醒。",
+      "url": "https://www.163.com/dy/article/LETVB9IA0512D3VJ.html"
+    },
+    {
+      "@type": "Article",
+      "name": "每日经济新闻二〇二六年十二月《字节、阿里、腾讯三把火，重排模型、算力与人才版图》（Zaker转载），含阿里企业AI事业部陈宇森统筹与丁宇及朋新宇汇报安排、李成东关于考核从GMV与DAU换成Token消耗与MaaS收入及算力利用率的受访判断。",
+      "url": "https://www.nbd.com.cn/rss/zaker/articles/4678013.html"
+    },
+    {
+      "@type": "Article",
+      "name": "钛媒体二〇二六年十二月三日《大厂“模型自由”终结：一场用组织换数据的静默交易》（网易转载），含阿里办公环境禁用Anthropic产品切换自研Qoder、字节限制外部AI访问内部L4级代码仓库与飞书文档，并标明腾讯百分之十属市场爆料口径。",
+      "url": "https://www.163.com/dy/article/LD8CVA4V05118O92.html"
+    },
+    {
+      "@type": "Article",
+      "name": "上海证券报中国证券网二〇二六年十二月九日《阿里巴巴，成立企业AI事业部》，含陈宇森整体统筹、丁宇与朋新宇汇报关系、丁宇负责千问办公与Qoder产研并在技术线上汇报给集团CTO吴泽明、朋新宇组建技术服务团队。",
+      "url": "https://m.cnstock.com/commonDetail/840314"
+    },
+    {
+      "@type": "Article",
+      "name": "凤凰网科技二〇二六年十二月十一日关于字节员工Token管理方案的报道（网易转载），含限制个人AI账号处理公司内部信息涉及L2与L3及L4级文档或代码、基础额度可支撑绝大多数员工个人使用。",
+      "url": "https://www.163.com/dy/article/LDSL3KC00556I485.html"
+    },
+    {
+      "@type": "Article",
+      "name": "界面新闻二〇二六年十二月二十五日《大厂集体关停Agent：AI智能体开始淘汰赛》（厚雪商业），含百度十二月十六日宣布文心智能体平台将于十二月三十一日停止运营并整合至百度一镜、腾讯元器与QClaw停运、字节扣子企业版停新售。",
+      "url": "https://www.jiemian.com/article/15486851.html"
+    },
+    {
+      "@type": "Article",
+      "name": "澎湃新闻二〇二六年十二月二十四日《CEO亲自带队、科学家退场：互联大厂的AI“组织战”》，含字节十二月八日全员信加强产品技术职能化与提升计算换智能效率、梁汝波兼任Seed Model负责人。",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34763117"
+    },
+    {
+      "@type": "Article",
+      "name": "澎湃新闻二〇二六年十二月二十五日《字节核心大模型团队Seed持续人才变阵：原“一号位”吴永辉将离职，返回硅谷》，含字节十二月八日组织调整细节与吴永辉离职消息。",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34780711"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "字节十二月公布的员工Token管理方案具体分了几档？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "据新浪科技二〇二六年十二月十一日报道，技术、质量保障、AI数据运营、数据科学、企业解决方案五个序列个人办公基础额度为每人每月一千五百美元，其他序列每人每月五百美元；新增团队额度，团队项目与数字员工不再占用个人额度。超额分三档：一至一点五倍含部分公司承担百分之九十五、个人百分之五，一点五至五倍含部分公司承担百分之九十、个人百分之十，五倍以上个人承担百分之一百。据IT之家同日报道，十二月十八日起统一提供Agent Plan模型资源包。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "腾讯撤回Token额度试点后，规则变成了什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "据第一财经旗下Yicai Global二〇二六年十二月七日报道，腾讯十二月四日发员工信暂停Token额度试点，十二月七日起取消外部模型额度比例限制，就未充分尊重员工选择权致歉，仍鼓励优先使用混元。据The TechBag二〇二六年十二月七日整理，十二月起各部门可在总预算内按业务和员工实际分配额度，二〇二七年一月正式执行，不再限制模型使用类别。百分之十与七百元等数字属市场爆料口径，腾讯未公开确认。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "阿里和百度在十二月做了什么与AI资源归属相关的动作？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "据新京报贝壳财经二〇二六年十二月二十四日报道，阿里十二月九日在ATH事业群下成立企业AI事业部，将千问办公、钉钉、Qoder、瓴羊及其企业级软件产品纳入，由陈宇森整体统筹；百度文心智能体平台将于十二月三十一日零时停止运营，相关能力整合至数字人平台百度一镜，文心大模型与文心App不在停服范围。两家均未公开员工个人Token分档数字。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "本篇说的三个成本池指什么，对HR意味着什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "三个成本池指个人办公、团队项目与数字员工三类消耗各自独立成账。判断不在额度数字高低，而在分档先划清成本归属。HR需要落三张表：AI资源分池与归属表、序列分档与超额承担条款表、模型类别与额度权限分离核对表，并把公开口径、内部通知转载与市场爆料分列登记。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "本篇判断的推翻条件是什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "若后续公开材料显示各家只是把同一笔人头额度换了名字，团队项目和数字员工仍计入个人额度、超额由公司全额兜底，部门既没有预算总盘也没有分配权，或模型类别限制重新与岗位身份强绑定且员工反馈通道消失，那么关于配额分档划出三个成本池的判断应被推翻。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首页",
+      "item": "https://www.aihrlab.online/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "大厂实践",
+      "item": "https://www.aihrlab.online/articles/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "12月大厂AI额度对照：配额分档划出三个成本池"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="container"><a href="/index.html" class="site-logo" aria-label="AIHR数智引擎首页"><img src="/assets/images/logo.png" class="logo-icon" alt="AIHR数智引擎" width="28" height="28"> AIHR<span class="logo-dot">数智引擎</span></a><button class="nav-toggle" aria-label="打开导航菜单">&#9776;</button><nav class="site-nav" aria-label="主导航"><a href="/index.html">首页</a><a href="/articles/index.html" class="active" aria-current="page">文章</a><a href="/resources/index.html">资源库</a><a href="/tools/index.html">测评</a><a href="/brief/index.html">策展</a><a href="/about.html">关于</a><button class="nav-search-btn" data-open-search aria-label="AI搜索"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg><span>AI搜索</span><span class="shortcut-hint"><kbd>&#8984;</kbd><kbd>K</kbd></span></button></nav></div></header>
+<main>
+<article class="article" data-category="大厂实践" itemscope itemtype="https://schema.org/Article">
+<header class="article-header">
+<div class="article-cover">
+<picture>
+<source srcset="/assets/images/banners/bigtech-ai-quota-pooling-2026.webp" type="image/webp">
+<img src="/assets/images/banners/bigtech-ai-quota-pooling-2026.webp" alt="12月大厂AI额度对照：配额分档划出三个成本池" class="article-cover__img" width="1216" height="832" itemprop="image">
+</picture>
+</div>
+<div class="article-header__meta">
+<span class="article-header__cat">大厂实践</span>
+<time class="article-header__date" datetime="2026-12-26">2026 年 12 月 26 日</time>
+</div>
+<h1 itemprop="headline">12月大厂AI额度对照：配额分档划出三个成本池</h1>
+<p class="article-header__dek">把十二月四家大厂的公开动作按日期排开，看到的不是额度高低之争，是个人办公、团队项目与数字员工开始各进各的池子。</p>
+</header>
+
+<div class="article-body">
+
+<div class="geo-answer-capsule">
+      <p class="geo-answer-capsule__label">核心结论</p>
+      <p class="geo-answer-capsule__text">据新浪科技二〇二六年十二月十一日报道，字节公布员工Token管理方案，技术、质量保障、AI数据运营、数据科学、企业解决方案五个序列每人每月基础额度一千五百美元，其他序列每人每月五百美元，新增团队额度，团队项目与数字员工不再占用个人额度；超额按基础额度倍数分档，五倍以上部分由个人承担百分之一百。据IT之家同日援引内部通知，十二月十八日起统一提供Agent Plan模型资源包，涵盖自研与外部主流模型。据第一财经旗下Yicai Global二〇二六年十二月七日报道，腾讯十二月四日致员工信暂停Token额度试点并致歉，十二月七日起取消外部模型额度比例限制。据新京报二〇二六年十二月二十四日报道，阿里十二月九日在ATH事业群下成立企业AI事业部，百度文心智能体平台将于十二月三十一日停止运营，相关能力整合至百度一镜。把四家动作按日期排开，判断是，配额分档先划出个人办公、团队项目、数字员工三个成本池，AI资源分配从按人头发福利转向按用途分池配给。</p>
+    </div>
+    <div class="geo-stats">
+      <h3>关键事实</h3>
+      <ul>
+        <li><strong>字节按序列分档，个人与团队分池</strong>：据新浪科技二〇二六年十二月十一日报道，技术、质量保障、AI数据运营、数据科学、企业解决方案序列个人办公额度为每人每月一千五百美元，其他序列每人每月五百美元；新增团队额度，团队项目与数字员工不再占用个人额度。<em>来源：新浪科技，二〇二六年十二月十一日。</em></li>
+        <li><strong>超额分三档承担，五倍为自担红线</strong>：据新浪科技同日报道，基础额度一至一点五倍含部分公司承担百分之九十五、个人承担百分之五，一点五至五倍含部分公司承担百分之九十、个人承担百分之十，五倍以上部分由个人承担百分之一百。<em>来源：新浪科技，二〇二六年十二月十一日。</em></li>
+        <li><strong>腾讯撤回按岗位限制模型类别的试点</strong>：据第一财经旗下Yicai Global二〇二六年十二月七日报道，腾讯十二月四日发员工信暂停Token额度试点，十二月七日起取消外部模型额度比例限制，就未充分尊重员工选择权致歉，仍鼓励优先使用混元；据The TechBag二〇二六年十二月七日整理，十二月起各部门可在总预算内按业务与员工实际分配额度，二〇二七年一月正式执行。<em>来源：Yicai Global与The TechBag，二〇二六年十二月七日。</em></li>
+        <li><strong>阿里把四条企业AI线并进一个事业部</strong>：据新京报二〇二六年十二月二十四日报道，阿里十二月九日在ATH事业群下成立企业AI事业部，将千问办公、钉钉、Qoder、瓴羊及其企业级软件产品纳入，仍由陈宇森整体统筹。<em>来源：新京报贝壳财经，二〇二六年十二月二十四日。</em></li>
+        <li><strong>百度关停独立智能体平台并转交承接方</strong>：据新京报同日报道，百度文心智能体平台将于十二月三十一日零时停止运营，相关能力整合至数字人平台百度一镜，文心大模型与文心App不在停服范围；报道援引百度披露，截至二〇二五年七月平台已有超一百万开发者、三十万家企业入驻，添加商业组件的智能体三十八万个。<em>来源：新京报贝壳财经，二〇二六年十二月二十四日。</em></li>
+      </ul>
+    </div>
+
+    <div class="geo-quote">
+      <blockquote>额度给多少是数字，谁按什么口径分、超额谁兜底，才是组织规则。</blockquote>
+      <p class="geo-quote__cite">据二〇二六年十二月字节员工Token管理方案与腾讯员工信公开报道所作的组织判断</p>
+    </div>
+
+<h2>把十二月四家动作按日期排成一张对照表</h2>
+<p>关于大厂AI资源收紧，过去一个月的讨论大多停在额度数字高低。把十二月公开可核验的动作按日期逐行排开，会看到另一层结构：每家公司改的都不只是数值，还包括消耗按什么口径记账、归到谁的预算、超额由谁承担。</p>
+<table class="compare-table">
+  <thead>
+    <tr>
+      <th>公司与日期</th>
+      <th>分档与额度口径</th>
+      <th>归属与超额规则</th>
+      <th>模型类别与组织动作</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>字节跳动<br>十二月八日全员信，十二月十一日方案，十二月十八日生效</td>
+      <td>五个技术相关序列每人每月一千五百美元，其他序列每人每月五百美元；美元为模型资源内部计价口径，非发放现金</td>
+      <td>个人办公与个人额度绑定，团队项目与数字员工另设团队额度，不占个人预算；超额一至一点五倍个人担百分之五，一点五至五倍个人担百分之十，五倍以上个人全额承担</td>
+      <td>Agent Plan涵盖自研与外部主流模型；十二月八日梁汝波兼任Seed Model负责人，职能化收口与提升计算换智能效率并行</td>
+    </tr>
+    <tr>
+      <td>腾讯<br>十二月四日员工信，十二月七日起生效，二〇二七年一月正式分配</td>
+      <td>保留Token预算管理，不公开统一分档数字；二〇二七年一月起各部门在总预算内按业务与员工实际分配</td>
+      <td>分配权由统一试点改回部门预算内自主安排；经济观察报此前报道曾把额度收拢到部门由管理者调配，并反对按Token用量排名</td>
+      <td>十二月七日起取消外部模型额度比例限制，按岗位限制模型类别被撤回，仍鼓励优先使用混元；致歉信称方案由HR项目组主导</td>
+    </tr>
+    <tr>
+      <td>阿里<br>七月产品整合，十二月九日事业部成立</td>
+      <td>未公开员工个人Token分档数字；公开动作集中在企业AI产品与团队归并</td>
+      <td>千问办公、钉钉、Qoder、瓴羊并入ATH下企业AI事业部，由陈宇森整体统筹，丁宇与朋新宇向其汇报；丁宇负责千问办公与Qoder产研、技术线同时向集团CTO吴泽明汇报，朋新宇组建技术服务团队</td>
+      <td>钛媒体十二月三日报道称阿里因安全风险提示要求办公环境禁用Anthropic产品、切换自研Qoder；字节同期限制外部AI账号访问L4代码仓库与飞书文档</td>
+    </tr>
+    <tr>
+      <td>百度<br>十二月十六日公告，十二月三十一日停运</td>
+      <td>未公开员工个人Token分档数字；公开动作是独立智能体平台退出</td>
+      <td>文心智能体平台停止运营，已创建的智能体、插件、工作流与知识库不可用，能力整合至数字人平台百度一镜；文心大模型与文心App不在停服范围</td>
+      <td>据新京报报道，平台截至二〇二五年七月有超一百万开发者、三十万家企业入驻、三十八万个添加商业组件的智能体；中小商家旧工作流无法直接导出只能手动重建</td>
+    </tr>
+  </tbody>
+</table>
+<p class="table-note">口径说明：表中仅列公开报道可核验事项；腾讯百分之十与七百元人民币等数字属市场爆料口径、腾讯未公开确认，故未写入表格；阿里与百度没有公开员工个人分档数字，标注未公开而不作推算。</p>
+<p>这张表直接对应本篇的形态试验：用一份带时点锚点的对照盘点，检验十二月动作是否真的落在同一条机制上，而不是把四家公司压成一句大厂都在收紧。本站此前在<a class="article-inline-link" href="/articles/tencent-ai-quota-rollback-2026.html">腾讯撤回AI额度试点：转型管预算不管岗位身份</a>里写过预算权与岗位身份的脱钩，也在<a class="article-inline-link" href="/articles/bigtech-ai-unit-of-account-2026.html">12月大厂AI改核算单位：个人提效换不来组织结果</a>里写过个人提效与组织结果之间的计量差。本篇把这两条线并进一张对照表，往下追的是分池与归属：在额度数字之外，消耗被记到哪一本账上。</p>
+
+<h2>字节把一笔消耗拆成三个成本池</h2>
+<p>据新浪科技二〇二六年十二月十一日报道，字节公布的最新员工Token管理方案有两个层次。第一层是个人办公基础额度，按岗位序列分档：技术、质量保障、AI数据运营、数据科学、企业解决方案五个序列每人每月一千五百美元，其他序列每人每月五百美元。第二层是新增团队额度，团队项目与数字员工不再占用个人额度。据IT之家同日援引内部推送的AI办公政策消息通知，从十二月十八日起统一提供Agent Plan模型资源包，涵盖自研模型与外部主流模型，支持各类内外部AI工具；方案同时引导员工关注投入产出比、避免浪费。</p>
+<p>据读特新闻二〇二六年十二月报道，方案里的美元额度是模型资源的内部计价口径，并非发放给员工的现金，基础额度用于解决员工不敢用的问题；团队额度把团队项目与数字员工从个人预算中隔离出来，个人办公由个人额度承担，团队项目由项目预算承担，数字员工由对应的虚拟岗位或业务流程承担。读特新闻同时复述了超额分档规则，与新浪科技一致：超过基础额度但未达一点五倍的部分公司承担百分之九十五，一点五倍至五倍的部分公司承担百分之九十，五倍以上部分由个人承担百分之一百。</p>
+<p>这三行合起来，才是分档的真正含义。个人办公池按序列给一个可预期的上限，让日常使用不必每次申请；团队项目池把协作消耗从个人账上移走，避免一个员工替整个小组背用量；数字员工池把虚拟岗位的消耗单独成账，才有可能追问它产出了什么。据凤凰网科技二〇二六年十二月十一日报道，方案还公布了限制个人AI账号处理公司内部信息的规定，涉及L2、L3、L4级文档或代码；据钛媒体十二月三日报道，字节限制外部AI工具访问内部L4级代码仓库与飞书文档，员工个人购买的外部AI账号同样无法访问内部资源，Seed部分场景除外。额度分池与访问边界同时落地，说明被重新定义的不是福利，是生产资料怎么领、怎么用、怎么记账。</p>
+<p>把这组动作放回十二月的组织背景看，时间上并不孤立。据澎湃新闻二〇二六年十二月二十五日报道，十二月八日字节全员信宣布在保持业务线相对独立的同时推行产品与技术职能化，大模型部门由公司CEO直接负责，梁汝波兼任Seed Model部门负责人，吴永辉、项亮、时光、朱文佳等改为直接向梁汝波汇报；创造力服务平台负责人谭待改为向梁汝波汇报、虚线向张利东与周受资汇报。三天后落地的员工Token方案，是这轮职能化收口落到每个工位的那一层。据每日经济新闻与Zaker转载报道，梁汝波在全员信中说明，过去部分业务线偏事业部制运营是一种折中，信息平台各产品线不再独立闭环掌握产品战略、研发与算法的统筹权。分池规则与职能化收口指向同一件事：共用能力集中，消耗也要按共用与专用分开记。</p>
+
+<h2>腾讯把分档权从统一试点退回部门预算</h2>
+<p>与字节把分档写在岗位序列上不同，腾讯十二月走的是一条相反方向的修正。据第一财经旗下Yicai Global二〇二六年十二月七日报道，腾讯十二月四日向员工发信，暂停Token额度试点，自十二月七日起取消对外部模型的Token额度限制，并为未充分尊重员工选择权致歉；此前十一月底的规则要求非技术岗位外部模型额度降至总额度的百分之十，引发内部反对，调整后仍鼓励员工优先使用混元。</p>
+<p>据The TechBag二〇二六年十二月七日依据凤凰科技与IT之家转载全文整理的报道，腾讯HR项目组在乐问全员信中承认试点前期调研论证不充分、按岗位限制模型类别不符合业务导向，并澄清方案由HR项目组主导而非混元团队推动；新安排保留Token预算管理，二〇二七年一月起各部门可在总预算内按业务特征与员工实际情况分配额度，不再限制模型使用类别。该整理还援引经济观察报二〇二六年六月报道，腾讯当时已把原先统一分配到个人的资源收拢到部门由管理者动态分配，月度人均额度按部门在一千元至七千元之间，且反对以Token用量给员工排名、不单纯以消耗衡量产出。</p>
+<p>必须把事实口径与爆料口径分开。非技术岗外部模型额度降至百分之十、默认总额度七百元中外部可用七十元、子公司非技术岗外部额度为零，以及二〇二七年一月全员默认使用混元等说法，来自市场消息与新浪科技十一月二十六日报道，腾讯未在公开渠道确认这些比例和时间节点；十二月四日的致歉信由媒体全文转载，腾讯也没有公开发布。本文只把已由多家媒体转载一致的部分作为员工信内容引用，把爆料数字留在边界外，不据此推算腾讯人均额度。</p>
+<p>这组对照把一个容易被抹平的区别摆出来：字节是在额度内部设序列分档和超额红线，腾讯则撤回了按岗位限制模型类别的试点，把分配权交给部门在总预算内自行掌握。两者都有预算约束，却不是同一套规则。前者把分档写在人事序列上，后者把分档权交给业务负责人。本站此前在<a class="article-inline-link" href="/articles/bigtech-ai-middle-layer-execution-gap-2026.html">AI决策权上收执行断层：转型看中间层考核</a>里写过中间层考核口径承接决策变化的问题，腾讯这条退回部门的路径恰好把问题交回给中间层：预算总盘怎么在组员之间分，不再由一份全公司统一比例代答。</p>
+
+<h2>阿里与百度把成本归到交付链和承接方</h2>
+<p>阿里与百度在十二月没有公开员工个人Token分档，却给了另一半答案：当分散的工具与团队被并进一条业务线，消耗归谁、产出算谁，才有地方落账。据新京报贝壳财经二〇二六年十二月二十四日报道，阿里七月以QoderWork为基础整合悟空与MuleRun的能力，千问办公桌面端于七月二十七日小范围测试、八月三日公测并接入Qwen3.8；十二月九日，阿里在ATH事业群下成立企业AI事业部，将千问办公、钉钉、Qoder、瓴羊及其企业级软件产品一并纳入，由陈宇森整体统筹。</p>
+<p>据上海证券报中国证券网二〇二六年十二月九日报道，企业AI事业部由陈宇森整体统筹业务，丁宇与朋新宇向陈宇森汇报；丁宇负责千问办公和Qoder的产研工作，同时在技术线上汇报给集团CTO吴泽明，朋新宇在原有职责基础上负责组建新的技术服务团队。据每日经济新闻与Zaker转载报道，海豚智库创始人李成东受访时判断，模型、算力、应用第一次被放进同一本账里，考核从GMV与DAU换成Token消耗、MaaS收入和算力利用率。这是受访者对趋势的判断，不是阿里公开制度文件，本文不把它写成已生效的考核口径。</p>
+<p>据新京报同日报道，百度文心智能体平台将于十二月三十一日零时停止运营，届时平台已创建的智能体、插件、工作流和知识库都将无法使用，相关能力整合至数字人平台百度一镜，此次调整被表述为业务整合与发展策略升级，文心大模型及文心App不在停服范围内；报道援引百度披露，截至二〇二五年七月平台已吸引超一百万开发者、三十万家企业入驻，添加商业组件的智能体达到三十八万个。同篇新京报报道援引中国服务贸易协会可持续商业与创新工作委员会主任洪涛提醒，中小商家已搭建在平台上的智能体与工作流迁移成本较高，旧版工作流无法直接导出、只能手动重建。</p>
+<p>据钛媒体二〇二六年十二月三日报道，阿里此前因安全风险提示要求办公环境卸载禁用Anthropic全系产品、切换自研Qoder；字节则限制L4级代码仓库与飞书文档对外部AI开放。把这条安全边界和阿里、百度的归并放在一起看，成本池之外还有一道归属边界：哪些数据能进哪个模型，退出与迁移时旧资产能不能带走。本站此前在<a class="article-inline-link" href="/articles/bigtech-ai-accountability-gap-2026.html">大厂AI关停只写退款不写责任：转型看承接方</a>里写过产品关停时责任不会自动过户，智能体平台收编时的迁移条款是同一类问题，只是被记在资产账上。</p>
+
+<h2>可证伪假设：三个成本池要在三处留下证据</h2>
+<p>把上面的对照写成一条能推翻的假设：若十二月这轮变化的真实落点是按用途分池的配给规则，那么后续应同时出现三类可核对证据。第一，团队项目与数字员工的消耗在公开制度、内部通知或企业服务方案中独立成账，不再混入个人办公额度，且对应明确的预算出处与记账人；第二，额度分配权从总部或统一比例下放到部门或项目口径，并伴随预算总盘、超额承担与例外申请条款；第三，模型类别与额度归属分开处理，预算约束继续存在，但不因岗位身份被一刀切地限死可选模型。</p>
+<p>拿十二月已披露材料逐条对照，第一类有新浪科技报道的字节新增团队额度、团队项目与数字员工不占个人额度，以及读特新闻对三类消耗各归其主的表述；第二类有字节的三档超额承担条款，和The TechBag整理的腾讯十二月四日员工信关于各部门在总预算内自主分配、二〇二七年一月正式执行的安排；第三类有Yicai Global报道的腾讯取消外部模型额度比例限制与仍鼓励优先使用混元，以及IT之家报道的字节Agent Plan涵盖自研与外部主流模型。三组证据在十二月均有可核锚点，但分属不同公司，尚不能推成全行业统一结论。</p>
+<p>推翻条件也写清楚：若后续公开材料显示各家只是把同一笔人头额度换了个名字，团队项目和数字员工仍计入个人额度、超额由公司全额兜底，部门既没有预算总盘也没有分配权，或者模型类别限制重新与岗位身份强绑定且员工反馈通道消失，那么本篇关于三个成本池的判断应被推翻。本文不把一家公司的条款推给其他公司，也不把企业侧产品定价或免费额度与内部员工额度混为一谈。</p>
+
+<h2>三组对撞项，不替任何一方裁决</h2>
+<p>第一组是字节按序列分档与腾讯撤回按岗位限制模型类别。据新浪科技二〇二六年十二月十一日报道，字节把基础额度按五个技术相关序列与其他序列分成一千五百美元与五百美元两档，并设置超额自担红线；据Yicai Global与The TechBag二〇二六年十二月七日报道，腾讯撤回了按岗位限制外部模型类别的试点，改为部门在总预算内分配。同样面对算力成本，一个把分档写进岗位序列，一个把分档权交回部门。哪种更能兼顾效率与选择权，公开材料不足以裁决。</p>
+<p>第二组是额度收紧与鼓励使用并存。据新浪科技与IT之家报道，字节方案称基础额度足以支撑绝大多数员工个人使用，超额一至五倍之间公司仍承担九成以上；据Yicai Global报道，腾讯取消比例限制同时仍鼓励优先使用混元。把限额直接读成收紧福利或变相裁员，缺公开证据；把鼓励使用读成无限供给，同样与分档和预算条款矛盾。</p>
+<p>第三组是按Token计量与反对以Token考核。据每日经济新闻与Zaker转载报道，李成东受访时判断考核正从GMV与DAU换成Token消耗、MaaS收入和算力利用率；据The TechBag援引经济观察报六月报道，腾讯反对以Token用量给员工排名、不再单纯以消耗衡量产出。计量口径进入预算，和评价口径进入考核，是两件事；把前者自动等同于后者，会把成本治理误写成用量绩效考核。这组张力保留，不代企业下结论。</p>
+
+<h2>HR要动的三张表与一条来源核对纪律</h2>
+<p>第一张是AI资源分池与归属表。横轴列个人办公、团队项目、数字员工三类消耗，纵轴列计价单位、预算出处、审批与记账人、超额承担方、数据与代码访问边界。据新浪科技二〇二六年十二月十一日报道，字节把团队项目与数字员工从个人额度中单独移出；据凤凰网科技同日报道，个人AI账号处理L2至L4级内部文档与代码受到限制。HR落表时，先确认每一类消耗眼下记在谁的账上，再确认哪类数据允许进入哪类模型。分池不清，额度数字再精细也只对个人工位有效，对团队协作无效。</p>
+<p>第二张是序列分档与超额承担条款表。逐序列写清基础额度、内部计价口径、超额阶梯中公司与个人的分摊比例、自担红线、例外申请路径与审批人。据新浪科技与IT之家报道，字节两档额度与三档超额分摊给出了可照抄的字段骨架，同时明确美元额度是模型资源内部计价口径而非现金；据The TechBag整理的腾讯员工信，部门在总预算内按业务与员工实际分配、不限制模型类别，是另一种可选写法。HR不能只抄数字，要把分摊与例外写进同一张表，否则超额条款落地时会退化为事后争议。</p>
+<p>第三张是模型类别与额度权限分离核对表。左栏记预算总盘由谁持有、额度分给谁，右栏记可选模型类别由谁决定、限制依据是什么、是否经过员工反馈与申诉。据Yicai Global二〇二六年十二月七日报道，腾讯致歉信把前期调研论证不充分与不够尊重员工选择权写成了暂停试点的理由，并澄清方案由HR项目组主导。这条对照给HR的约束很具体：模型类别限制若以预算或安全为名，须把依据与反馈通道一并写清，不能在事后被误读成技术团队的指令。据界面新闻二〇二六年十二月二十五日刊发的厚雪商业报道，百度十二月十六日宣布文心智能体平台将于十二月三十一日停止运营，相关能力整合至百度一镜；结合新京报报道中洪涛关于旧工作流无法直接导出只能手动重建的提醒，HR应在归属表里补上退出与迁移条款。</p>
+<p>一条来源核对纪律是把公开口径、内部通知转载与市场爆料分列登记。十二月关于AI额度的信息密度高，腾讯的百分之十与七百元属爆料、腾讯未确认，十二月四日员工信经媒体转载但未公开发布，字节的分档与超额来自多家媒体对内部通知的一致转述，阿里与百度没有公开员工分档数字，李成东的考核判断属受访者观点。若不按来源分列，很容易把四家不同性质的动作压成一句大厂全面砍AI福利，再据此定薪酬、定编制、定沟通口径。本站此前在<a class="article-inline-link" href="/articles/bigtech-ai-job-standard-reset-2026.html">大厂AI改写岗位标准：转型改的是能力合格线</a>与<a class="article-inline-link" href="/articles/tencent-youtu-product-chain-2026.html">腾讯把优图并入产品部门：AI研究改按交付链归位</a>里分别写过能力条款与归属地图，本篇补上的是它们前面那层资源分配规则：先划清池子，再谈门槛与归属。</p>
+
+<h2>不替材料补写的四件事</h2>
+<p>第一，字节Agent Plan各序列的实际人均用量、五倍自担红线的执行认定细则与例外审批数据未见公开，本文不估算有多少员工会触发自费，也不把内部计价口径换算成现金补贴或薪酬。第二，腾讯非技术岗外部模型额度百分之十、默认总额度七百元及二〇二七年一月全员默认混元等说法属市场爆料口径，腾讯未公开确认；十二月四日乐问致歉信由媒体全文转载，本文按转载口径引用并标明边界。第三，阿里与百度均未公开员工个人Token分档数字，本文不把企业侧云产品定价、平台免费额度与内部员工额度混算，也不把李成东关于考核口径的受访判断写成制度事实。第四，百度文心智能体平台三十八万个添加商业组件的智能体与超一百万开发者是百度截至二〇二五年七月披露的平台规模，不能直接换算为停运受损企业数或迁移成功率。</p>
+<p>能收成一句的是：十二月四家大厂的公开动作排在一张表里，共同浮现的不是额度高低，而是成本归属先被重新划线。据新浪科技二〇二六年十二月十一日报道，字节把个人办公、团队项目与数字员工拆成不同池子，并按序列和超额倍数写清分档；据Yicai Global与The TechBag二〇二六年十二月七日报道，腾讯撤回按岗位限制模型类别的试点，把分配权交回部门预算；据新京报二〇二六年十二月二十四日报道，阿里把四条企业AI线并入一个事业部，百度把独立智能体平台的能力交给数字人平台承接。额度分档划出三个成本池之后，HR要改的不是一行用量统计，是分池与归属表、分档与超额条款表，以及模型类别与额度权限的分离核对表。池子没划清就先谈额度，讨论会很快滑回谁用得多这种无法落账的问题。</p>
+
+<section class="verified-sources">
+  <h2 class="verified-sources__title">参考信源</h2>
+      <ul class="verified-sources__list">
+        <li class="verified-sources__item">【字节十二月十一日公布员工Token管理方案、五个序列每人每月一千五百美元与其他序列五百美元、新增团队额度且团队项目与数字员工不占个人额度、超额一至一点五倍个人担百分之五与一点五至五倍个人担百分之十及五倍以上个人全额承担：新浪科技二〇二六年十二月十一日《字节公布最新员工Token管理方案 新增团队额度》】：<a href="https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkctzrr6257222.shtml" rel="nofollow">新浪科技，二〇二六年十二月十一日</a>。</li>
+        <li class="verified-sources__item">【十二月十八日起统一提供Agent Plan模型资源包、涵盖自研与外部主流模型、内部分档额度与超额个人承担比例、引导关注投入产出比：IT之家二〇二六年十二月十一日《字节AI办公新政曝光：最高每月1500美元额度，支持各类内外部AI工具、超额个人需承担阶梯费用》】：<a href="https://www.ithome.com/1/040/501.htm" rel="nofollow">IT之家，二〇二六年十二月十一日</a>。</li>
+        <li class="verified-sources__item">【美元额度为模型资源内部计价口径并非现金、个人基础额度与团队独立额度及阶梯式超额承担的机制拆解、十二月十八日起Agent Plan生效：读特新闻二〇二六年十二月《Token不再无限供应，字节跳动18号开始调整员工资源包，背后的意图更重要》】：<a href="https://dutenews.com/n/article/60149617" rel="nofollow">读特新闻，二〇二六年十二月</a>。</li>
+        <li class="verified-sources__item">【腾讯十二月四日致员工信暂停Token额度试点、十二月七日起取消外部模型额度比例限制、就未尊重员工选择权致歉、仍鼓励优先使用混元、外部模型百分之十为争议起点：第一财经旗下Yicai Global二〇二六年十二月七日《Tencent Scraps AI Token Limits for Third-Party Models After Employee Backlash》】：<a href="https://www.yicaiglobal.com/news/chinas-tencent-to-lift-employee-token-quota-on-external-ai-models-after-internal-backlash" rel="nofollow">Yicai Global，二〇二六年十二月七日</a>。</li>
+        <li class="verified-sources__item">【腾讯HR项目组十二月四日乐问全员信全文转述、二〇二七年一月起各部门在Token总预算内自主分配且不限制模型类别、澄清方案由HR项目组主导、援引经济观察报六月关于额度收拢到部门与反对按Token用量排名的报道：The TechBag二〇二六年十二月七日整理报道】：<a href="https://www.thetechbag.com/blog/tencent-drops-cap-staff-outside-ai-models" rel="nofollow">The TechBag，二〇二六年十二月七日</a>。</li>
+        <li class="verified-sources__item">【阿里整合QoderWork与悟空及MuleRun推出千问办公、七月二十七日测试与八月三日公测、十二月九日成立企业AI事业部并纳入千问办公与钉钉及Qoder与瓴羊、百度文心智能体平台十二月三十一日停运且能力整合至百度一镜、截至二〇二五年七月超一百万开发者与三十万家企业及三十八万个添加商业组件智能体、洪涛关于旧工作流无法导出只能手动重建的提醒：新京报贝壳财经二〇二六年十二月二十四日《阿里、腾讯、百度集体调整：AI应用入口正在被重新收编》（网易转载）】：<a href="https://www.163.com/dy/article/LETVB9IA0512D3VJ.html" rel="nofollow">新京报贝壳财经，二〇二六年十二月二十四日</a>。</li>
+        <li class="verified-sources__item">【阿里企业AI事业部陈宇森统筹、丁宇负责千问办公与Qoder产研并技术线向吴泽明汇报、朋新宇组建技术服务团队、李成东关于考核从GMV与DAU换成Token消耗与MaaS收入及算力利用率的受访判断、字节与阿里职能化及ATH三层调整：每日经济新闻二〇二六年十二月《字节、阿里、腾讯三把火，重排模型、算力与人才版图》（Zaker转载）】：<a href="https://www.nbd.com.cn/rss/zaker/articles/4678013.html" rel="nofollow">每日经济新闻，二〇二六年十二月</a>。</li>
+        <li class="verified-sources__item">【阿里要求办公环境禁用Anthropic全系产品并切换自研Qoder、字节限制外部AI访问内部L4级代码仓库与飞书文档、腾讯百分之十与二〇二七年默认混元属市场爆料口径且腾讯未确认：钛媒体二〇二六年十二月三日《大厂“模型自由”终结：一场用组织换数据的静默交易》（网易转载）】：<a href="https://www.163.com/dy/article/LD8CVA4V05118O92.html" rel="nofollow">钛媒体，二〇二六年十二月三日</a>。</li>
+        <li class="verified-sources__item">【阿里十二月九日在ATH成立企业AI事业部、陈宇森整体统筹、丁宇与朋新宇向其汇报、丁宇负责千问办公与Qoder产研并在技术线上汇报给集团CTO吴泽明、朋新宇组建技术服务团队：上海证券报中国证券网二〇二六年十二月九日《阿里巴巴，成立企业AI事业部》】：<a href="https://m.cnstock.com/commonDetail/840314" rel="nofollow">上海证券报中国证券网，二〇二六年十二月九日</a>。</li>
+        <li class="verified-sources__item">【字节方案限制个人AI账号处理公司内部信息、涉及L2与L3及L4级文档或代码、基础额度可支撑绝大多数员工个人使用、公司补贴九成至九成五：凤凰网科技二〇二六年十二月十一日关于字节员工Token管理方案的报道（网易转载）】：<a href="https://www.163.com/dy/article/LDSL3KC00556I485.html" rel="nofollow">凤凰网科技，二〇二六年十二月十一日</a>。</li>
+        <li class="verified-sources__item">【百度十二月十六日宣布文心智能体平台将于十二月三十一日停止运营、能力整合至百度一镜、腾讯元器与QClaw停运及字节扣子企业版停新售：界面新闻二〇二六年十二月二十五日《大厂集体关停Agent：AI智能体开始淘汰赛》（厚雪商业）】：<a href="https://www.jiemian.com/article/15486851.html" rel="nofollow">界面新闻，二〇二六年十二月二十五日</a>。</li>
+        <li class="verified-sources__item">【字节十二月八日全员信加强产品技术职能化并提升计算换智能效率、梁汝波兼任Seed Model负责人与吴永辉等直接汇报、腾讯撤销优图实验室并整合进CSIG其他部门：澎湃新闻二〇二六年十二月二十四日《CEO亲自带队、科学家退场：互联大厂的AI“组织战”》】：<a href="https://www.thepaper.cn/newsDetail_forward_34763117" rel="nofollow">澎湃新闻，二〇二六年十二月</a>。</li>
+        <li class="verified-sources__item">【字节十二月八日组织调整与吴永辉十二月二十四日被确认将离职、Seed过去一年近七十名技术人才离职：澎湃新闻二〇二六年十二月二十五日《字节核心大模型团队Seed持续人才变阵：原“一号位”吴永辉将离职，返回硅谷》】：<a href="https://www.thepaper.cn/newsDetail_forward_34780711" rel="nofollow">澎湃新闻，二〇二六年十二月二十五日</a>。</li>
+      </ul>
+    </section>
+
+<!--RELATED_READING_START-->
+<section class="related-reading" aria-label="延伸阅读">
+  <h2 class="related-reading__title">延伸阅读</h2>
+  <ul class="related-reading__list">
+    <li class="related-reading__item"><a class="related-reading__link" href="/articles/tencent-ai-quota-rollback-2026.html" data-target-type="article">腾讯撤回AI额度试点：转型管预算不管岗位身份</a><span class="related-reading__note">预算口径 · 撤回按岗位限模型类别</span></li>
+    <li class="related-reading__item"><a class="related-reading__link" href="/articles/bigtech-ai-unit-of-account-2026.html" data-target-type="article">12月大厂AI改核算单位：个人提效换不来组织结果</a><span class="related-reading__note">计量单位 · 个人提效与组织账单</span></li>
+    <li class="related-reading__item"><a class="related-reading__link" href="/articles/bigtech-ai-middle-layer-execution-gap-2026.html" data-target-type="article">AI决策权上收执行断层：转型看中间层考核</a><span class="related-reading__note">执行口径 · 部门预算落到中间层</span></li>
+    <li class="related-reading__item"><a class="related-reading__link" href="/articles/bigtech-ai-accountability-gap-2026.html" data-target-type="article">大厂AI关停只写退款不写责任：转型看承接方</a><span class="related-reading__note">承接条款 · 平台退出后的迁移责任</span></li>
+  </ul>
+</section>
+<!--RELATED_READING_END-->
+
+<!--NEXT_PATH_START-->
+<section class="next-path" aria-label="读完这篇之后的路径">
+  <h2 class="next-path__title">读完这篇，下一步</h2>
+  <ol class="next-path__list">
+    <li class="next-path__item"><a class="next-path__link" href="/articles/bigtech-ai-job-standard-reset-2026.html" data-track="next_path_click" data-target-type="article">大厂AI改写岗位标准：转型改的是能力合格线</a><span class="next-path__note">岗位条款 · 分档之后看任职条件</span></li>
+    <li class="next-path__item"><a class="next-path__link" href="/articles/tencent-youtu-product-chain-2026.html" data-track="next_path_click" data-target-type="article">腾讯把优图并入产品部门：AI研究改按交付链归位</a><span class="next-path__note">研究归属 · 交付链上的成本与评价</span></li>
+    <li class="next-path__item"><a class="next-path__link" href="/articles/bytedance-agent-consent-gate-2026.html" data-track="next_path_click" data-target-type="article">豆包下线系统级智能体：AI转型看拒绝权不看权限</a><span class="next-path__note">调用授权 · 分池之后还有被调用方同意权</span></li>
+    <li class="next-path__item"><a class="next-path__link" href="/ask/" data-track="next_path_click" data-target-type="copilot">基于 AIHR 全部文章的 AI 问答</a><span class="next-path__note">站内 AI 问答 · 基于本站文章作答并附来源</span></li>
+  </ol>
+</section>
+<!--NEXT_PATH_END-->
+<div class="insight-box">📚 本文收录于 <a href="/hub/big-tech-cases-hub.html" style="color: var(--accent);font-weight:600;">大厂 AI 组织变革案例全景：谁在重装组织，怎么重装</a>（专题枢纽 · 同主题深度长文聚合）</div>
+
+<div class="article-footer-qr">
+  <img src="/assets/images/qrcode-wechat.webp" alt="AIHR数智引擎公众号二维码" width="128" height="128" loading="lazy">
+  <div class="afq-body">
+    <div class="afq-eyebrow">AIHR 数智引擎 · 公众号</div>
+    <div class="afq-line">AI 时代组织变革与 HR 转型的深度分析</div>
+    <div class="afq-note">每周更新 · 与站点文章同源</div>
+  </div>
+</div>
+</article>
+</main>
+<footer class="site-footer"><div class="footer-inner"><div class="footer-brand"><a href="/index.html" class="site-logo"><img src="/assets/images/logo.png" class="logo-icon" alt="AIHR数智引擎" width="28" height="28"> AIHR<span class="logo-dot">数智引擎</span></a><p>AI 时代组织变革实验室。聚焦 AI 驱动组织变革、大厂组织架构调整、AI 人才战略与智能组织设计。</p></div><div class="footer-links"><div class="footer-col"><h4>内容</h4><a href="/articles/index.html">全部文章</a><a href="/hub/index.html">专题枢纽</a><a href="/resources/index.html">资源库</a><a href="/glossary/index.html">术语词典</a></div><div class="footer-col"><h4>测评与策展</h4><a href="/tools/index.html">在线测评</a><a href="/assessments/index.html">测评方法论</a><a href="/brief/index.html">策展</a></div><div class="footer-col"><h4>关于</h4><a href="/about.html">关于我们</a></div></div></div><div class="footer-bottom">&copy; 2026 AIHR数智引擎. 内容基于公开信息与原创分析，转载请注明来源。</div></footer>
+
+<script src="/assets/js/content-protect.js" defer></script>
+</body>
+</html>
