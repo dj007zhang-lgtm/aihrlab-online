@@ -7189,5 +7189,27 @@
     ],
     "sitemap_urls_before": 408,
     "sitemap_urls_after": 408
+  },
+  {
+    "date": "2026-12-27 06:13",
+    "commit": "a4c2e9a5bb9189ddaacde02bb4d9a3e12dd9c4c7",
+    "message": "content: 2026-12-27 字节AI研究承接条款",
+    "files_count": 12,
+    "files": [
+      "articles/bytedance-ai-research-handoff-2026.html",
+      "assets/images/banners/bytedance-ai-research-handoff-2026.webp",
+      "articles/index.html",
+      "assets/js/article-index.json",
+      "assets/js/tags.json",
+      "categories/bigtech.html",
+      "llms-full.txt",
+      "sitemap.xml",
+      "tags/ai-transformation.html",
+      "tags/bigtech.html",
+      "tags/index.html",
+      "tags/org-change.html"
+    ],
+    "sitemap_urls_before": 409,
+    "sitemap_urls_after": 409
   }
 ]
