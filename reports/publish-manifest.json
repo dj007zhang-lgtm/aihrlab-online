@@ -7167,5 +7167,27 @@
     ],
     "sitemap_urls_before": 407,
     "sitemap_urls_after": 407
+  },
+  {
+    "date": "2026-12-26 11:03",
+    "commit": "277103708db0459127cd763a1ec9b72ebaff4a83",
+    "message": "content: 2026-12-26 大厂AI额度对照与配额分池",
+    "files_count": 12,
+    "files": [
+      "articles/bigtech-ai-quota-pooling-2026.html",
+      "assets/images/banners/bigtech-ai-quota-pooling-2026.webp",
+      "assets/js/article-index.json",
+      "assets/js/tags.json",
+      "articles/index.html",
+      "sitemap.xml",
+      "llms-full.txt",
+      "categories/bigtech.html",
+      "tags/index.html",
+      "tags/ai-transformation.html",
+      "tags/bigtech.html",
+      "tags/org-change.html"
+    ],
+    "sitemap_urls_before": 408,
+    "sitemap_urls_after": 408
   }
 ]
