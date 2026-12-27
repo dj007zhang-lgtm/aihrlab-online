@@ -7211,5 +7211,28 @@
     ],
     "sitemap_urls_before": 409,
     "sitemap_urls_after": 409
+  },
+  {
+    "date": "2026-12-28 06:18",
+    "commit": "4a8ff8b3b33052525f4bb3324786b8a736d0c8ba",
+    "message": "content: 2026-12-28 亚马逊晋升证据规则",
+    "files_count": 13,
+    "files": [
+      "articles/amazon-ai-promotion-evidence-reset-2026.html",
+      "articles/index.html",
+      "assets/images/banners/amazon-ai-promotion-evidence-reset-2026.webp",
+      "assets/js/article-index.json",
+      "assets/js/tags.json",
+      "categories/bigtech.html",
+      "llms-full.txt",
+      "sitemap.xml",
+      "tags/ai-transformation.html",
+      "tags/bigtech.html",
+      "tags/index.html",
+      "tags/org-change.html",
+      "tags/performance.html"
+    ],
+    "sitemap_urls_before": 410,
+    "sitemap_urls_after": 410
   }
 ]
