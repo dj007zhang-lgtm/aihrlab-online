@@ -514,6 +514,13 @@
     "AI原生组织",
     "商业化"
   ],
+  "amazon-ai-promotion-evidence-reset-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "绩效变革",
+    "晋升评价"
+  ],
   "amazon-hiring-gate-ai-transition-2026": [
     "大厂实践",
     "AI转型",
@@ -598,6 +605,13 @@
     "大厂实践",
     "组织变革"
   ],
+  "bigtech-ai-job-standard-reset-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "招聘口径",
+    "岗位标准"
+  ],
   "bigtech-ai-middle-layer-execution-gap-2026": [
     "大厂实践",
     "AI转型",
@@ -622,6 +636,13 @@
   "bigtech-ai-product-traps-2026": [
     "大厂实践"
   ],
+  "bigtech-ai-quota-pooling-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "资源配给",
+    "成本归属"
+  ],
   "bigtech-ai-reorg-2026": [
     "组织变革",
     "大厂实践",
@@ -640,6 +661,13 @@
     "组织变革",
     "决策权",
     "时间线"
+  ],
+  "bigtech-ai-unit-of-account-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "绩效变革",
+    "智能体"
   ],
   "bigtech-hr-rotation-2026": [
     "大厂实践",
@@ -674,6 +702,13 @@
     "组织变革",
     "AI转型",
     "AI原生组织"
+  ],
+  "bytedance-ai-research-handoff-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "人才承接",
+    "研究承诺"
   ],
   "bytedance-campus-7000": [
     "大厂实践"
@@ -1059,6 +1094,13 @@
     "测评工具",
     "领导力"
   ],
+  "lenovo-ai-native-task-unit-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "AI原生组织",
+    "智能体"
+  ],
   "mckinsey-2026-ai-automation-sector-impact": [
     "组织变革"
   ],
@@ -1424,6 +1466,13 @@
     "组织扁平化",
     "领导力"
   ],
+  "tencent-youtu-product-chain-2026": [
+    "大厂实践",
+    "AI转型",
+    "组织变革",
+    "绩效变革",
+    "研究归属"
+  ],
   "token-kpi-new-corporate-metrics": [
     "大厂实践",
     "绩效变革",
@@ -1451,47 +1500,5 @@
     "AI原生组织",
     "组织变革",
     "领导力"
-  ],
-  "bigtech-ai-unit-of-account-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "绩效变革",
-    "智能体"
-  ],
-  "bigtech-ai-job-standard-reset-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "招聘口径",
-    "岗位标准"
-  ],
-  "lenovo-ai-native-task-unit-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "AI原生组织",
-    "智能体"
-  ],
-  "tencent-youtu-product-chain-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "绩效变革",
-    "研究归属"
-  ],
-  "bigtech-ai-quota-pooling-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "资源配给",
-    "成本归属"
-  ],
-  "bytedance-ai-research-handoff-2026": [
-    "大厂实践",
-    "AI转型",
-    "组织变革",
-    "人才承接",
-    "研究承诺"
   ]
 }
