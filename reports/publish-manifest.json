@@ -7234,5 +7234,29 @@
     ],
     "sitemap_urls_before": 410,
     "sitemap_urls_after": 410
+  },
+  {
+    "date": "2026-12-29 09:27",
+    "commit": "cfe9136ff155723829cda7351798af28e73d7f1a",
+    "message": "content: 2026-12-29 三家大厂AI推动岗条款对照",
+    "files_count": 14,
+    "files": [
+      "articles/bigtech-ai-facilitator-role-clauses-2026.html",
+      "articles/index.html",
+      "assets/images/banners/bigtech-ai-facilitator-role-clauses-2026.webp",
+      "assets/js/article-index.json",
+      "assets/js/tags.json",
+      "categories/bigtech.html",
+      "llms-full.txt",
+      "sitemap.xml",
+      "tags/ai-transformation.html",
+      "tags/bigtech.html",
+      "tags/governance.html",
+      "tags/index.html",
+      "tags/org-change.html",
+      "tags/performance.html"
+    ],
+    "sitemap_urls_before": 411,
+    "sitemap_urls_after": 411
   }
 ]
