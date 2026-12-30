@@ -7282,5 +7282,28 @@
     ],
     "sitemap_urls_before": 412,
     "sitemap_urls_after": 412
+  },
+  {
+    "date": "2026-12-31 06:14",
+    "commit": "7c0f2c9caf40ce87f02b98c17f2d8e709327a6ff",
+    "message": "内容：AI大厂高薪设社区岗，转型新增的是外部成本账",
+    "files_count": 13,
+    "files": [
+      "articles/bigtech-ai-community-engagement-headcount-2026.html",
+      "assets/images/banners/bigtech-ai-community-engagement-headcount-2026.webp",
+      "articles/index.html",
+      "assets/js/article-index.json",
+      "assets/js/tags.json",
+      "categories/bigtech.html",
+      "llms-full.txt",
+      "sitemap.xml",
+      "tags/ai-transformation.html",
+      "tags/bigtech.html",
+      "tags/index.html",
+      "tags/org-change.html",
+      "tags/talent.html"
+    ],
+    "sitemap_urls_before": 413,
+    "sitemap_urls_after": 413
   }
 ]
