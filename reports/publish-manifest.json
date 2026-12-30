@@ -7258,5 +7258,29 @@
     ],
     "sitemap_urls_before": 411,
     "sitemap_urls_after": 411
+  },
+  {
+    "date": "2026-12-30 09:12",
+    "commit": "e8385ef0956bacac261f7fcfe40d0cdca92b2394",
+    "message": "feat: 京东把AI保岗写成转岗账：看接收岗位不看培训人次",
+    "files_count": 14,
+    "files": [
+      "articles/index.html",
+      "articles/jd-ai-frontline-transition-ledger-2026.html",
+      "assets/images/banners/jd-ai-frontline-transition-ledger-2026.webp",
+      "assets/js/article-index.json",
+      "assets/js/tags.json",
+      "categories/bigtech.html",
+      "llms-full.txt",
+      "sitemap.xml",
+      "tags/ai-transformation.html",
+      "tags/bigtech.html",
+      "tags/governance.html",
+      "tags/index.html",
+      "tags/org-change.html",
+      "tags/performance.html"
+    ],
+    "sitemap_urls_before": 412,
+    "sitemap_urls_after": 412
   }
 ]
