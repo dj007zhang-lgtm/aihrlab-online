@@ -7305,5 +7305,29 @@
     ],
     "sitemap_urls_before": 413,
     "sitemap_urls_after": 413
+  },
+  {
+    "date": "2027-01-02 11:44",
+    "commit": "a55cd198ba9954fdd0e61151a0bb81fa9796d104",
+    "message": "feat: 腾讯拒在内部另造AI公司：转型改的是协同义务",
+    "files_count": 14,
+    "files": [
+      "articles/tencent-ai-no-separate-company-2027.html",
+      "assets/images/banners/tencent-ai-no-separate-company-2027.webp",
+      "articles/index.html",
+      "assets/js/article-index.json",
+      "assets/js/tags.json",
+      "categories/bigtech.html",
+      "llms-full.txt",
+      "sitemap.xml",
+      "tags/ai-transformation.html",
+      "tags/bigtech.html",
+      "tags/flattening.html",
+      "tags/index.html",
+      "tags/leadership.html",
+      "tags/org-change.html"
+    ],
+    "sitemap_urls_before": 414,
+    "sitemap_urls_after": 414
   }
 ]
